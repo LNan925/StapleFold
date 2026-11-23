@@ -1,0 +1,9 @@
+{
+  "status": "30_RAW_MODELS_WITH_QC_ARCHIVE_VERIFIED",
+  "models": 30,
+  "file_hashes_verified": 126,
+  "archive_sha256": "65d827a261c6b1ede47f5adf7e49eccf1732cbf1ff71a7ab8d1a91ba00b56e26",
+  "local_bond_screen_failure_count": 10,
+  "all_model_coordinates_unchanged": true,
+  "parent_raw_archive_sha256": "eb40d7c80b2b925b7bbfba388cfa19f71b8eb36ad486e618b00f7691aa388694"
+}

@@ -1,0 +1,10 @@
+{
+  "stapep_python": "/path/to/stapep-environment/bin/python",
+  "amberhome": "/path/to/stapep-environment",
+  "esmfold_model": "/path/to/local/esmfold_v1",
+  "af3_python": "/path/to/af3-environment/bin/python",
+  "af3_runner": "/path/to/modified-af3/run_alphafold.py",
+  "model_dir": "/path/to/authorized/af3/model_parameters",
+  "environment": {"OPENMM_CPU_THREADS": "4", "OMP_NUM_THREADS": "4"},
+  "data_pipeline": {"enabled": false, "arguments": {}}
+}

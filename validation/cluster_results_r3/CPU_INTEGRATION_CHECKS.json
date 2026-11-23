@@ -1,0 +1,53 @@
+{
+  "status": "CPU_INTEGRATION_CHECKS_PASS",
+  "checks": [
+    {
+      "check": "legacy_guidance_exact_arrays",
+      "fields": [
+        "anchor_rows",
+        "anchor_slots",
+        "template_anchor_pos",
+        "target_rows",
+        "target_slots",
+        "template_target_pos",
+        "target_weights",
+        "target_group",
+        "num_tokens",
+        "root_residues",
+        "root_repeat",
+        "middle_repeat"
+      ],
+      "passed": true
+    },
+    {
+      "check": "existing_template_demo",
+      "passed": true,
+      "chains": [
+        "P"
+      ],
+      "guidance_chain": "P",
+      "seeds": [
+        7,
+        19
+      ],
+      "resume_verified": true
+    },
+    {
+      "check": "complex_demo",
+      "passed": true,
+      "chains": [
+        "R",
+        "Z",
+        "PEP"
+      ],
+      "guidance_chain": "PEP",
+      "seeds": [
+        0,
+        17,
+        93
+      ],
+      "resume_verified": true
+    }
+  ],
+  "gpu_prediction_run": false
+}

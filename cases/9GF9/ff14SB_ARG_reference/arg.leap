@@ -1,0 +1,4 @@
+source leaprc.protein.ff14SB
+pep = sequence { ACE ARG NME }
+saveAmberParm pep arg.prmtop arg.inpcrd
+quit

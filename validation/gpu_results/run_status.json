@@ -1,0 +1,12 @@
+{
+  "status": "STAPLEFOLD_RUN_COMPLETE",
+  "completed_through": "predict",
+  "time": "2026-11-23T08:23:11.627857+00:00",
+  "prediction_completed": true,
+  "result": {
+    "status": "STAPLEFOLD_PREDICTION_OUTPUTS_PASS",
+    "predictions": "/workspace/staplefold_integration_20261123_r3/gpu_validation/run/predict/attempt_001/predictions",
+    "sample_models": 1,
+    "geometry_or_accuracy_validated": false
+  }
+}

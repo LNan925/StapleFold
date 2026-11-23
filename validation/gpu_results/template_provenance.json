@@ -1,0 +1,110 @@
+{
+  "case": {
+    "case_id": "h4_esmfold_gpu_smoke",
+    "tokens": [
+      "A",
+      "A",
+      "S5",
+      "A",
+      "A",
+      "A",
+      "S5",
+      "A",
+      "A"
+    ],
+    "sequence": "A-A-S5-A-A-A-S5-A-A",
+    "length": 9,
+    "sites": [
+      3,
+      7
+    ],
+    "endpoint_atoms": [
+      "C2",
+      "C2"
+    ],
+    "bond_order": 2,
+    "declared_EZ": "E",
+    "source_disulfides": [],
+    "group": "hydrocarbon"
+  },
+  "pdb_sha256": "195315b9d77288bc44ebe283eb26cfcff6b2eb7f75962e1ef5e2b316c98c031c",
+  "run_directory": "/workspace/staplefold_integration_20261123_r3/gpu_validation/run/template/attempt_001",
+  "reference_topology_sha256": "f1fb0d42cca46df3530f226082b476d65d181c9175e51a73e791b51e900bf9e5",
+  "simulation": {
+    "steps": 500000,
+    "timestep_fs": 2,
+    "saved_frames": 5000,
+    "temperature_K": 300,
+    "solvent": "OBC2",
+    "constraints": "HBonds",
+    "precision": "double",
+    "platform": "CUDA",
+    "initialization": "esmfold"
+  },
+  "trajectory_geometry": {
+    "heavy_bond_max_A": 0.1655104160308838,
+    "local_angle_max_deg": 20.398895263671875,
+    "wrong_chirality": [],
+    "crosslink_distance_min_A": 1.2672685384750366,
+    "crosslink_distance_max_A": 1.4484151601791382,
+    "alkene_planarity_max_deg": 27.417266845703125,
+    "alkene_EZ_first": "E",
+    "alkene_EZ_last": "E",
+    "alkene_basin_flips": 0,
+    "guanidine_plane_max_A": 0.0,
+    "nonbonded_overlap_max_A": 0.6123895359039304
+  },
+  "representative_frame_0": 2383,
+  "serialized_geometry": {
+    "heavy_bond_max_A": 0.045527990180716627,
+    "local_angle_max_deg": 7.002897696146121,
+    "wrong_chirality": [],
+    "crosslink_distance_min_A": 1.3575164824045423,
+    "crosslink_distance_max_A": 1.3575164824045423,
+    "alkene_planarity_max_deg": 1.7935155849635862,
+    "alkene_EZ_first": "E",
+    "alkene_EZ_last": "E",
+    "alkene_basin_flips": 0,
+    "guanidine_plane_max_A": 0.0,
+    "nonbonded_overlap_max_A": 0.31875388841277497
+  },
+  "representative_relaxation": {
+    "frame_0": 2383,
+    "method": "unrestrained minimization in serialized production system",
+    "max_iterations": 5000,
+    "tolerance_kJ_mol_nm": 10,
+    "energy_before_kJ_mol": -54.67224151265245,
+    "energy_after_kJ_mol": -459.0912695780615,
+    "max_force_kJ_mol_nm": 185.0208326238309,
+    "coordinate_rms_change_A": 1.2201521193033043,
+    "before_geometry": {
+      "heavy_bond_max_A": 0.1140364408493042,
+      "local_angle_max_deg": 9.378242492675781,
+      "wrong_chirality": [],
+      "crosslink_distance_min_A": 1.3346816301345825,
+      "crosslink_distance_max_A": 1.3346816301345825,
+      "alkene_planarity_max_deg": 7.57598876953125,
+      "alkene_EZ_first": "E",
+      "alkene_EZ_last": "E",
+      "alkene_basin_flips": 0,
+      "guanidine_plane_max_A": 0.0,
+      "nonbonded_overlap_max_A": 0.46833488464355444
+    },
+    "after_geometry": {
+      "heavy_bond_max_A": 0.04571301288451357,
+      "local_angle_max_deg": 7.004692674838523,
+      "wrong_chirality": [],
+      "crosslink_distance_min_A": 1.3577450459616465,
+      "crosslink_distance_max_A": 1.3577450459616465,
+      "alkene_planarity_max_deg": 1.80966289912908,
+      "alkene_EZ_first": "E",
+      "alkene_EZ_last": "E",
+      "alkene_basin_flips": 0,
+      "guanidine_plane_max_A": 0.0,
+      "nonbonded_overlap_max_A": 0.31889805255458414
+    }
+  },
+  "reused_source": null,
+  "runner_sha256": "e3fa49186c5acb6ca24b2836e65cbe8b9e4d00c75d5424bd83f05d8d7f5b0698",
+  "settings_sha256": "f95e7a26d3315f1428a73ca77ac5dc67cce4982c92c16d155b5468d6f24d9d3d"
+}

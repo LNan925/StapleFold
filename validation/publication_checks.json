@@ -1,0 +1,48 @@
+{
+  "version": "0.2.0.dev0",
+  "date": "2026-11-23",
+  "status": "PUBLICATION_CPU_AND_PACKAGE_CHECKS_PASS",
+  "python": "E:\\StapleFold\\publication\\install_env\\Scripts\\python.exe",
+  "checks": [
+    {
+      "check": "installed_version",
+      "passed": true
+    },
+    {
+      "check": "installed_9gf9_inspect",
+      "passed": true
+    },
+    {
+      "check": "clean_export_10_tests",
+      "passed": true
+    },
+    {
+      "check": "installed_prepare_demo",
+      "passed": true
+    },
+    {
+      "check": "installed_prepare_resume",
+      "passed": true
+    },
+    {
+      "check": "clean_export_registered_parameter_hashes",
+      "passed": true
+    },
+    {
+      "check": "source_and_result_attachment_credential_patterns",
+      "passed": true,
+      "potential_hits": 0
+    }
+  ],
+  "local_unittests_passed": 10,
+  "heavy_backend_or_gpu_rerun": false,
+  "clean_server_backend_install_validated": false,
+  "raw_9gf9_local_bond_screen_failures": 10,
+  "raw_9gf9_models": 30,
+  "source_core_modified_for_publication": false,
+  "limitations": [
+    "External AF3 and ESMFold weights and full CCD are required",
+    "Legacy CCD download endpoint returned HTTP 404",
+    "9GF9 raw models are not all chemically qualified"
+  ]
+}

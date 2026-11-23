@@ -1,0 +1,101 @@
+Neutral G0 local QM calibration v1; preserve charges and ordinary ff14SB
+MASS
+c3 12.010        0.878
+nu 14.010        0.530
+c2 12.010        0.360
+n2 14.010        0.530
+hn 1.008         0.161
+os 16.000        0.465
+h1 1.008         0.135
+hc 1.008         0.135
+
+BOND
+CT-c3  228.89   1.535       same as c3-c3, penalty score=  0.0
+CT-h1  344.22   1.097       same as c3-h1, penalty score=  0.0
+c3-c3  228.89   1.535
+c3-hc  345.25   1.096
+c3-nu  258.82   1.459
+c3-h1  344.22   1.097
+c2-nu  326.22   1.389
+hn-nu  472.49   1.014
+c2-n2  475.99   1.281
+hn-n2  454.59   1.022
+c3-os  282.27   1.427
+
+ANGLE
+N -CT-c3   64.950     112.780   same as c3-c3-n , penalty score=  0.0
+N -CT-h1   48.090     108.760   same as h1-c3-n , penalty score=  0.0
+CT-c3-c3   59.870     112.630   same as c3-c3-c3, penalty score=  0.0
+CT-c3-hc   43.270     109.680   same as c3-c3-hc, penalty score=  0.0
+c3-CT-h1   43.280     109.590   same as c3-c3-h1, penalty score=  0.0
+C -CT-c3   60.360     111.430   same as c -c3-c3, penalty score=  0.0
+c3-c3-c3   59.870     112.630
+c3-c3-hc   43.270     109.680
+c3-c3-nu   65.710     110.530
+c3-c3-h1   43.280     109.590
+c2-nu-c3   76.770     121.390
+c3-nu-hn   55.000     115.310
+h1-c3-nu   48.040     109.660
+n2-c2-nu   74.49000  122.9351287
+nu-c2-nu   74.50000  114.1297425
+c2-nu-hn   57.540     115.290
+c2-n2-hn   62.670     110.800
+c3-c3-os   77.440     107.620
+c3-os-c3   88.330     113.600
+h1-c3-os   56.200     110.340
+h1-c3-h1   35.640     108.550
+hc-c3-hc   35.800     107.730
+C -CT-h1   43.740     108.370   same as c -c3-h1, penalty score=  0.0
+
+DIHE
+N -CT-c3-c3   1    0.100         0.000           3.000      same as c3-c3-c3-n , penalty score=  0.0
+N -CT-c3-hc   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+CT-c3-c3-c3   1    0.520         0.000           3.000      same as c3-c3-c3-c3, penalty score=  0.0
+CT-c3-c3-hc   1    0.130         0.000           3.000      same as c3-c3-c3-hc, penalty score=  0.0
+c3-c3-c3-nu   1    0.670         0.000           1.000
+c3-c3-c3-h1   9    1.400         0.000           3.000
+c3-c3-nu-c2   6    0.000         0.000           2.000      same as X -c3-nh-X , penalty score=  0.0
+c3-c3-nu-hn   6    0.000         0.000           2.000      same as X -c3-nh-X , penalty score=  0.0
+n2-c2-nu-c3    4     7.36268325  180.000   2.0
+nu-c2-nu-c3    4     7.36268325  180.000   2.0
+nu-c2-n2-hn   2    8.300       180.000           2.000
+nu-c2-nu-hn    4     7.36268325  180.000   2.0
+h1-c3-nu-c2   1    0.270         0.000           3.000
+n2-c2-nu-hn    4     7.36268325  180.000   2.0
+nu-c3-c3-os   9    1.400         0.000           3.000
+h1-c3-c3-nu   9    1.400         0.000           3.000
+c3-c3-os-c3   1    0.750         0.000          -3.000
+c3-c3-os-c3   1    0.080         0.000          -2.000
+c3-c3-os-c3   1    0.880       180.000           1.000
+h1-c3-os-c3   1    0.337         0.000           3.000
+h1-c3-c3-os   1    0.000         0.000          -3.000
+h1-c3-c3-os   1    0.250         0.000           1.000
+h1-c3-c3-h1   9    1.400         0.000           3.000
+h1-c3-nu-hn   6    0.000         0.000           2.000      same as X -c3-nh-X , penalty score=  0.0
+hc-c3-c3-nu   9    1.400         0.000           3.000
+h1-c3-c3-hc   9    1.400         0.000           3.000
+c3-c3-c3-hc   1    0.130         0.000           3.000
+hc-c3-c3-hc   1    0.120         0.000           3.000
+h1-CT-c3-c3   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+h1-CT-c3-hc   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+C -CT-c3-c3   1    0.000         0.000          -3.000      same as c -c3-c3-c3
+C -CT-c3-c3   1    0.040         0.000          -2.000      same as c -c3-c3-c3
+C -CT-c3-c3   1    0.460       180.000           1.000      same as c -c3-c3-c3, penalty score=  0.0
+C -CT-c3-hc   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+
+IMPROPER
+c2-c3-nu-hn     0.64677344  180.000   2.0
+n2-nu-c2-nu    17.38041897  180.000   2.0
+
+NONBON
+  c3          1.9069  0.1078
+  nu          1.8403  0.1545
+  c2          1.8606  0.0988
+  n2          1.8993  0.0941
+  hn          0.6210  0.0100
+  os          1.7713  0.0726
+  h1          1.3593  0.0208
+  hc          1.4593  0.0208
+
+
+

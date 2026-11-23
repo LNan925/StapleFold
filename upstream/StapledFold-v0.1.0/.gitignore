@@ -1,0 +1,36 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+build/
+dist/
+*.egg-info/
+.env
+.env.*
+!.env.example
+
+# Runtime data at repository root
+/inputs/
+/outputs/
+/results/
+/logs/
+/backups/
+/work/
+/databases/
+/models/
+/weights/
+
+# Model weights
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+
+# Large CCD resource: tracked separately in docs
+/src/alphafold3/src/alphafold3/constants/converters/components.cif
+
+# Backup files
+*.bak
+*.backup_*

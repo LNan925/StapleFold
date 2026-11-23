@@ -1,0 +1,14 @@
+[
+  {
+    "path": "src/alphafold3/src/alphafold3/constants/converters/components.cif",
+    "bytes": 488919582,
+    "sha256": "a9a42339ea6e767cc17eec06ddc44d96e529ea30f9fe6585e1d084a403e0ec0b",
+    "included_in_git": false
+  },
+  {
+    "path": "src/alphafold3/src/alphafold3/constants/converters/ccd.pickle.bak",
+    "bytes": 161754284,
+    "sha256": "e479e23fe1ee412f03530b2e0bbb594d57dea005d21fcb01814ba9d825ac8264",
+    "included_in_git": false
+  }
+]

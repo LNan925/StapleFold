@@ -1,0 +1,52 @@
+[
+  {
+    "path": "run_alphafold.py",
+    "bytes": 33034,
+    "sha256": "90bfc2615a7d51e7989b39311cb20e4b8ce1b9b8d6cc5354c2e9d0a26ee155bd"
+  },
+  {
+    "path": "src/alphafold3/common/folding_input.py",
+    "bytes": 58719,
+    "sha256": "2afbb447314203ab1f3d2a1b81c70ec500f436299c2dbb38f937254e1d463b1c"
+  },
+  {
+    "path": "src/alphafold3/constants/converters/ccd.pickle",
+    "bytes": 515250678,
+    "sha256": "e206c2d0dea7bd7642e57375f96526bac5db567c5bc6cd8846824406ec1220d9"
+  },
+  {
+    "path": "src/alphafold3/constants/converters/chemical_component_sets.pickle",
+    "bytes": 8342,
+    "sha256": "88ae322d27b8a2ab032852206587f78bdf61d9b2c8967d37a7e4b2d016081d3d"
+  },
+  {
+    "path": "src/alphafold3/constants/converters/components.cif",
+    "bytes": 488919582,
+    "sha256": "a9a42339ea6e767cc17eec06ddc44d96e529ea30f9fe6585e1d084a403e0ec0b"
+  },
+  {
+    "path": "src/alphafold3/cpp.cpython-311-x86_64-linux-gnu.so",
+    "bytes": 2765200,
+    "sha256": "7505c0cdbfe921b736581f53267e29f89c776cb8efa766adae3400fc6e97590d"
+  },
+  {
+    "path": "src/alphafold3/model/network/diffusion_head.py",
+    "bytes": 21935,
+    "sha256": "ad85f3e31b1775661828dfd51ae12c6e3f047b00371638b66abe9cdeb45490e6"
+  },
+  {
+    "path": "src/alphafold3/test_data/alphafold_run_outputs/run_alphafold_test_output_bucket_1024.pkl",
+    "bytes": 2149360,
+    "sha256": "d8e0f430d26973a8b6d40012381b6e99992b8314f4a371aa9fe3b536058630be"
+  },
+  {
+    "path": "src/alphafold3/test_data/alphafold_run_outputs/run_alphafold_test_output_bucket_default.pkl",
+    "bytes": 2149360,
+    "sha256": "b2dad473ac0f77e74c282ea42ef9a9c3185e68283aac79fd3104f09fa8aafc13"
+  },
+  {
+    "path": "src/alphafold3/test_data/featurised_example.pkl",
+    "bytes": 8356527,
+    "sha256": "9d606698f382a1d09f5db593e41e03d5e4a7d7f2791b2310bf55c19937a4b036"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "evidence_sha256": "f629b834caaa481a17ca3efd9826def44371bda3cc21e1867174eff31dda67aa",
+  "inference_commit": "bc6b3c672094dc7bdf737ed96d694afe280bb419",
+  "checker_commit": "0bd7341f794297046b02b6f610374ba5894d751e",
+  "python": "3.11.13",
+  "jax": "0.4.34",
+  "platform": "Linux-6.17.0-20-generic-x86_64-with-glibc2.39",
+  "source_sha256": {
+    "run_alphafold.py": "90bfc2615a7d51e7989b39311cb20e4b8ce1b9b8d6cc5354c2e9d0a26ee155bd",
+    "src/alphafold3/common/folding_input.py": "2afbb447314203ab1f3d2a1b81c70ec500f436299c2dbb38f937254e1d463b1c",
+    "src/alphafold3/model/network/diffusion_head.py": "ad85f3e31b1775661828dfd51ae12c6e3f047b00371638b66abe9cdeb45490e6"
+  },
+  "sample_models": 30,
+  "scope": "Fresh environment on original server; server-produced output report. Prediction CIFs not included in evidence archive; not independently reparsed locally.",
+  "geometry_or_accuracy_validated": false
+}

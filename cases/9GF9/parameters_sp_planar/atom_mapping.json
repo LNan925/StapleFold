@@ -1,0 +1,3182 @@
+[
+  {
+    "index": 0,
+    "unique_name": "C001",
+    "residue": 1,
+    "resname": "ACE",
+    "pdb_resname": "ACE",
+    "name": "C",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -0.133,
+      0.453,
+      0.0
+    ]
+  },
+  {
+    "index": 1,
+    "unique_name": "O002",
+    "residue": 1,
+    "resname": "ACE",
+    "pdb_resname": "ACE",
+    "name": "O",
+    "element": "O",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -1.113,
+      -0.252,
+      0.0
+    ]
+  },
+  {
+    "index": 2,
+    "unique_name": "C003",
+    "residue": 1,
+    "resname": "ACE",
+    "pdb_resname": "ACE",
+    "name": "CH3",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      1.241,
+      -0.167,
+      0.0
+    ]
+  },
+  {
+    "index": 3,
+    "unique_name": "N004",
+    "residue": 2,
+    "resname": "LYS",
+    "pdb_resname": "LYS",
+    "name": "N",
+    "element": "N",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      1.422,
+      1.796,
+      0.198
+    ]
+  },
+  {
+    "index": 4,
+    "unique_name": "C005",
+    "residue": 2,
+    "resname": "LYS",
+    "pdb_resname": "LYS",
+    "name": "CA",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "S",
+    "ideal": [
+      1.394,
+      0.355,
+      0.484
+    ]
+  },
+  {
+    "index": 5,
+    "unique_name": "C006",
+    "residue": 2,
+    "resname": "LYS",
+    "pdb_resname": "LYS",
+    "name": "C",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      2.657,
+      -0.284,
+      -0.032
+    ]
+  },
+  {
+    "index": 6,
+    "unique_name": "O007",
+    "residue": 2,
+    "resname": "LYS",
+    "pdb_resname": "LYS",
+    "name": "O",
+    "element": "O",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      3.316,
+      0.275,
+      -0.876
+    ]
+  },
+  {
+    "index": 7,
+    "unique_name": "C008",
+    "residue": 2,
+    "resname": "LYS",
+    "pdb_resname": "LYS",
+    "name": "CB",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      0.184,
+      -0.278,
+      -0.206
+    ]
+  },
+  {
+    "index": 8,
+    "unique_name": "C009",
+    "residue": 2,
+    "resname": "LYS",
+    "pdb_resname": "LYS",
+    "name": "CG",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -1.102,
+      0.282,
+      0.407
+    ]
+  },
+  {
+    "index": 9,
+    "unique_name": "C00A",
+    "residue": 2,
+    "resname": "LYS",
+    "pdb_resname": "LYS",
+    "name": "CD",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -2.313,
+      -0.351,
+      -0.283
+    ]
+  },
+  {
+    "index": 10,
+    "unique_name": "C00B",
+    "residue": 2,
+    "resname": "LYS",
+    "pdb_resname": "LYS",
+    "name": "CE",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -3.598,
+      0.208,
+      0.329
+    ]
+  },
+  {
+    "index": 11,
+    "unique_name": "N00C",
+    "residue": 2,
+    "resname": "LYS",
+    "pdb_resname": "LYS",
+    "name": "NZ",
+    "element": "N",
+    "formal_charge": 1,
+    "stereo": "N",
+    "ideal": [
+      -4.761,
+      -0.4,
+      -0.332
+    ]
+  },
+  {
+    "index": 12,
+    "unique_name": "N00D",
+    "residue": 3,
+    "resname": "GLU",
+    "pdb_resname": "GLU",
+    "name": "N",
+    "element": "N",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      1.199,
+      1.867,
+      -0.117
+    ]
+  },
+  {
+    "index": 13,
+    "unique_name": "C00E",
+    "residue": 3,
+    "resname": "GLU",
+    "pdb_resname": "GLU",
+    "name": "CA",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "S",
+    "ideal": [
+      1.138,
+      0.515,
+      0.453
+    ]
+  },
+  {
+    "index": 14,
+    "unique_name": "C00F",
+    "residue": 3,
+    "resname": "GLU",
+    "pdb_resname": "GLU",
+    "name": "C",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      2.364,
+      -0.26,
+      0.041
+    ]
+  },
+  {
+    "index": 15,
+    "unique_name": "O010",
+    "residue": 3,
+    "resname": "GLU",
+    "pdb_resname": "GLU",
+    "name": "O",
+    "element": "O",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      3.01,
+      0.096,
+      -0.916
+    ]
+  },
+  {
+    "index": 16,
+    "unique_name": "C011",
+    "residue": 3,
+    "resname": "GLU",
+    "pdb_resname": "GLU",
+    "name": "CB",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -0.113,
+      -0.2,
+      -0.062
+    ]
+  },
+  {
+    "index": 17,
+    "unique_name": "C012",
+    "residue": 3,
+    "resname": "GLU",
+    "pdb_resname": "GLU",
+    "name": "CG",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -1.36,
+      0.517,
+      0.461
+    ]
+  },
+  {
+    "index": 18,
+    "unique_name": "C013",
+    "residue": 3,
+    "resname": "GLU",
+    "pdb_resname": "GLU",
+    "name": "CD",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -2.593,
+      -0.187,
+      -0.046
+    ]
+  },
+  {
+    "index": 19,
+    "unique_name": "O014",
+    "residue": 3,
+    "resname": "GLU",
+    "pdb_resname": "GLU",
+    "name": "OE1",
+    "element": "O",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -2.485,
+      -1.161,
+      -0.753
+    ]
+  },
+  {
+    "index": 20,
+    "unique_name": "O015",
+    "residue": 3,
+    "resname": "GLU",
+    "pdb_resname": "GLU",
+    "name": "OE2",
+    "element": "O",
+    "formal_charge": -1,
+    "stereo": "N",
+    "ideal": [
+      -3.811,
+      0.269,
+      0.287
+    ]
+  },
+  {
+    "index": 21,
+    "unique_name": "N016",
+    "residue": 4,
+    "resname": "THR",
+    "pdb_resname": "THR",
+    "name": "N",
+    "element": "N",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      1.543,
+      -0.702,
+      0.43
+    ]
+  },
+  {
+    "index": 22,
+    "unique_name": "C017",
+    "residue": 4,
+    "resname": "THR",
+    "pdb_resname": "THR",
+    "name": "CA",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "S",
+    "ideal": [
+      0.122,
+      -0.706,
+      0.056
+    ]
+  },
+  {
+    "index": 23,
+    "unique_name": "C018",
+    "residue": 4,
+    "resname": "THR",
+    "pdb_resname": "THR",
+    "name": "C",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -0.038,
+      -0.09,
+      -1.309
+    ]
+  },
+  {
+    "index": 24,
+    "unique_name": "O019",
+    "residue": 4,
+    "resname": "THR",
+    "pdb_resname": "THR",
+    "name": "O",
+    "element": "O",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      0.732,
+      0.761,
+      -1.683
+    ]
+  },
+  {
+    "index": 25,
+    "unique_name": "C01A",
+    "residue": 4,
+    "resname": "THR",
+    "pdb_resname": "THR",
+    "name": "CB",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "R",
+    "ideal": [
+      -0.675,
+      0.104,
+      1.079
+    ]
+  },
+  {
+    "index": 26,
+    "unique_name": "O01B",
+    "residue": 4,
+    "resname": "THR",
+    "pdb_resname": "THR",
+    "name": "OG1",
+    "element": "O",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -0.193,
+      1.448,
+      1.103
+    ]
+  },
+  {
+    "index": 27,
+    "unique_name": "C01C",
+    "residue": 4,
+    "resname": "THR",
+    "pdb_resname": "THR",
+    "name": "CG2",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -0.511,
+      -0.521,
+      2.466
+    ]
+  },
+  {
+    "index": 28,
+    "unique_name": "N01D",
+    "residue": 5,
+    "resname": "ALA",
+    "pdb_resname": "ALA",
+    "name": "N",
+    "element": "N",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -0.966,
+      0.493,
+      1.5
+    ]
+  },
+  {
+    "index": 29,
+    "unique_name": "C01E",
+    "residue": 5,
+    "resname": "ALA",
+    "pdb_resname": "ALA",
+    "name": "CA",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "S",
+    "ideal": [
+      0.257,
+      0.418,
+      0.692
+    ]
+  },
+  {
+    "index": 30,
+    "unique_name": "C01F",
+    "residue": 5,
+    "resname": "ALA",
+    "pdb_resname": "ALA",
+    "name": "C",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -0.094,
+      0.017,
+      -0.716
+    ]
+  },
+  {
+    "index": 31,
+    "unique_name": "O020",
+    "residue": 5,
+    "resname": "ALA",
+    "pdb_resname": "ALA",
+    "name": "O",
+    "element": "O",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -1.056,
+      -0.682,
+      -0.923
+    ]
+  },
+  {
+    "index": 32,
+    "unique_name": "C021",
+    "residue": 5,
+    "resname": "ALA",
+    "pdb_resname": "ALA",
+    "name": "CB",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      1.204,
+      -0.62,
+      1.296
+    ]
+  },
+  {
+    "index": 33,
+    "unique_name": "N022",
+    "residue": 6,
+    "resname": "ALA",
+    "pdb_resname": "ALA",
+    "name": "N",
+    "element": "N",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -0.966,
+      0.493,
+      1.5
+    ]
+  },
+  {
+    "index": 34,
+    "unique_name": "C023",
+    "residue": 6,
+    "resname": "ALA",
+    "pdb_resname": "ALA",
+    "name": "CA",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "S",
+    "ideal": [
+      0.257,
+      0.418,
+      0.692
+    ]
+  },
+  {
+    "index": 35,
+    "unique_name": "C024",
+    "residue": 6,
+    "resname": "ALA",
+    "pdb_resname": "ALA",
+    "name": "C",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -0.094,
+      0.017,
+      -0.716
+    ]
+  },
+  {
+    "index": 36,
+    "unique_name": "O025",
+    "residue": 6,
+    "resname": "ALA",
+    "pdb_resname": "ALA",
+    "name": "O",
+    "element": "O",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -1.056,
+      -0.682,
+      -0.923
+    ]
+  },
+  {
+    "index": 37,
+    "unique_name": "C026",
+    "residue": 6,
+    "resname": "ALA",
+    "pdb_resname": "ALA",
+    "name": "CB",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      1.204,
+      -0.62,
+      1.296
+    ]
+  },
+  {
+    "index": 38,
+    "unique_name": "N027",
+    "residue": 7,
+    "resname": "ALA",
+    "pdb_resname": "ALA",
+    "name": "N",
+    "element": "N",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -0.966,
+      0.493,
+      1.5
+    ]
+  },
+  {
+    "index": 39,
+    "unique_name": "C028",
+    "residue": 7,
+    "resname": "ALA",
+    "pdb_resname": "ALA",
+    "name": "CA",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "S",
+    "ideal": [
+      0.257,
+      0.418,
+      0.692
+    ]
+  },
+  {
+    "index": 40,
+    "unique_name": "C029",
+    "residue": 7,
+    "resname": "ALA",
+    "pdb_resname": "ALA",
+    "name": "C",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -0.094,
+      0.017,
+      -0.716
+    ]
+  },
+  {
+    "index": 41,
+    "unique_name": "O02A",
+    "residue": 7,
+    "resname": "ALA",
+    "pdb_resname": "ALA",
+    "name": "O",
+    "element": "O",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -1.056,
+      -0.682,
+      -0.923
+    ]
+  },
+  {
+    "index": 42,
+    "unique_name": "C02B",
+    "residue": 7,
+    "resname": "ALA",
+    "pdb_resname": "ALA",
+    "name": "CB",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      1.204,
+      -0.62,
+      1.296
+    ]
+  },
+  {
+    "index": 43,
+    "unique_name": "N02C",
+    "residue": 8,
+    "resname": "NLE",
+    "pdb_resname": "NLE",
+    "name": "N",
+    "element": "N",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      0.72,
+      1.773,
+      0.288
+    ]
+  },
+  {
+    "index": 44,
+    "unique_name": "C02D",
+    "residue": 8,
+    "resname": "NLE",
+    "pdb_resname": "NLE",
+    "name": "CA",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "S",
+    "ideal": [
+      0.763,
+      0.319,
+      0.492
+    ]
+  },
+  {
+    "index": 45,
+    "unique_name": "C02E",
+    "residue": 8,
+    "resname": "NLE",
+    "pdb_resname": "NLE",
+    "name": "C",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      2.084,
+      -0.218,
+      0.003
+    ]
+  },
+  {
+    "index": 46,
+    "unique_name": "O02F",
+    "residue": 8,
+    "resname": "NLE",
+    "pdb_resname": "NLE",
+    "name": "O",
+    "element": "O",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      2.747,
+      0.426,
+      -0.776
+    ]
+  },
+  {
+    "index": 47,
+    "unique_name": "C030",
+    "residue": 8,
+    "resname": "NLE",
+    "pdb_resname": "NLE",
+    "name": "CB",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -0.375,
+      -0.34,
+      -0.289
+    ]
+  },
+  {
+    "index": 48,
+    "unique_name": "C031",
+    "residue": 8,
+    "resname": "NLE",
+    "pdb_resname": "NLE",
+    "name": "CG",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -1.718,
+      0.11,
+      0.29
+    ]
+  },
+  {
+    "index": 49,
+    "unique_name": "C032",
+    "residue": 8,
+    "resname": "NLE",
+    "pdb_resname": "NLE",
+    "name": "CD",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -2.857,
+      -0.549,
+      -0.491
+    ]
+  },
+  {
+    "index": 50,
+    "unique_name": "C033",
+    "residue": 8,
+    "resname": "NLE",
+    "pdb_resname": "NLE",
+    "name": "CE",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -4.2,
+      -0.099,
+      0.087
+    ]
+  },
+  {
+    "index": 51,
+    "unique_name": "N034",
+    "residue": 9,
+    "resname": "PHE",
+    "pdb_resname": "PHE",
+    "name": "N",
+    "element": "N",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      1.317,
+      0.962,
+      1.014
+    ]
+  },
+  {
+    "index": 52,
+    "unique_name": "C035",
+    "residue": 9,
+    "resname": "PHE",
+    "pdb_resname": "PHE",
+    "name": "CA",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "S",
+    "ideal": [
+      -0.02,
+      0.426,
+      1.3
+    ]
+  },
+  {
+    "index": 53,
+    "unique_name": "C036",
+    "residue": 9,
+    "resname": "PHE",
+    "pdb_resname": "PHE",
+    "name": "C",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -0.109,
+      0.047,
+      2.756
+    ]
+  },
+  {
+    "index": 54,
+    "unique_name": "O037",
+    "residue": 9,
+    "resname": "PHE",
+    "pdb_resname": "PHE",
+    "name": "O",
+    "element": "O",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      0.879,
+      -0.317,
+      3.346
+    ]
+  },
+  {
+    "index": 55,
+    "unique_name": "C038",
+    "residue": 9,
+    "resname": "PHE",
+    "pdb_resname": "PHE",
+    "name": "CB",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -0.27,
+      -0.809,
+      0.434
+    ]
+  },
+  {
+    "index": 56,
+    "unique_name": "C039",
+    "residue": 9,
+    "resname": "PHE",
+    "pdb_resname": "PHE",
+    "name": "CG",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -0.181,
+      -0.43,
+      -1.02
+    ]
+  },
+  {
+    "index": 57,
+    "unique_name": "C03A",
+    "residue": 9,
+    "resname": "PHE",
+    "pdb_resname": "PHE",
+    "name": "CD1",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      1.031,
+      -0.498,
+      -1.68
+    ]
+  },
+  {
+    "index": 58,
+    "unique_name": "C03B",
+    "residue": 9,
+    "resname": "PHE",
+    "pdb_resname": "PHE",
+    "name": "CD2",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -1.314,
+      -0.018,
+      -1.698
+    ]
+  },
+  {
+    "index": 59,
+    "unique_name": "C03C",
+    "residue": 9,
+    "resname": "PHE",
+    "pdb_resname": "PHE",
+    "name": "CE1",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      1.112,
+      -0.15,
+      -3.015
+    ]
+  },
+  {
+    "index": 60,
+    "unique_name": "C03D",
+    "residue": 9,
+    "resname": "PHE",
+    "pdb_resname": "PHE",
+    "name": "CE2",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -1.231,
+      0.333,
+      -3.032
+    ]
+  },
+  {
+    "index": 61,
+    "unique_name": "C03E",
+    "residue": 9,
+    "resname": "PHE",
+    "pdb_resname": "PHE",
+    "name": "CZ",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -0.018,
+      0.265,
+      -3.691
+    ]
+  },
+  {
+    "index": 62,
+    "unique_name": "N03F",
+    "residue": 10,
+    "resname": "GLU",
+    "pdb_resname": "GLU",
+    "name": "N",
+    "element": "N",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      1.199,
+      1.867,
+      -0.117
+    ]
+  },
+  {
+    "index": 63,
+    "unique_name": "C040",
+    "residue": 10,
+    "resname": "GLU",
+    "pdb_resname": "GLU",
+    "name": "CA",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "S",
+    "ideal": [
+      1.138,
+      0.515,
+      0.453
+    ]
+  },
+  {
+    "index": 64,
+    "unique_name": "C041",
+    "residue": 10,
+    "resname": "GLU",
+    "pdb_resname": "GLU",
+    "name": "C",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      2.364,
+      -0.26,
+      0.041
+    ]
+  },
+  {
+    "index": 65,
+    "unique_name": "O042",
+    "residue": 10,
+    "resname": "GLU",
+    "pdb_resname": "GLU",
+    "name": "O",
+    "element": "O",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      3.01,
+      0.096,
+      -0.916
+    ]
+  },
+  {
+    "index": 66,
+    "unique_name": "C043",
+    "residue": 10,
+    "resname": "GLU",
+    "pdb_resname": "GLU",
+    "name": "CB",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -0.113,
+      -0.2,
+      -0.062
+    ]
+  },
+  {
+    "index": 67,
+    "unique_name": "C044",
+    "residue": 10,
+    "resname": "GLU",
+    "pdb_resname": "GLU",
+    "name": "CG",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -1.36,
+      0.517,
+      0.461
+    ]
+  },
+  {
+    "index": 68,
+    "unique_name": "C045",
+    "residue": 10,
+    "resname": "GLU",
+    "pdb_resname": "GLU",
+    "name": "CD",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -2.593,
+      -0.187,
+      -0.046
+    ]
+  },
+  {
+    "index": 69,
+    "unique_name": "O046",
+    "residue": 10,
+    "resname": "GLU",
+    "pdb_resname": "GLU",
+    "name": "OE1",
+    "element": "O",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -2.485,
+      -1.161,
+      -0.753
+    ]
+  },
+  {
+    "index": 70,
+    "unique_name": "O047",
+    "residue": 10,
+    "resname": "GLU",
+    "pdb_resname": "GLU",
+    "name": "OE2",
+    "element": "O",
+    "formal_charge": -1,
+    "stereo": "N",
+    "ideal": [
+      -3.811,
+      0.269,
+      0.287
+    ]
+  },
+  {
+    "index": 71,
+    "unique_name": "N048",
+    "residue": 11,
+    "resname": "HRG",
+    "pdb_resname": "HRG",
+    "name": "N",
+    "element": "N",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      2.823,
+      1.769,
+      -0.298
+    ]
+  },
+  {
+    "index": 72,
+    "unique_name": "C049",
+    "residue": 11,
+    "resname": "HRG",
+    "pdb_resname": "HRG",
+    "name": "CA",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "S",
+    "ideal": [
+      2.8,
+      0.458,
+      0.365
+    ]
+  },
+  {
+    "index": 73,
+    "unique_name": "C04A",
+    "residue": 11,
+    "resname": "HRG",
+    "pdb_resname": "HRG",
+    "name": "CB",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      1.607,
+      -0.351,
+      -0.147
+    ]
+  },
+  {
+    "index": 74,
+    "unique_name": "C04B",
+    "residue": 11,
+    "resname": "HRG",
+    "pdb_resname": "HRG",
+    "name": "CG",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -0.887,
+      -0.473,
+      -0.24
+    ]
+  },
+  {
+    "index": 75,
+    "unique_name": "C04C",
+    "residue": 11,
+    "resname": "HRG",
+    "pdb_resname": "HRG",
+    "name": "CG'",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      0.307,
+      0.337,
+      0.272
+    ]
+  },
+  {
+    "index": 76,
+    "unique_name": "C04D",
+    "residue": 11,
+    "resname": "HRG",
+    "pdb_resname": "HRG",
+    "name": "CD",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -2.187,
+      0.216,
+      0.179
+    ]
+  },
+  {
+    "index": 77,
+    "unique_name": "N04E",
+    "residue": 11,
+    "resname": "HRG",
+    "pdb_resname": "HRG",
+    "name": "NE",
+    "element": "N",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -3.33,
+      -0.56,
+      -0.31
+    ]
+  },
+  {
+    "index": 78,
+    "unique_name": "C04F",
+    "residue": 11,
+    "resname": "HRG",
+    "pdb_resname": "HRG",
+    "name": "CZ",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -4.611,
+      -0.133,
+      -0.054
+    ]
+  },
+  {
+    "index": 79,
+    "unique_name": "N050",
+    "residue": 11,
+    "resname": "HRG",
+    "pdb_resname": "HRG",
+    "name": "NH1",
+    "element": "N",
+    "formal_charge": 1,
+    "stereo": "N",
+    "ideal": [
+      -5.628,
+      -0.822,
+      -0.49
+    ]
+  },
+  {
+    "index": 80,
+    "unique_name": "N051",
+    "residue": 11,
+    "resname": "HRG",
+    "pdb_resname": "HRG",
+    "name": "NH2",
+    "element": "N",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -4.82,
+      1.022,
+      0.663
+    ]
+  },
+  {
+    "index": 81,
+    "unique_name": "C052",
+    "residue": 11,
+    "resname": "HRG",
+    "pdb_resname": "HRG",
+    "name": "C",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      4.077,
+      -0.281,
+      0.059
+    ]
+  },
+  {
+    "index": 82,
+    "unique_name": "O053",
+    "residue": 11,
+    "resname": "HRG",
+    "pdb_resname": "HRG",
+    "name": "O",
+    "element": "O",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      4.747,
+      0.038,
+      -0.894
+    ]
+  },
+  {
+    "index": 83,
+    "unique_name": "N054",
+    "residue": 12,
+    "resname": "GLN",
+    "pdb_resname": "GLN",
+    "name": "N",
+    "element": "N",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      1.858,
+      -0.148,
+      1.125
+    ]
+  },
+  {
+    "index": 84,
+    "unique_name": "C055",
+    "residue": 12,
+    "resname": "GLN",
+    "pdb_resname": "GLN",
+    "name": "CA",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "S",
+    "ideal": [
+      0.517,
+      0.451,
+      1.112
+    ]
+  },
+  {
+    "index": 85,
+    "unique_name": "C056",
+    "residue": 12,
+    "resname": "GLN",
+    "pdb_resname": "GLN",
+    "name": "C",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -0.236,
+      0.022,
+      2.344
+    ]
+  },
+  {
+    "index": 86,
+    "unique_name": "O057",
+    "residue": 12,
+    "resname": "GLN",
+    "pdb_resname": "GLN",
+    "name": "O",
+    "element": "O",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -0.005,
+      -1.049,
+      2.851
+    ]
+  },
+  {
+    "index": 87,
+    "unique_name": "C058",
+    "residue": 12,
+    "resname": "GLN",
+    "pdb_resname": "GLN",
+    "name": "CB",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -0.236,
+      -0.013,
+      -0.135
+    ]
+  },
+  {
+    "index": 88,
+    "unique_name": "C059",
+    "residue": 12,
+    "resname": "GLN",
+    "pdb_resname": "GLN",
+    "name": "CG",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      0.529,
+      0.421,
+      -1.385
+    ]
+  },
+  {
+    "index": 89,
+    "unique_name": "C05A",
+    "residue": 12,
+    "resname": "GLN",
+    "pdb_resname": "GLN",
+    "name": "CD",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -0.213,
+      -0.036,
+      -2.614
+    ]
+  },
+  {
+    "index": 90,
+    "unique_name": "O05B",
+    "residue": 12,
+    "resname": "GLN",
+    "pdb_resname": "GLN",
+    "name": "OE1",
+    "element": "O",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -1.252,
+      -0.65,
+      -2.5
+    ]
+  },
+  {
+    "index": 91,
+    "unique_name": "N05C",
+    "residue": 12,
+    "resname": "GLN",
+    "pdb_resname": "GLN",
+    "name": "NE2",
+    "element": "N",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      0.277,
+      0.236,
+      -3.839
+    ]
+  },
+  {
+    "index": 92,
+    "unique_name": "N05D",
+    "residue": 13,
+    "resname": "HIS",
+    "pdb_resname": "HIS",
+    "name": "N",
+    "element": "N",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -0.04,
+      -1.21,
+      0.053
+    ]
+  },
+  {
+    "index": 93,
+    "unique_name": "C05E",
+    "residue": 13,
+    "resname": "HIS",
+    "pdb_resname": "HIS",
+    "name": "CA",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "S",
+    "ideal": [
+      1.172,
+      -1.709,
+      0.652
+    ]
+  },
+  {
+    "index": 94,
+    "unique_name": "C05F",
+    "residue": 13,
+    "resname": "HIS",
+    "pdb_resname": "HIS",
+    "name": "C",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      1.083,
+      -3.207,
+      0.905
+    ]
+  },
+  {
+    "index": 95,
+    "unique_name": "O060",
+    "residue": 13,
+    "resname": "HIS",
+    "pdb_resname": "HIS",
+    "name": "O",
+    "element": "O",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      0.04,
+      -3.77,
+      1.222
+    ]
+  },
+  {
+    "index": 96,
+    "unique_name": "C061",
+    "residue": 13,
+    "resname": "HIS",
+    "pdb_resname": "HIS",
+    "name": "CB",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      1.484,
+      -0.975,
+      1.962
+    ]
+  },
+  {
+    "index": 97,
+    "unique_name": "C062",
+    "residue": 13,
+    "resname": "HIS",
+    "pdb_resname": "HIS",
+    "name": "CG",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      2.94,
+      -1.06,
+      2.353
+    ]
+  },
+  {
+    "index": 98,
+    "unique_name": "N063",
+    "residue": 13,
+    "resname": "HIS",
+    "pdb_resname": "HIS",
+    "name": "ND1",
+    "element": "N",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      3.38,
+      -2.075,
+      3.129
+    ]
+  },
+  {
+    "index": 99,
+    "unique_name": "C064",
+    "residue": 13,
+    "resname": "HIS",
+    "pdb_resname": "HIS",
+    "name": "CD2",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      3.96,
+      -0.251,
+      2.046
+    ]
+  },
+  {
+    "index": 100,
+    "unique_name": "C065",
+    "residue": 13,
+    "resname": "HIS",
+    "pdb_resname": "HIS",
+    "name": "CE1",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      4.693,
+      -1.908,
+      3.317
+    ]
+  },
+  {
+    "index": 101,
+    "unique_name": "N066",
+    "residue": 13,
+    "resname": "HIS",
+    "pdb_resname": "HIS",
+    "name": "NE2",
+    "element": "N",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      5.058,
+      -0.801,
+      2.662
+    ]
+  },
+  {
+    "index": 102,
+    "unique_name": "N067",
+    "residue": 14,
+    "resname": "MET",
+    "pdb_resname": "MET",
+    "name": "N",
+    "element": "N",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -1.816,
+      0.142,
+      -1.166
+    ]
+  },
+  {
+    "index": 103,
+    "unique_name": "C068",
+    "residue": 14,
+    "resname": "MET",
+    "pdb_resname": "MET",
+    "name": "CA",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "S",
+    "ideal": [
+      -0.392,
+      0.499,
+      -1.214
+    ]
+  },
+  {
+    "index": 104,
+    "unique_name": "C069",
+    "residue": 14,
+    "resname": "MET",
+    "pdb_resname": "MET",
+    "name": "C",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      0.206,
+      0.002,
+      -2.504
+    ]
+  },
+  {
+    "index": 105,
+    "unique_name": "O06A",
+    "residue": 14,
+    "resname": "MET",
+    "pdb_resname": "MET",
+    "name": "O",
+    "element": "O",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -0.236,
+      -0.989,
+      -3.033
+    ]
+  },
+  {
+    "index": 106,
+    "unique_name": "C06B",
+    "residue": 14,
+    "resname": "MET",
+    "pdb_resname": "MET",
+    "name": "CB",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      0.334,
+      -0.145,
+      -0.032
+    ]
+  },
+  {
+    "index": 107,
+    "unique_name": "C06C",
+    "residue": 14,
+    "resname": "MET",
+    "pdb_resname": "MET",
+    "name": "CG",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -0.273,
+      0.359,
+      1.277
+    ]
+  },
+  {
+    "index": 108,
+    "unique_name": "S06D",
+    "residue": 14,
+    "resname": "MET",
+    "pdb_resname": "MET",
+    "name": "SD",
+    "element": "S",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      0.589,
+      -0.405,
+      2.678
+    ]
+  },
+  {
+    "index": 109,
+    "unique_name": "C06E",
+    "residue": 14,
+    "resname": "MET",
+    "pdb_resname": "MET",
+    "name": "CE",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -0.314,
+      0.353,
+      4.056
+    ]
+  },
+  {
+    "index": 110,
+    "unique_name": "N06F",
+    "residue": 15,
+    "resname": "ASP",
+    "pdb_resname": "ASP",
+    "name": "N",
+    "element": "N",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -0.317,
+      1.688,
+      0.066
+    ]
+  },
+  {
+    "index": 111,
+    "unique_name": "C070",
+    "residue": 15,
+    "resname": "ASP",
+    "pdb_resname": "ASP",
+    "name": "CA",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "S",
+    "ideal": [
+      -0.47,
+      0.286,
+      -0.344
+    ]
+  },
+  {
+    "index": 112,
+    "unique_name": "C071",
+    "residue": 15,
+    "resname": "ASP",
+    "pdb_resname": "ASP",
+    "name": "C",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -1.868,
+      -0.18,
+      -0.029
+    ]
+  },
+  {
+    "index": 113,
+    "unique_name": "O072",
+    "residue": 15,
+    "resname": "ASP",
+    "pdb_resname": "ASP",
+    "name": "O",
+    "element": "O",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -2.534,
+      0.415,
+      0.786
+    ]
+  },
+  {
+    "index": 114,
+    "unique_name": "C073",
+    "residue": 15,
+    "resname": "ASP",
+    "pdb_resname": "ASP",
+    "name": "CB",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      0.539,
+      -0.58,
+      0.413
+    ]
+  },
+  {
+    "index": 115,
+    "unique_name": "C074",
+    "residue": 15,
+    "resname": "ASP",
+    "pdb_resname": "ASP",
+    "name": "CG",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      1.938,
+      -0.195,
+      0.004
+    ]
+  },
+  {
+    "index": 116,
+    "unique_name": "O075",
+    "residue": 15,
+    "resname": "ASP",
+    "pdb_resname": "ASP",
+    "name": "OD1",
+    "element": "O",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      2.109,
+      0.681,
+      -0.81
+    ]
+  },
+  {
+    "index": 117,
+    "unique_name": "O076",
+    "residue": 15,
+    "resname": "ASP",
+    "pdb_resname": "ASP",
+    "name": "OD2",
+    "element": "O",
+    "formal_charge": -1,
+    "stereo": "N",
+    "ideal": [
+      2.992,
+      -0.826,
+      0.543
+    ]
+  },
+  {
+    "index": 118,
+    "unique_name": "N077",
+    "residue": 16,
+    "resname": "SER",
+    "pdb_resname": "SER",
+    "name": "N",
+    "element": "N",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      1.525,
+      0.493,
+      -0.608
+    ]
+  },
+  {
+    "index": 119,
+    "unique_name": "C078",
+    "residue": 16,
+    "resname": "SER",
+    "pdb_resname": "SER",
+    "name": "CA",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "S",
+    "ideal": [
+      0.1,
+      0.469,
+      -0.252
+    ]
+  },
+  {
+    "index": 120,
+    "unique_name": "C079",
+    "residue": 16,
+    "resname": "SER",
+    "pdb_resname": "SER",
+    "name": "C",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -0.053,
+      0.004,
+      1.173
+    ]
+  },
+  {
+    "index": 121,
+    "unique_name": "O07A",
+    "residue": 16,
+    "resname": "SER",
+    "pdb_resname": "SER",
+    "name": "O",
+    "element": "O",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      0.751,
+      -0.76,
+      1.649
+    ]
+  },
+  {
+    "index": 122,
+    "unique_name": "C07B",
+    "residue": 16,
+    "resname": "SER",
+    "pdb_resname": "SER",
+    "name": "CB",
+    "element": "C",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -0.642,
+      -0.489,
+      -1.184
+    ]
+  },
+  {
+    "index": 123,
+    "unique_name": "O07C",
+    "residue": 16,
+    "resname": "SER",
+    "pdb_resname": "SER",
+    "name": "OG",
+    "element": "O",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      -0.496,
+      -0.049,
+      -2.535
+    ]
+  },
+  {
+    "index": 124,
+    "unique_name": "N07D",
+    "residue": 17,
+    "resname": "NH2CAP",
+    "pdb_resname": "NH2",
+    "name": "N",
+    "element": "N",
+    "formal_charge": 0,
+    "stereo": "N",
+    "ideal": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "index": 125,
+    "unique_name": "H07E",
+    "residue": 1,
+    "resname": "ACE",
+    "pdb_resname": "ACE",
+    "name": "H07E",
+    "element": "H",
+    "parent_index": 2
+  },
+  {
+    "index": 126,
+    "unique_name": "H07F",
+    "residue": 1,
+    "resname": "ACE",
+    "pdb_resname": "ACE",
+    "name": "H07F",
+    "element": "H",
+    "parent_index": 2
+  },
+  {
+    "index": 127,
+    "unique_name": "H080",
+    "residue": 1,
+    "resname": "ACE",
+    "pdb_resname": "ACE",
+    "name": "H080",
+    "element": "H",
+    "parent_index": 2
+  },
+  {
+    "index": 128,
+    "unique_name": "H081",
+    "residue": 2,
+    "resname": "LYS",
+    "pdb_resname": "LYS",
+    "name": "H081",
+    "element": "H",
+    "parent_index": 3
+  },
+  {
+    "index": 129,
+    "unique_name": "H082",
+    "residue": 2,
+    "resname": "LYS",
+    "pdb_resname": "LYS",
+    "name": "H082",
+    "element": "H",
+    "parent_index": 4
+  },
+  {
+    "index": 130,
+    "unique_name": "H083",
+    "residue": 2,
+    "resname": "LYS",
+    "pdb_resname": "LYS",
+    "name": "H083",
+    "element": "H",
+    "parent_index": 7
+  },
+  {
+    "index": 131,
+    "unique_name": "H084",
+    "residue": 2,
+    "resname": "LYS",
+    "pdb_resname": "LYS",
+    "name": "H084",
+    "element": "H",
+    "parent_index": 7
+  },
+  {
+    "index": 132,
+    "unique_name": "H085",
+    "residue": 2,
+    "resname": "LYS",
+    "pdb_resname": "LYS",
+    "name": "H085",
+    "element": "H",
+    "parent_index": 8
+  },
+  {
+    "index": 133,
+    "unique_name": "H086",
+    "residue": 2,
+    "resname": "LYS",
+    "pdb_resname": "LYS",
+    "name": "H086",
+    "element": "H",
+    "parent_index": 8
+  },
+  {
+    "index": 134,
+    "unique_name": "H087",
+    "residue": 2,
+    "resname": "LYS",
+    "pdb_resname": "LYS",
+    "name": "H087",
+    "element": "H",
+    "parent_index": 9
+  },
+  {
+    "index": 135,
+    "unique_name": "H088",
+    "residue": 2,
+    "resname": "LYS",
+    "pdb_resname": "LYS",
+    "name": "H088",
+    "element": "H",
+    "parent_index": 9
+  },
+  {
+    "index": 136,
+    "unique_name": "H089",
+    "residue": 2,
+    "resname": "LYS",
+    "pdb_resname": "LYS",
+    "name": "H089",
+    "element": "H",
+    "parent_index": 10
+  },
+  {
+    "index": 137,
+    "unique_name": "H08A",
+    "residue": 2,
+    "resname": "LYS",
+    "pdb_resname": "LYS",
+    "name": "H08A",
+    "element": "H",
+    "parent_index": 10
+  },
+  {
+    "index": 138,
+    "unique_name": "H08B",
+    "residue": 2,
+    "resname": "LYS",
+    "pdb_resname": "LYS",
+    "name": "H08B",
+    "element": "H",
+    "parent_index": 11
+  },
+  {
+    "index": 139,
+    "unique_name": "H08C",
+    "residue": 2,
+    "resname": "LYS",
+    "pdb_resname": "LYS",
+    "name": "H08C",
+    "element": "H",
+    "parent_index": 11
+  },
+  {
+    "index": 140,
+    "unique_name": "H08D",
+    "residue": 2,
+    "resname": "LYS",
+    "pdb_resname": "LYS",
+    "name": "H08D",
+    "element": "H",
+    "parent_index": 11
+  },
+  {
+    "index": 141,
+    "unique_name": "H08E",
+    "residue": 3,
+    "resname": "GLU",
+    "pdb_resname": "GLU",
+    "name": "H08E",
+    "element": "H",
+    "parent_index": 12
+  },
+  {
+    "index": 142,
+    "unique_name": "H08F",
+    "residue": 3,
+    "resname": "GLU",
+    "pdb_resname": "GLU",
+    "name": "H08F",
+    "element": "H",
+    "parent_index": 13
+  },
+  {
+    "index": 143,
+    "unique_name": "H090",
+    "residue": 3,
+    "resname": "GLU",
+    "pdb_resname": "GLU",
+    "name": "H090",
+    "element": "H",
+    "parent_index": 16
+  },
+  {
+    "index": 144,
+    "unique_name": "H091",
+    "residue": 3,
+    "resname": "GLU",
+    "pdb_resname": "GLU",
+    "name": "H091",
+    "element": "H",
+    "parent_index": 16
+  },
+  {
+    "index": 145,
+    "unique_name": "H092",
+    "residue": 3,
+    "resname": "GLU",
+    "pdb_resname": "GLU",
+    "name": "H092",
+    "element": "H",
+    "parent_index": 17
+  },
+  {
+    "index": 146,
+    "unique_name": "H093",
+    "residue": 3,
+    "resname": "GLU",
+    "pdb_resname": "GLU",
+    "name": "H093",
+    "element": "H",
+    "parent_index": 17
+  },
+  {
+    "index": 147,
+    "unique_name": "H094",
+    "residue": 4,
+    "resname": "THR",
+    "pdb_resname": "THR",
+    "name": "H094",
+    "element": "H",
+    "parent_index": 21
+  },
+  {
+    "index": 148,
+    "unique_name": "H095",
+    "residue": 4,
+    "resname": "THR",
+    "pdb_resname": "THR",
+    "name": "H095",
+    "element": "H",
+    "parent_index": 22
+  },
+  {
+    "index": 149,
+    "unique_name": "H096",
+    "residue": 4,
+    "resname": "THR",
+    "pdb_resname": "THR",
+    "name": "H096",
+    "element": "H",
+    "parent_index": 25
+  },
+  {
+    "index": 150,
+    "unique_name": "H097",
+    "residue": 4,
+    "resname": "THR",
+    "pdb_resname": "THR",
+    "name": "H097",
+    "element": "H",
+    "parent_index": 26
+  },
+  {
+    "index": 151,
+    "unique_name": "H098",
+    "residue": 4,
+    "resname": "THR",
+    "pdb_resname": "THR",
+    "name": "H098",
+    "element": "H",
+    "parent_index": 27
+  },
+  {
+    "index": 152,
+    "unique_name": "H099",
+    "residue": 4,
+    "resname": "THR",
+    "pdb_resname": "THR",
+    "name": "H099",
+    "element": "H",
+    "parent_index": 27
+  },
+  {
+    "index": 153,
+    "unique_name": "H09A",
+    "residue": 4,
+    "resname": "THR",
+    "pdb_resname": "THR",
+    "name": "H09A",
+    "element": "H",
+    "parent_index": 27
+  },
+  {
+    "index": 154,
+    "unique_name": "H09B",
+    "residue": 5,
+    "resname": "ALA",
+    "pdb_resname": "ALA",
+    "name": "H09B",
+    "element": "H",
+    "parent_index": 28
+  },
+  {
+    "index": 155,
+    "unique_name": "H09C",
+    "residue": 5,
+    "resname": "ALA",
+    "pdb_resname": "ALA",
+    "name": "H09C",
+    "element": "H",
+    "parent_index": 29
+  },
+  {
+    "index": 156,
+    "unique_name": "H09D",
+    "residue": 5,
+    "resname": "ALA",
+    "pdb_resname": "ALA",
+    "name": "H09D",
+    "element": "H",
+    "parent_index": 32
+  },
+  {
+    "index": 157,
+    "unique_name": "H09E",
+    "residue": 5,
+    "resname": "ALA",
+    "pdb_resname": "ALA",
+    "name": "H09E",
+    "element": "H",
+    "parent_index": 32
+  },
+  {
+    "index": 158,
+    "unique_name": "H09F",
+    "residue": 5,
+    "resname": "ALA",
+    "pdb_resname": "ALA",
+    "name": "H09F",
+    "element": "H",
+    "parent_index": 32
+  },
+  {
+    "index": 159,
+    "unique_name": "H0A0",
+    "residue": 6,
+    "resname": "ALA",
+    "pdb_resname": "ALA",
+    "name": "H0A0",
+    "element": "H",
+    "parent_index": 33
+  },
+  {
+    "index": 160,
+    "unique_name": "H0A1",
+    "residue": 6,
+    "resname": "ALA",
+    "pdb_resname": "ALA",
+    "name": "H0A1",
+    "element": "H",
+    "parent_index": 34
+  },
+  {
+    "index": 161,
+    "unique_name": "H0A2",
+    "residue": 6,
+    "resname": "ALA",
+    "pdb_resname": "ALA",
+    "name": "H0A2",
+    "element": "H",
+    "parent_index": 37
+  },
+  {
+    "index": 162,
+    "unique_name": "H0A3",
+    "residue": 6,
+    "resname": "ALA",
+    "pdb_resname": "ALA",
+    "name": "H0A3",
+    "element": "H",
+    "parent_index": 37
+  },
+  {
+    "index": 163,
+    "unique_name": "H0A4",
+    "residue": 6,
+    "resname": "ALA",
+    "pdb_resname": "ALA",
+    "name": "H0A4",
+    "element": "H",
+    "parent_index": 37
+  },
+  {
+    "index": 164,
+    "unique_name": "H0A5",
+    "residue": 7,
+    "resname": "ALA",
+    "pdb_resname": "ALA",
+    "name": "H0A5",
+    "element": "H",
+    "parent_index": 38
+  },
+  {
+    "index": 165,
+    "unique_name": "H0A6",
+    "residue": 7,
+    "resname": "ALA",
+    "pdb_resname": "ALA",
+    "name": "H0A6",
+    "element": "H",
+    "parent_index": 39
+  },
+  {
+    "index": 166,
+    "unique_name": "H0A7",
+    "residue": 7,
+    "resname": "ALA",
+    "pdb_resname": "ALA",
+    "name": "H0A7",
+    "element": "H",
+    "parent_index": 42
+  },
+  {
+    "index": 167,
+    "unique_name": "H0A8",
+    "residue": 7,
+    "resname": "ALA",
+    "pdb_resname": "ALA",
+    "name": "H0A8",
+    "element": "H",
+    "parent_index": 42
+  },
+  {
+    "index": 168,
+    "unique_name": "H0A9",
+    "residue": 7,
+    "resname": "ALA",
+    "pdb_resname": "ALA",
+    "name": "H0A9",
+    "element": "H",
+    "parent_index": 42
+  },
+  {
+    "index": 169,
+    "unique_name": "H0AA",
+    "residue": 8,
+    "resname": "NLE",
+    "pdb_resname": "NLE",
+    "name": "H0AA",
+    "element": "H",
+    "parent_index": 43
+  },
+  {
+    "index": 170,
+    "unique_name": "H0AB",
+    "residue": 8,
+    "resname": "NLE",
+    "pdb_resname": "NLE",
+    "name": "H0AB",
+    "element": "H",
+    "parent_index": 44
+  },
+  {
+    "index": 171,
+    "unique_name": "H0AC",
+    "residue": 8,
+    "resname": "NLE",
+    "pdb_resname": "NLE",
+    "name": "H0AC",
+    "element": "H",
+    "parent_index": 47
+  },
+  {
+    "index": 172,
+    "unique_name": "H0AD",
+    "residue": 8,
+    "resname": "NLE",
+    "pdb_resname": "NLE",
+    "name": "H0AD",
+    "element": "H",
+    "parent_index": 47
+  },
+  {
+    "index": 173,
+    "unique_name": "H0AE",
+    "residue": 8,
+    "resname": "NLE",
+    "pdb_resname": "NLE",
+    "name": "H0AE",
+    "element": "H",
+    "parent_index": 48
+  },
+  {
+    "index": 174,
+    "unique_name": "H0AF",
+    "residue": 8,
+    "resname": "NLE",
+    "pdb_resname": "NLE",
+    "name": "H0AF",
+    "element": "H",
+    "parent_index": 48
+  },
+  {
+    "index": 175,
+    "unique_name": "H0B0",
+    "residue": 8,
+    "resname": "NLE",
+    "pdb_resname": "NLE",
+    "name": "H0B0",
+    "element": "H",
+    "parent_index": 49
+  },
+  {
+    "index": 176,
+    "unique_name": "H0B1",
+    "residue": 8,
+    "resname": "NLE",
+    "pdb_resname": "NLE",
+    "name": "H0B1",
+    "element": "H",
+    "parent_index": 49
+  },
+  {
+    "index": 177,
+    "unique_name": "H0B2",
+    "residue": 8,
+    "resname": "NLE",
+    "pdb_resname": "NLE",
+    "name": "H0B2",
+    "element": "H",
+    "parent_index": 50
+  },
+  {
+    "index": 178,
+    "unique_name": "H0B3",
+    "residue": 8,
+    "resname": "NLE",
+    "pdb_resname": "NLE",
+    "name": "H0B3",
+    "element": "H",
+    "parent_index": 50
+  },
+  {
+    "index": 179,
+    "unique_name": "H0B4",
+    "residue": 9,
+    "resname": "PHE",
+    "pdb_resname": "PHE",
+    "name": "H0B4",
+    "element": "H",
+    "parent_index": 51
+  },
+  {
+    "index": 180,
+    "unique_name": "H0B5",
+    "residue": 9,
+    "resname": "PHE",
+    "pdb_resname": "PHE",
+    "name": "H0B5",
+    "element": "H",
+    "parent_index": 52
+  },
+  {
+    "index": 181,
+    "unique_name": "H0B6",
+    "residue": 9,
+    "resname": "PHE",
+    "pdb_resname": "PHE",
+    "name": "H0B6",
+    "element": "H",
+    "parent_index": 55
+  },
+  {
+    "index": 182,
+    "unique_name": "H0B7",
+    "residue": 9,
+    "resname": "PHE",
+    "pdb_resname": "PHE",
+    "name": "H0B7",
+    "element": "H",
+    "parent_index": 55
+  },
+  {
+    "index": 183,
+    "unique_name": "H0B8",
+    "residue": 9,
+    "resname": "PHE",
+    "pdb_resname": "PHE",
+    "name": "H0B8",
+    "element": "H",
+    "parent_index": 57
+  },
+  {
+    "index": 184,
+    "unique_name": "H0B9",
+    "residue": 9,
+    "resname": "PHE",
+    "pdb_resname": "PHE",
+    "name": "H0B9",
+    "element": "H",
+    "parent_index": 58
+  },
+  {
+    "index": 185,
+    "unique_name": "H0BA",
+    "residue": 9,
+    "resname": "PHE",
+    "pdb_resname": "PHE",
+    "name": "H0BA",
+    "element": "H",
+    "parent_index": 59
+  },
+  {
+    "index": 186,
+    "unique_name": "H0BB",
+    "residue": 9,
+    "resname": "PHE",
+    "pdb_resname": "PHE",
+    "name": "H0BB",
+    "element": "H",
+    "parent_index": 60
+  },
+  {
+    "index": 187,
+    "unique_name": "H0BC",
+    "residue": 9,
+    "resname": "PHE",
+    "pdb_resname": "PHE",
+    "name": "H0BC",
+    "element": "H",
+    "parent_index": 61
+  },
+  {
+    "index": 188,
+    "unique_name": "H0BD",
+    "residue": 10,
+    "resname": "GLU",
+    "pdb_resname": "GLU",
+    "name": "H0BD",
+    "element": "H",
+    "parent_index": 62
+  },
+  {
+    "index": 189,
+    "unique_name": "H0BE",
+    "residue": 10,
+    "resname": "GLU",
+    "pdb_resname": "GLU",
+    "name": "H0BE",
+    "element": "H",
+    "parent_index": 63
+  },
+  {
+    "index": 190,
+    "unique_name": "H0BF",
+    "residue": 10,
+    "resname": "GLU",
+    "pdb_resname": "GLU",
+    "name": "H0BF",
+    "element": "H",
+    "parent_index": 66
+  },
+  {
+    "index": 191,
+    "unique_name": "H0C0",
+    "residue": 10,
+    "resname": "GLU",
+    "pdb_resname": "GLU",
+    "name": "H0C0",
+    "element": "H",
+    "parent_index": 66
+  },
+  {
+    "index": 192,
+    "unique_name": "H0C1",
+    "residue": 10,
+    "resname": "GLU",
+    "pdb_resname": "GLU",
+    "name": "H0C1",
+    "element": "H",
+    "parent_index": 67
+  },
+  {
+    "index": 193,
+    "unique_name": "H0C2",
+    "residue": 10,
+    "resname": "GLU",
+    "pdb_resname": "GLU",
+    "name": "H0C2",
+    "element": "H",
+    "parent_index": 67
+  },
+  {
+    "index": 194,
+    "unique_name": "H0C3",
+    "residue": 11,
+    "resname": "HRG",
+    "pdb_resname": "HRG",
+    "name": "H0C3",
+    "element": "H",
+    "parent_index": 71
+  },
+  {
+    "index": 195,
+    "unique_name": "H0C4",
+    "residue": 11,
+    "resname": "HRG",
+    "pdb_resname": "HRG",
+    "name": "H0C4",
+    "element": "H",
+    "parent_index": 72
+  },
+  {
+    "index": 196,
+    "unique_name": "H0C5",
+    "residue": 11,
+    "resname": "HRG",
+    "pdb_resname": "HRG",
+    "name": "H0C5",
+    "element": "H",
+    "parent_index": 73
+  },
+  {
+    "index": 197,
+    "unique_name": "H0C6",
+    "residue": 11,
+    "resname": "HRG",
+    "pdb_resname": "HRG",
+    "name": "H0C6",
+    "element": "H",
+    "parent_index": 73
+  },
+  {
+    "index": 198,
+    "unique_name": "H0C7",
+    "residue": 11,
+    "resname": "HRG",
+    "pdb_resname": "HRG",
+    "name": "H0C7",
+    "element": "H",
+    "parent_index": 74
+  },
+  {
+    "index": 199,
+    "unique_name": "H0C8",
+    "residue": 11,
+    "resname": "HRG",
+    "pdb_resname": "HRG",
+    "name": "H0C8",
+    "element": "H",
+    "parent_index": 74
+  },
+  {
+    "index": 200,
+    "unique_name": "H0C9",
+    "residue": 11,
+    "resname": "HRG",
+    "pdb_resname": "HRG",
+    "name": "H0C9",
+    "element": "H",
+    "parent_index": 75
+  },
+  {
+    "index": 201,
+    "unique_name": "H0CA",
+    "residue": 11,
+    "resname": "HRG",
+    "pdb_resname": "HRG",
+    "name": "H0CA",
+    "element": "H",
+    "parent_index": 75
+  },
+  {
+    "index": 202,
+    "unique_name": "H0CB",
+    "residue": 11,
+    "resname": "HRG",
+    "pdb_resname": "HRG",
+    "name": "H0CB",
+    "element": "H",
+    "parent_index": 76
+  },
+  {
+    "index": 203,
+    "unique_name": "H0CC",
+    "residue": 11,
+    "resname": "HRG",
+    "pdb_resname": "HRG",
+    "name": "H0CC",
+    "element": "H",
+    "parent_index": 76
+  },
+  {
+    "index": 204,
+    "unique_name": "H0CD",
+    "residue": 11,
+    "resname": "HRG",
+    "pdb_resname": "HRG",
+    "name": "H0CD",
+    "element": "H",
+    "parent_index": 77
+  },
+  {
+    "index": 205,
+    "unique_name": "H0CE",
+    "residue": 11,
+    "resname": "HRG",
+    "pdb_resname": "HRG",
+    "name": "H0CE",
+    "element": "H",
+    "parent_index": 79
+  },
+  {
+    "index": 206,
+    "unique_name": "H0CF",
+    "residue": 11,
+    "resname": "HRG",
+    "pdb_resname": "HRG",
+    "name": "H0CF",
+    "element": "H",
+    "parent_index": 80
+  },
+  {
+    "index": 207,
+    "unique_name": "H0D0",
+    "residue": 11,
+    "resname": "HRG",
+    "pdb_resname": "HRG",
+    "name": "H0D0",
+    "element": "H",
+    "parent_index": 80
+  },
+  {
+    "index": 208,
+    "unique_name": "H0D1",
+    "residue": 12,
+    "resname": "GLN",
+    "pdb_resname": "GLN",
+    "name": "H0D1",
+    "element": "H",
+    "parent_index": 83
+  },
+  {
+    "index": 209,
+    "unique_name": "H0D2",
+    "residue": 12,
+    "resname": "GLN",
+    "pdb_resname": "GLN",
+    "name": "H0D2",
+    "element": "H",
+    "parent_index": 84
+  },
+  {
+    "index": 210,
+    "unique_name": "H0D3",
+    "residue": 12,
+    "resname": "GLN",
+    "pdb_resname": "GLN",
+    "name": "H0D3",
+    "element": "H",
+    "parent_index": 87
+  },
+  {
+    "index": 211,
+    "unique_name": "H0D4",
+    "residue": 12,
+    "resname": "GLN",
+    "pdb_resname": "GLN",
+    "name": "H0D4",
+    "element": "H",
+    "parent_index": 87
+  },
+  {
+    "index": 212,
+    "unique_name": "H0D5",
+    "residue": 12,
+    "resname": "GLN",
+    "pdb_resname": "GLN",
+    "name": "H0D5",
+    "element": "H",
+    "parent_index": 88
+  },
+  {
+    "index": 213,
+    "unique_name": "H0D6",
+    "residue": 12,
+    "resname": "GLN",
+    "pdb_resname": "GLN",
+    "name": "H0D6",
+    "element": "H",
+    "parent_index": 88
+  },
+  {
+    "index": 214,
+    "unique_name": "H0D7",
+    "residue": 12,
+    "resname": "GLN",
+    "pdb_resname": "GLN",
+    "name": "H0D7",
+    "element": "H",
+    "parent_index": 91
+  },
+  {
+    "index": 215,
+    "unique_name": "H0D8",
+    "residue": 12,
+    "resname": "GLN",
+    "pdb_resname": "GLN",
+    "name": "H0D8",
+    "element": "H",
+    "parent_index": 91
+  },
+  {
+    "index": 216,
+    "unique_name": "H0D9",
+    "residue": 13,
+    "resname": "HIS",
+    "pdb_resname": "HIS",
+    "name": "H0D9",
+    "element": "H",
+    "parent_index": 92
+  },
+  {
+    "index": 217,
+    "unique_name": "H0DA",
+    "residue": 13,
+    "resname": "HIS",
+    "pdb_resname": "HIS",
+    "name": "H0DA",
+    "element": "H",
+    "parent_index": 93
+  },
+  {
+    "index": 218,
+    "unique_name": "H0DB",
+    "residue": 13,
+    "resname": "HIS",
+    "pdb_resname": "HIS",
+    "name": "H0DB",
+    "element": "H",
+    "parent_index": 96
+  },
+  {
+    "index": 219,
+    "unique_name": "H0DC",
+    "residue": 13,
+    "resname": "HIS",
+    "pdb_resname": "HIS",
+    "name": "H0DC",
+    "element": "H",
+    "parent_index": 96
+  },
+  {
+    "index": 220,
+    "unique_name": "H0DD",
+    "residue": 13,
+    "resname": "HIS",
+    "pdb_resname": "HIS",
+    "name": "H0DD",
+    "element": "H",
+    "parent_index": 99
+  },
+  {
+    "index": 221,
+    "unique_name": "H0DE",
+    "residue": 13,
+    "resname": "HIS",
+    "pdb_resname": "HIS",
+    "name": "H0DE",
+    "element": "H",
+    "parent_index": 100
+  },
+  {
+    "index": 222,
+    "unique_name": "H0DF",
+    "residue": 13,
+    "resname": "HIS",
+    "pdb_resname": "HIS",
+    "name": "H0DF",
+    "element": "H",
+    "parent_index": 101
+  },
+  {
+    "index": 223,
+    "unique_name": "H0E0",
+    "residue": 14,
+    "resname": "MET",
+    "pdb_resname": "MET",
+    "name": "H0E0",
+    "element": "H",
+    "parent_index": 102
+  },
+  {
+    "index": 224,
+    "unique_name": "H0E1",
+    "residue": 14,
+    "resname": "MET",
+    "pdb_resname": "MET",
+    "name": "H0E1",
+    "element": "H",
+    "parent_index": 103
+  },
+  {
+    "index": 225,
+    "unique_name": "H0E2",
+    "residue": 14,
+    "resname": "MET",
+    "pdb_resname": "MET",
+    "name": "H0E2",
+    "element": "H",
+    "parent_index": 106
+  },
+  {
+    "index": 226,
+    "unique_name": "H0E3",
+    "residue": 14,
+    "resname": "MET",
+    "pdb_resname": "MET",
+    "name": "H0E3",
+    "element": "H",
+    "parent_index": 106
+  },
+  {
+    "index": 227,
+    "unique_name": "H0E4",
+    "residue": 14,
+    "resname": "MET",
+    "pdb_resname": "MET",
+    "name": "H0E4",
+    "element": "H",
+    "parent_index": 107
+  },
+  {
+    "index": 228,
+    "unique_name": "H0E5",
+    "residue": 14,
+    "resname": "MET",
+    "pdb_resname": "MET",
+    "name": "H0E5",
+    "element": "H",
+    "parent_index": 107
+  },
+  {
+    "index": 229,
+    "unique_name": "H0E6",
+    "residue": 14,
+    "resname": "MET",
+    "pdb_resname": "MET",
+    "name": "H0E6",
+    "element": "H",
+    "parent_index": 109
+  },
+  {
+    "index": 230,
+    "unique_name": "H0E7",
+    "residue": 14,
+    "resname": "MET",
+    "pdb_resname": "MET",
+    "name": "H0E7",
+    "element": "H",
+    "parent_index": 109
+  },
+  {
+    "index": 231,
+    "unique_name": "H0E8",
+    "residue": 14,
+    "resname": "MET",
+    "pdb_resname": "MET",
+    "name": "H0E8",
+    "element": "H",
+    "parent_index": 109
+  },
+  {
+    "index": 232,
+    "unique_name": "H0E9",
+    "residue": 15,
+    "resname": "ASP",
+    "pdb_resname": "ASP",
+    "name": "H0E9",
+    "element": "H",
+    "parent_index": 110
+  },
+  {
+    "index": 233,
+    "unique_name": "H0EA",
+    "residue": 15,
+    "resname": "ASP",
+    "pdb_resname": "ASP",
+    "name": "H0EA",
+    "element": "H",
+    "parent_index": 111
+  },
+  {
+    "index": 234,
+    "unique_name": "H0EB",
+    "residue": 15,
+    "resname": "ASP",
+    "pdb_resname": "ASP",
+    "name": "H0EB",
+    "element": "H",
+    "parent_index": 114
+  },
+  {
+    "index": 235,
+    "unique_name": "H0EC",
+    "residue": 15,
+    "resname": "ASP",
+    "pdb_resname": "ASP",
+    "name": "H0EC",
+    "element": "H",
+    "parent_index": 114
+  },
+  {
+    "index": 236,
+    "unique_name": "H0ED",
+    "residue": 16,
+    "resname": "SER",
+    "pdb_resname": "SER",
+    "name": "H0ED",
+    "element": "H",
+    "parent_index": 118
+  },
+  {
+    "index": 237,
+    "unique_name": "H0EE",
+    "residue": 16,
+    "resname": "SER",
+    "pdb_resname": "SER",
+    "name": "H0EE",
+    "element": "H",
+    "parent_index": 119
+  },
+  {
+    "index": 238,
+    "unique_name": "H0EF",
+    "residue": 16,
+    "resname": "SER",
+    "pdb_resname": "SER",
+    "name": "H0EF",
+    "element": "H",
+    "parent_index": 122
+  },
+  {
+    "index": 239,
+    "unique_name": "H0F0",
+    "residue": 16,
+    "resname": "SER",
+    "pdb_resname": "SER",
+    "name": "H0F0",
+    "element": "H",
+    "parent_index": 122
+  },
+  {
+    "index": 240,
+    "unique_name": "H0F1",
+    "residue": 16,
+    "resname": "SER",
+    "pdb_resname": "SER",
+    "name": "H0F1",
+    "element": "H",
+    "parent_index": 123
+  },
+  {
+    "index": 241,
+    "unique_name": "H0F2",
+    "residue": 17,
+    "resname": "NH2CAP",
+    "pdb_resname": "NH2",
+    "name": "H0F2",
+    "element": "H",
+    "parent_index": 124
+  },
+  {
+    "index": 242,
+    "unique_name": "H0F3",
+    "residue": 17,
+    "resname": "NH2CAP",
+    "pdb_resname": "NH2",
+    "name": "H0F3",
+    "element": "H",
+    "parent_index": 124
+  }
+]

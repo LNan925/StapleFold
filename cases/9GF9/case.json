@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "name": "9GF9_A_G_StapleFold_6seeds",
+  "chemistry": "registered_chemistry.json",
+  "peptide": {
+    "chain_id": "B",
+    "tokens": [
+      "ACE",
+      "LYS",
+      "GLU",
+      "THR",
+      "ALA",
+      "ALA",
+      "ALA",
+      "NLE",
+      "PHE",
+      "GLU",
+      "HRG",
+      "GLN",
+      "HIS",
+      "MET",
+      "ASP",
+      "SER",
+      "NH2CAP"
+    ],
+    "crosslink": {
+      "positions": [
+        8,
+        11
+      ],
+      "atoms": [
+        "CE",
+        "NH1"
+      ],
+      "bond_order": 1,
+      "stereo": null
+    },
+    "disulfides": []
+  },
+  "template": {
+    "source": "stapep",
+    "backend": "molecular_graph",
+    "initialization": "esmfold",
+    "steps": 500000,
+    "report_interval": 100,
+    "platform": "CUDA",
+    "random_seed": 20261123,
+    "use_af3_template": true
+  },
+  "af3": {
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "num_samples": 5,
+    "num_recycles": 10,
+    "context_input": "context.json",
+    "buckets": [
+      256,
+      512,
+      768,
+      1024
+    ]
+  }
+}

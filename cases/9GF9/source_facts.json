@@ -1,0 +1,93 @@
+{
+  "pdb": "9GF9",
+  "receptor_source_chain": "A",
+  "peptide_source_chain": "G",
+  "prediction_chains": {
+    "A": "A",
+    "G": "B"
+  },
+  "receptor_sequence": "NYCNQMMKSRNLTKDRCKPVNTFVHESLADVQAVCSQKNVACKNGQTNCYQSYSTMSITDCRETGSSKYPNCAYKTTQANKHIIVACEGNPYVPVHFDASV",
+  "receptor_query_id": "6ff36e22d064c91683bb499caaff980f",
+  "receptor_disulfides": [
+    [
+      [
+        "A",
+        3,
+        "SG"
+      ],
+      [
+        "A",
+        61,
+        "SG"
+      ]
+    ],
+    [
+      [
+        "A",
+        17,
+        "SG"
+      ],
+      [
+        "A",
+        72,
+        "SG"
+      ]
+    ],
+    [
+      [
+        "A",
+        35,
+        "SG"
+      ],
+      [
+        "A",
+        87,
+        "SG"
+      ]
+    ],
+    [
+      [
+        "A",
+        42,
+        "SG"
+      ],
+      [
+        "A",
+        49,
+        "SG"
+      ]
+    ]
+  ],
+  "peptide_residue_names": [
+    "ACE",
+    "LYS",
+    "GLU",
+    "THR",
+    "ALA",
+    "ALA",
+    "ALA",
+    "NLE",
+    "PHE",
+    "GLU",
+    "HRG",
+    "GLN",
+    "HIS",
+    "MET",
+    "ASP",
+    "SER",
+    "NH2CAP"
+  ],
+  "crosslink": {
+    "residues": [
+      8,
+      11
+    ],
+    "atoms": [
+      "CE",
+      "NH1"
+    ],
+    "bond_order": 1
+  },
+  "peptide_length_excluding_caps": 15,
+  "net_charge_assumed": -1
+}

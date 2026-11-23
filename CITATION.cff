@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this software version and the upstream AlphaFold 3 and StaPep work when using StapleFold."
+title: "StapleFold: unified StaPep and modified AlphaFold 3 inference workflow"
+type: software
+authors:
+  - name: LNan925
+version: 0.2.0.dev0
+date-released: 2026-11-23
+url: "https://github.com/LNan925/StapleFold"
+repository-code: "https://github.com/LNan925/StapleFold"
+license: CC-BY-NC-SA-4.0

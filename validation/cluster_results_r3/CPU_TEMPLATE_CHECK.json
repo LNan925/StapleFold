@@ -1,0 +1,51 @@
+{
+  "status": "CPU_TEMPLATE_AND_INPUT_CHECK_PASS",
+  "result": {
+    "status": "STAPLEFOLD_STAGE_COMPLETE",
+    "completed_through": "features",
+    "time": "2026-11-23T08:07:51.823993+00:00",
+    "prediction_completed": false,
+    "result": {
+      "status": "STAPLEFOLD_FEATURES_PASS",
+      "guidance_chain": "P",
+      "chain_ids": [
+        "P"
+      ],
+      "seeds": [
+        {
+          "seed": 7,
+          "atom_count": 54,
+          "bucket": 256
+        },
+        {
+          "seed": 19,
+          "atom_count": 54,
+          "bucket": 256
+        }
+      ],
+      "selected_bucket": 256,
+      "input_sha256": "623951b3ae1ad3f9772d0847b06a5d54f7968e70d67ebbab9e4204ba1145a0f8",
+      "reference_sha256": "7c72b8f6535bc9b54bda31ad87111a6229f592d6fb28530f4d4d090fb14d542b",
+      "npz_sha256": "7c6920fce58f79933b810baeecf20c6d42c175ea072d3208844f60584161d9c8",
+      "anchor_count": 45,
+      "target_count": 10,
+      "predicted_geometry_screening": false,
+      "runtime_sources": {
+        "folding_input": {
+          "path": "/workspace/envs/v010_nexus/lib/python3.11/site-packages/alphafold3/common/folding_input.py",
+          "sha256": "2afbb447314203ab1f3d2a1b81c70ec500f436299c2dbb38f937254e1d463b1c"
+        },
+        "diffusion_head": {
+          "path": "/workspace/envs/v010_nexus/lib/python3.11/site-packages/alphafold3/model/network/diffusion_head.py",
+          "sha256": "ad85f3e31b1775661828dfd51ae12c6e3f047b00371638b66abe9cdeb45490e6"
+        }
+      }
+    }
+  },
+  "initialization": "sequence",
+  "MD_steps": 1000,
+  "MD_time_ps": 2,
+  "ESMFold_run": false,
+  "AF3_features_run": true,
+  "AF3_inference_run": false
+}

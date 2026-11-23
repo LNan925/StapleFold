@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "name": "h4_demo",
+  "peptide": {
+    "chain_id": "P",
+    "tokens": ["A", "A", "S5", "A", "A", "A", "S5", "A", "A"],
+    "crosslink": {"positions": [3, 7], "atoms": ["C2", "C2"], "bond_order": 2, "stereo": "E"},
+    "disulfides": []
+  },
+  "template": {"source": "stapep", "initialization": "esmfold", "steps": 500000, "report_interval": 100, "platform": "CUDA"},
+  "af3": {"seeds": [7, 19], "num_samples": 5, "num_recycles": 10, "buckets": [256, 512, 768, 1024]}
+}

@@ -1,0 +1,109 @@
+{
+  "format": "tar.xz",
+  "bytes": 135377532,
+  "sha256": "7cefb8bce7adfcb16fc6b2b35cf366fa2c912b2e6cb25ca7b1bb32b2df1c477b",
+  "parts": [
+    {
+      "name": "StapledFold-ccd-20261020.tar.xz.part01",
+      "bytes": 8388608,
+      "sha256": "a68f9e8496116c0e1ee7b882305ec20fc4d995d6ab2c42f6eb7a44b2892a1e86",
+      "url": "https://github.com/LNan925/StapledFold/releases/download/ccd-snapshot-20261020/StapledFold-ccd-20261020.tar.xz.part01"
+    },
+    {
+      "name": "StapledFold-ccd-20261020.tar.xz.part02",
+      "bytes": 8388608,
+      "sha256": "ab3540d1ef47e334e7845e65ad9410224b69b7c9c281886e2ef6b9d4712be730",
+      "url": "https://github.com/LNan925/StapledFold/releases/download/ccd-snapshot-20261020/StapledFold-ccd-20261020.tar.xz.part02"
+    },
+    {
+      "name": "StapledFold-ccd-20261020.tar.xz.part03",
+      "bytes": 8388608,
+      "sha256": "7e35fe464d93971315c8b703cba6272a2b67d647b11295f9412abd3530a6a768",
+      "url": "https://github.com/LNan925/StapledFold/releases/download/ccd-snapshot-20261020/StapledFold-ccd-20261020.tar.xz.part03"
+    },
+    {
+      "name": "StapledFold-ccd-20261020.tar.xz.part04",
+      "bytes": 8388608,
+      "sha256": "ea8d505b33375f021a2f46ecce9acd5378e44c7d5861c4588a4fd980d3afc41a",
+      "url": "https://github.com/LNan925/StapledFold/releases/download/ccd-snapshot-20261020/StapledFold-ccd-20261020.tar.xz.part04"
+    },
+    {
+      "name": "StapledFold-ccd-20261020.tar.xz.part05",
+      "bytes": 8388608,
+      "sha256": "630aa09e809b9c541abaafd3fb8174916b4742122224c1addad705f76cd55e24",
+      "url": "https://github.com/LNan925/StapledFold/releases/download/ccd-snapshot-20261020/StapledFold-ccd-20261020.tar.xz.part05"
+    },
+    {
+      "name": "StapledFold-ccd-20261020.tar.xz.part06",
+      "bytes": 8388608,
+      "sha256": "61927e39aecdbebd279ee5142905e7f53ae577e25cfaf27198f4ac11734b397b",
+      "url": "https://github.com/LNan925/StapledFold/releases/download/ccd-snapshot-20261020/StapledFold-ccd-20261020.tar.xz.part06"
+    },
+    {
+      "name": "StapledFold-ccd-20261020.tar.xz.part07",
+      "bytes": 8388608,
+      "sha256": "e32bb216e10956db0def9ec9c38544d7e5a6a7d25e929360c211489a6a92b586",
+      "url": "https://github.com/LNan925/StapledFold/releases/download/ccd-snapshot-20261020/StapledFold-ccd-20261020.tar.xz.part07"
+    },
+    {
+      "name": "StapledFold-ccd-20261020.tar.xz.part08",
+      "bytes": 8388608,
+      "sha256": "ac919f002a7fbba60ad5c3d1aaad1284f4a1617154fa1c83fc52e903c2be8fac",
+      "url": "https://github.com/LNan925/StapledFold/releases/download/ccd-snapshot-20261020/StapledFold-ccd-20261020.tar.xz.part08"
+    },
+    {
+      "name": "StapledFold-ccd-20261020.tar.xz.part09",
+      "bytes": 8388608,
+      "sha256": "9a4b0b118192a8d76bad2c211a613990908014d119b493f80728e0a4130ed5d8",
+      "url": "https://github.com/LNan925/StapledFold/releases/download/ccd-snapshot-20261020/StapledFold-ccd-20261020.tar.xz.part09"
+    },
+    {
+      "name": "StapledFold-ccd-20261020.tar.xz.part10",
+      "bytes": 8388608,
+      "sha256": "3800058ddd745c88ad53ac910e0e847765660d50ff3b46de304b7ffd108e777c",
+      "url": "https://github.com/LNan925/StapledFold/releases/download/ccd-snapshot-20261020/StapledFold-ccd-20261020.tar.xz.part10"
+    },
+    {
+      "name": "StapledFold-ccd-20261020.tar.xz.part11",
+      "bytes": 8388608,
+      "sha256": "0b8842058357be26588fc7a1dc2461a6b998aa6b90b523d69b4d1c39975cc60b",
+      "url": "https://github.com/LNan925/StapledFold/releases/download/ccd-snapshot-20261020/StapledFold-ccd-20261020.tar.xz.part11"
+    },
+    {
+      "name": "StapledFold-ccd-20261020.tar.xz.part12",
+      "bytes": 8388608,
+      "sha256": "2d161b21c89793fcfe0cda867a1d5bdf9e95d5c30fac711ad37a7ecbc9671be2",
+      "url": "https://github.com/LNan925/StapledFold/releases/download/ccd-snapshot-20261020/StapledFold-ccd-20261020.tar.xz.part12"
+    },
+    {
+      "name": "StapledFold-ccd-20261020.tar.xz.part13",
+      "bytes": 8388608,
+      "sha256": "50b8338fcf9ad43d933b8a0abf30c96ed019908de00b75f694bafa1c03348497",
+      "url": "https://github.com/LNan925/StapledFold/releases/download/ccd-snapshot-20261020/StapledFold-ccd-20261020.tar.xz.part13"
+    },
+    {
+      "name": "StapledFold-ccd-20261020.tar.xz.part14",
+      "bytes": 8388608,
+      "sha256": "0ac2c325c6c8e3f2bc7314ce40b3a170ababb625d55596daa5871d43e5558132",
+      "url": "https://github.com/LNan925/StapledFold/releases/download/ccd-snapshot-20261020/StapledFold-ccd-20261020.tar.xz.part14"
+    },
+    {
+      "name": "StapledFold-ccd-20261020.tar.xz.part15",
+      "bytes": 8388608,
+      "sha256": "2a2c71034b00a371ede31f1764f249b25561943a099510a3b8f2807fd5dd5207",
+      "url": "https://github.com/LNan925/StapledFold/releases/download/ccd-snapshot-20261020/StapledFold-ccd-20261020.tar.xz.part15"
+    },
+    {
+      "name": "StapledFold-ccd-20261020.tar.xz.part16",
+      "bytes": 8388608,
+      "sha256": "992fb469cac242bb8394fb4c1186f9ce55ec626fae6ad0c7debd80b1b1104d76",
+      "url": "https://github.com/LNan925/StapledFold/releases/download/ccd-snapshot-20261020/StapledFold-ccd-20261020.tar.xz.part16"
+    },
+    {
+      "name": "StapledFold-ccd-20261020.tar.xz.part17",
+      "bytes": 1159804,
+      "sha256": "47d473b95d798505d20acf4f84e930adb6c9d1c871258551a586a7da0d0d03c5",
+      "url": "https://github.com/LNan925/StapledFold/releases/download/ccd-snapshot-20261020/StapledFold-ccd-20261020.tar.xz.part17"
+    }
+  ]
+}

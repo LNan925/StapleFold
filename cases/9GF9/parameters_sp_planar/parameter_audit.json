@@ -1,0 +1,108 @@
+{
+  "status": "CHEMICAL_GRAPH_PARAMETER_AUDIT_PASS",
+  "forcefield": "GAFF2 for the entire capped peptide; AM1-BCC single-point charges on MMFF94 geometry; guanidinium CZ improper from ff14SB ARG analogue",
+  "graph_sha256": "fea0f83e4312d44a50b31f7e9f3f5216aea60fea9617c852990a887b3f6a2c3e",
+  "heavy_atoms": 125,
+  "all_atoms": 243,
+  "heavy_bonds": 127,
+  "net_charge": -0.99999900945546,
+  "protonation_policy": "Lys +1; Asp/Glu -1; neutral histidine; crosslinked HRG NH1 +1; neutral ACE/CONH2 caps",
+  "bridge_equilibrium_A": 1.459,
+  "chirality": [
+    {
+      "residue": 2,
+      "atom": "CA",
+      "CIP": "S"
+    },
+    {
+      "residue": 3,
+      "atom": "CA",
+      "CIP": "S"
+    },
+    {
+      "residue": 4,
+      "atom": "CA",
+      "CIP": "S"
+    },
+    {
+      "residue": 4,
+      "atom": "CB",
+      "CIP": "R"
+    },
+    {
+      "residue": 5,
+      "atom": "CA",
+      "CIP": "S"
+    },
+    {
+      "residue": 6,
+      "atom": "CA",
+      "CIP": "S"
+    },
+    {
+      "residue": 7,
+      "atom": "CA",
+      "CIP": "S"
+    },
+    {
+      "residue": 8,
+      "atom": "CA",
+      "CIP": "S"
+    },
+    {
+      "residue": 9,
+      "atom": "CA",
+      "CIP": "S"
+    },
+    {
+      "residue": 10,
+      "atom": "CA",
+      "CIP": "S"
+    },
+    {
+      "residue": 11,
+      "atom": "CA",
+      "CIP": "S"
+    },
+    {
+      "residue": 12,
+      "atom": "CA",
+      "CIP": "S"
+    },
+    {
+      "residue": 13,
+      "atom": "CA",
+      "CIP": "S"
+    },
+    {
+      "residue": 14,
+      "atom": "CA",
+      "CIP": "S"
+    },
+    {
+      "residue": 15,
+      "atom": "CA",
+      "CIP": "S"
+    },
+    {
+      "residue": 16,
+      "atom": "CA",
+      "CIP": "S"
+    }
+  ],
+  "scope": "Graph identity, complete typed bonded terms, charge sum and stereochemistry; geometry/MD QC follows separately. No experimental accuracy claim.",
+  "native_coordinates_used": false,
+  "charge_protocol": "AM1-BCC single-point on MMFF94-preoptimized sequence-only conformer",
+  "files": {
+    "peptide.prmtop": "1bcdce7fb09124bf3d7b449b1d31fe7d46169c42997184e6f0512d9abb0770cf",
+    "peptide.inpcrd": "923b522334b24367cf234d908a45dbe3e6ed97b4cf09faa18818875cbfb6eba0",
+    "typed.mol2": "16f8950e7ffd677d41a7237aad67b8116446f27e41bdd4ada636db10220dd511",
+    "frcmod.stapled_peptide": "0d5f69e480c887c8381ce872d54a8973e7c4ad93e8cba5a2cd3388ff7275a4d9",
+    "atom_mapping.json": "ea3abdc91d1163ed6a7e987181167c5fb1e1e3d3e3a14597d38bc5c6362026d9",
+    "sequence_built.sdf": "559c3647da000fb8c2606fa46181093a3b5d280a1e57d781dd75ed57491900b5",
+    "input.mol2": "fa2be31d25d83d7c1c49010ea6d6a149b3fc8a59af171850375ab3835b10954a",
+    "state.json": "112c648f817bfdf0bb7e6567d032fbc40b8f84c6699c60da5ccd6adc4bd7d8db",
+    "sqm.out": "67812e98513ce4fd72f08ee9a53facfef1123df53db33804482a14c2a2e08f05",
+    "guanidinium_improper_override.json": "f6f45b46abb8beb2fb550cc69aed25caf0de11bd6994337d480008cb8c882325"
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "time_utc": "2026-11-23T08:52:48.648630+00:00",
+  "status": "IMPLEMENTED_CPU_AND_SINGLE_H4_GPU_E2E_VALIDATED",
+  "local_unit_tests": {
+    "passed": 6,
+    "log": "validation/local_tests.log"
+  },
+  "installed_cli": {
+    "version": "0.2.0.dev0",
+    "batch_cases_passed": 2,
+    "batch_resume_passed": true
+  },
+  "legacy_guidance_numeric_arrays_equal": 12,
+  "feature_checks": {
+    "status": "CPU_INTEGRATION_CHECKS_PASS",
+    "checks": [
+      {
+        "check": "legacy_guidance_exact_arrays",
+        "fields": [
+          "anchor_rows",
+          "anchor_slots",
+          "template_anchor_pos",
+          "target_rows",
+          "target_slots",
+          "template_target_pos",
+          "target_weights",
+          "target_group",
+          "num_tokens",
+          "root_residues",
+          "root_repeat",
+          "middle_repeat"
+        ],
+        "passed": true
+      },
+      {
+        "check": "existing_template_demo",
+        "passed": true,
+        "chains": [
+          "P"
+        ],
+        "guidance_chain": "P",
+        "seeds": [
+          7,
+          19
+        ],
+        "resume_verified": true
+      },
+      {
+        "check": "complex_demo",
+        "passed": true,
+        "chains": [
+          "R",
+          "Z",
+          "PEP"
+        ],
+        "guidance_chain": "PEP",
+        "seeds": [
+          0,
+          17,
+          93
+        ],
+        "resume_verified": true
+      }
+    ],
+    "gpu_prediction_run": false
+  },
+  "template_check": {
+    "status": "CPU_TEMPLATE_AND_INPUT_CHECK_PASS",
+    "result": {
+      "status": "STAPLEFOLD_STAGE_COMPLETE",
+      "completed_through": "features",
+      "time": "2026-11-23T08:07:51.823993+00:00",
+      "prediction_completed": false,
+      "result": {
+        "status": "STAPLEFOLD_FEATURES_PASS",
+        "guidance_chain": "P",
+        "chain_ids": [
+          "P"
+        ],
+        "seeds": [
+          {
+            "seed": 7,
+            "atom_count": 54,
+            "bucket": 256
+          },
+          {
+            "seed": 19,
+            "atom_count": 54,
+            "bucket": 256
+          }
+        ],
+        "selected_bucket": 256,
+        "input_sha256": "623951b3ae1ad3f9772d0847b06a5d54f7968e70d67ebbab9e4204ba1145a0f8",
+        "reference_sha256": "7c72b8f6535bc9b54bda31ad87111a6229f592d6fb28530f4d4d090fb14d542b",
+        "npz_sha256": "7c6920fce58f79933b810baeecf20c6d42c175ea072d3208844f60584161d9c8",
+        "anchor_count": 45,
+        "target_count": 10,
+        "predicted_geometry_screening": false,
+        "runtime_sources": {
+          "folding_input": {
+            "path": "/workspace/envs/v010_nexus/lib/python3.11/site-packages/alphafold3/common/folding_input.py",
+            "sha256": "2afbb447314203ab1f3d2a1b81c70ec500f436299c2dbb38f937254e1d463b1c"
+          },
+          "diffusion_head": {
+            "path": "/workspace/envs/v010_nexus/lib/python3.11/site-packages/alphafold3/model/network/diffusion_head.py",
+            "sha256": "ad85f3e31b1775661828dfd51ae12c6e3f047b00371638b66abe9cdeb45490e6"
+          }
+        }
+      }
+    },
+    "initialization": "sequence",
+    "MD_steps": 1000,
+    "MD_time_ps": 2,
+    "ESMFold_run": false,
+    "AF3_features_run": true,
+    "AF3_inference_run": false
+  },
+  "cluster_tested_source_matches_local": true,
+  "source_files": {
+    "__init__.py": "7638d7216ed1ea28f8be0d79853eec169cfcd2506a16f08cea089203ceca31f4",
+    "__main__.py": "3129adff95e0f38b87ab34cddfc27082c7892bcaec267ff5d40f160fdf55b44a",
+    "backends\\__init__.py": "bdccdeff51287bed154e66b2db2249fd70a5d04b3e96f9761e43b4cd3665bde4",
+    "backends\\features.py": "6b6814a6432662c005fd649c530fb04cc5147d5d8624c89385a296f4b9a04c8e",
+    "backends\\outputs.py": "714ed2ba8bb99fe5cf595eddbab2f112041f66477710a04fde705cad158bb9a9",
+    "backends\\reference.py": "bc482ceaa3e6a7aaf91005ea5797ffc0361d9af5f201e048b8a54d984c623aed",
+    "backends\\template.py": "e3fa49186c5acb6ca24b2836e65cbe8b9e4d00c75d5424bd83f05d8d7f5b0698",
+    "backends\\token_mapping.py": "8a6f57d2539d98cd8343786dbace938ca96e27f0cb1121b6bf5742d643f7cd2f",
+    "cli.py": "ab6077d5267ecf1becaadc7ff26059bb877a44f8ff4fc3568524f812f9cf599e",
+    "config.py": "4a286dc659c2fa7138a9d5d6fb3542573dea72c11238ab412045170946384005",
+    "inference.py": "a082b70f4b973ad738703b5a5fdb777ba88901e746976927ce5492b7c4da2e3d",
+    "inputs.py": "b6032a95046206572170a611f2780124f55b2d966a9757da8bb23aefbd8f2b85",
+    "io.py": "d5d541b7f01267b458870efa0839e35edeb85313c4762c4ddeb7609615675063",
+    "pipeline.py": "0fa06deb6a3ab075e4d305ffabdfc0fdc934f39543d48e56c119c65d2a3c536a",
+    "worker.py": "24347b1ff45cb01f9b496f50fbe66db6914c906762d725f5160d91b73ecd7cb0",
+    "assets\\custom_components.cif": "649a25953f434a1fdacda40f0a5c4475137d9934d484edf8c9438678d273f8b7",
+    "assets\\parameters\\frcmod.ORA": "ceea4a505a6ee9fd8196255e16ef7739b1064e66fb0a688359d419dc819f29ff",
+    "assets\\parameters\\frcmod.ORA_ORB": "697d6d28650401807efdc304920a3bbe87faa404fda0ff06ff423161a5b914f5",
+    "assets\\parameters\\frcmod.ORB": "c38b0832a0c6fe08274c445fc62ddb79f3359fb5e28515c6b359b5941158d10f",
+    "assets\\parameters\\frcmod.pr3": "2c8282aab7ae89f2a1889a9750f4f601d9116dc99383ea5bcbadccbfc8f7dbca",
+    "assets\\parameters\\frcmod.pr5": "56d09e2ac80fc991815ddb1dd2c259ae55637b2c0ff6cddad700fcf28751e4aa",
+    "assets\\parameters\\frcmod.pr8": "56d09e2ac80fc991815ddb1dd2c259ae55637b2c0ff6cddad700fcf28751e4aa",
+    "assets\\parameters\\frcmod.ps3": "2c8282aab7ae89f2a1889a9750f4f601d9116dc99383ea5bcbadccbfc8f7dbca",
+    "assets\\parameters\\frcmod.ps5": "f06014c6ea0f7afc622979fb9f541f3348ff707237e3b23c81c6f945ecee904c",
+    "assets\\parameters\\frcmod.ps8": "f06014c6ea0f7afc622979fb9f541f3348ff707237e3b23c81c6f945ecee904c",
+    "assets\\parameters\\ORA.prepin": "978fba1ca2885f7cc197806d514d64acd1ed97d17abb087581a7d686556e03d7",
+    "assets\\parameters\\ORB.prepin": "ce073adff0cedcdbfd4fbf3e441e1dea658b96baa32ad704759ce423f379fa1c",
+    "assets\\parameters\\parameter_identity.json": "692048eced901167c8358bc692a7a94a443544f60307bc23c8869c76c019da03",
+    "assets\\parameters\\pr3.prepin": "d92a522a35e9510c142c10c26d9ef7014200213e3ce6fe1d7d1cd88847104fcd",
+    "assets\\parameters\\pr5.prepin": "6068822ea6c31c3fc60364842800068811e3104e3d1c56763501f0a929788b32",
+    "assets\\parameters\\pr8.prepin": "e48e8dd13c14c1bb9d1b2817dcc85a7a9694d6aa0da326bf9721d44366c739a0",
+    "assets\\parameters\\ps3.prepin": "5b4e18e66a83b951b56b8c5cdbc0a91eec3596d2e7915ba8d2bbcce4cb2e4dd4",
+    "assets\\parameters\\ps5.prepin": "787419756ed323694384a1cbcbe79cb720d72b3efd62485a018c4c279ba134e0",
+    "assets\\parameters\\ps8.prepin": "5240fced9745059157ea326e1cd5ae60ec630168bfe62d3868fa2011a266929e"
+  },
+  "gpu_check": {
+    "job_name": "staplefold-unified-smoke-1123",
+    "job_state": "Completed",
+    "pod_phase": "Succeeded",
+    "requested_gpu": 1,
+    "assigned_node": "g3",
+    "gpu_test_passed": true,
+    "note": "One H4 input completed ESMFold, 1 ns MD, modified AF3 and output integrity checks; not a general accuracy validation",
+    "evidence": {
+      "status": "GPU_E2E_CHECK_PASS",
+      "initialization": "esmfold",
+      "template_MD_steps": 500000,
+      "template_MD_time_ns": 1,
+      "af3_seeds": [
+        23
+      ],
+      "samples_per_seed": 1,
+      "num_recycles": 1,
+      "run": "/workspace/staplefold_integration_20261123_r3/gpu_validation/run",
+      "scope": "One H4 input; execution and output integrity, not general chemistry or predictive accuracy"
+    },
+    "output_validation": {
+      "status": "STAPLEDFOLD_OUTPUT_INTEGRITY_PASS",
+      "sample_models": 1,
+      "seeds": [
+        23
+      ],
+      "samples_per_seed": 1,
+      "input_sha256": "1a27d425fcf934ad9787312235dee1ff82b35f0176f2802be91204d039ebfb8f",
+      "checks": "File completeness, CIF coordinates, JSON, ranking and top-model consistency",
+      "geometry_or_accuracy_validated": false,
+      "files": {
+        "h4_esmfold_gpu_smoke/seed-23_sample-0/h4_esmfold_gpu_smoke_seed-23_sample-0_model.cif": "6da96794d8409cca85e93566471c98338866274d47ada6c9dc1016097d77b170",
+        "h4_esmfold_gpu_smoke/seed-23_sample-0/h4_esmfold_gpu_smoke_seed-23_sample-0_summary_confidences.json": "7157b5556c95e9e4563ac7431658a7c39e9f59b88f77566905555ccdcd20dc25",
+        "h4_esmfold_gpu_smoke/seed-23_sample-0/h4_esmfold_gpu_smoke_seed-23_sample-0_confidences.json": "f7b12f6168b12cf12f0d09f7babb20afa40f18d4803e41e7d1c26a2e607191d2",
+        "h4_esmfold_gpu_smoke/h4_esmfold_gpu_smoke_model.cif": "6da96794d8409cca85e93566471c98338866274d47ada6c9dc1016097d77b170",
+        "h4_esmfold_gpu_smoke/h4_esmfold_gpu_smoke_summary_confidences.json": "7157b5556c95e9e4563ac7431658a7c39e9f59b88f77566905555ccdcd20dc25",
+        "h4_esmfold_gpu_smoke/h4_esmfold_gpu_smoke_confidences.json": "f7b12f6168b12cf12f0d09f7babb20afa40f18d4803e41e7d1c26a2e607191d2",
+        "h4_esmfold_gpu_smoke/h4_esmfold_gpu_smoke_ranking_scores.csv": "f13d3763781627aff1aa4124d6609565de6cb5903d49b6d32f13c4286d0038a1",
+        "h4_esmfold_gpu_smoke/TERMS_OF_USE.md": "7ab1c4ef16a8fe88db3ccef813a5e28dec63b1e2d336876e5ae60b6d6b4686b8"
+      }
+    },
+    "source_matches_local": true
+  },
+  "wheel": {
+    "path": "dist/staplefold-0.2.0.dev0-py3-none-any.whl",
+    "sha256": "7085b2892f62f3a7bf5c7d9ca2048f4621c4b52090aace6bb8711ec00677d8e7"
+  }
+}

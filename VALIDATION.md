@@ -1,0 +1,68 @@
+# 验证记录
+
+日期：2026-11-23。对应开发版本 `0.2.0.dev0`。
+
+发布清单说明：本文件保留历史测试及其原始路径，不把这些路径当作公开仓库中每项都存在的安装资源。完整集群目录与批处理临时产物未提交 Git；选取的 H4 报告、CPU 摘要、9GF9 化学检查及发布检查报告随源码提供。`dist/` 中早期构建的 wheel 先于 NLE/HRG 扩展，不作为本次发布附件；本次附件从当前源码重新构建。旧 GPU Job/Pod 可能已经自动清理，持久验证报告才是运行完成证据。
+
+通用接口与统一入口已实现；本地、真实 StaPep CPU 流程及真实 AF3 特征生成已通过。2026-11-23 08:23:11 UTC（北京时间 16:23:11），一个 H4 案例完成 ESMFold + 1 ns MD + 改造 AF3 的单卡完整测试，输出完整性检查通过。
+
+## 已通过
+
+| 检查 | 实际结果 | 证据 |
+| --- | --- | --- |
+| 配置、链/种子传播、上下文保留、错误输入、失败标记、续跑防篡改 | 6 个 unittest 通过 | `validation/local_tests.log` |
+| 安装命令 | wheel 构建，独立 Python 3.11 venv 离线安装，`staplefold --version` 与 `inspect` 正常 | `dist/staplefold-0.2.0.dev0-py3-none-any.whl` |
+| 安装后的批处理 | 两个独立配置均完成输入组装；再次执行时复用已校验阶段 | `validation/local_batch/batch_status.json` 及各案例事件日志 |
+| 与历史 V9.3B 引导一致性 | 12 个数值数组逐项 `numpy.array_equal`；字段集合一致，唯一允许改变的是版本标签 | `validation/cluster_results_r3/CPU_INTEGRATION_CHECKS.json` |
+| 自定义链与种子 | 肽链 P、种子 `[7,19]`；真实 AF3 parser/featurisation 通过 | 同上 |
+| 复合物链顺序 | 受体 R、锌离子 Z、肽链 PEP；种子 `[0,17,93]`；真实 AF3 特征和原子映射通过 | 同上 |
+| 跨阶段续跑 | 上述两个新配置的模板导入、输入和特征阶段均按文件哈希复用 | 同上及对应 `events.jsonl` |
+| 新 StaPep 模板到 AF3 特征 | H4，序列构建初始化，CPU，1000 步 × 2 fs（2 ps）、100 帧；拓扑、模板 QC、输入组装和真实 AF3 特征全部完成 | `validation/cluster_results_r3/CPU_TEMPLATE_CHECK.json` |
+| 代码一致性 | H4 验证时的本地 Python/CCD/参数文件与 r3 集群快照逐文件哈希一致；后续 NLE/HRG 扩展属于另一个源码快照，见下文 | `validation/IMPLEMENTATION_REPORT.json` |
+| 原 AF3 源码保留 | 三个关键 AF3 源文件哈希与定位时一致 | `SOURCE_INVENTORY.json` 中对应原始值及本次复核 |
+
+两个导入模板示例来自历史部署参考片段。它们用于接口和原行为回归，不代表重新运行了 StaPep，也不代表新的生物学复合物验证。CPU 新模板测试使用序列初始化和短 MD，不替代默认 ESMFold + 1 ns MD 的验证。
+
+首次特征检查误用了仅限 1 GiB 内存的文件访问 Pod，发生一次 OOM 重启。随后已确认该 Pod 自动恢复，将测试移到独立的 8 GiB CPU Pod，完成上述测试并回收该临时 Pod；持久证据和源码均已保留。
+
+## GPU 测试的实际状态（已更新）
+
+独立 Volcano Job：`staplefold-unified-smoke-1123`，命名空间 `advisor-ssjxchs`。
+
+配置请求 1 张 A800，模板部分为 ESMFold 初始化、500000 步（1 ns）MD；AF3 部分为种子 `[23]`、1 个样本、1 次 recycle。这是执行与输出完整性的冒烟测试，采样/recycle 设置不等于正式评估默认值。
+
+该任务最初因 GPU 不足排队，随后在 g3 节点获配一张 A800 并完成。当前 Volcano Job 为 Completed，Pod 为 Succeeded，`GPU_E2E_CHECK_PASS`、`STAPLEFOLD_RUN_COMPLETE` 和 `STAPLEDFOLD_OUTPUT_INTEGRITY_PASS` 三项结果均已核实。预测产物为 1 个采样结构，种子 23、1 次 recycle。参与计算的源码文件与本地版本哈希一致。
+
+本地证据位于 `validation/gpu_results/`：`GPU_E2E_CHECK.json`、`run_status.json`、`output_validation.json`、`template_provenance.json` 和 `run_manifest.json`。
+
+代码与持久结果位置（`stapledfold-stage` 容器中的挂载路径）：
+
+```text
+/workspace/staplefold_integration_20261123_r3/
+    gpu_validation/GPU_E2E_CHECK.json     # 只有真正完成后才会产生
+    gpu_validation/run/status.json
+    gpu_validation/run/logs/
+    gpu_validation/run/predict/attempt_001/output_validation.json
+```
+
+查看状态：
+
+```powershell
+kubectl -n advisor-ssjxchs get vcjob staplefold-unified-smoke-1123
+kubectl -n advisor-ssjxchs get pods -l volcano.sh/job-name=staplefold-unified-smoke-1123
+kubectl -n advisor-ssjxchs logs staplefold-unified-smoke-1123-inference-0 -c inference
+```
+
+任务自带单次执行和集群时限，没有无限重试。排队、Running 或退出码 0 本身不替代 `GPU_E2E_CHECK_PASS` 和输出验证报告。
+
+## 尚未由本次验证证明
+
+官方数据库搜索分支、所有支持化学类型的逐类回归、默认多种子/5 样本/10 recycle 设置，以及预测准确性、结合能力或活性，尚未由本次验证证明。已完成的完整 GPU 测试限于一个 H4 案例和上述冒烟采样设置。
+
+详细机器可读摘要：`validation/IMPLEMENTATION_REPORT.json`。集群测试源码在独立目录中，未替换原发布包或旧批次控制器。
+
+## 后续 9GF9 NLE–HRG 案例
+
+详见 `cases/9GF9/README.md` 与 `results/9GF9_StapleFold_30_models_with_QC/`。该案例使用新增的完整化学图注册后端，在独立的 `code_v4` 源码快照中运行；30 个原始预测已完成并通过完整性、原子身份和桥键标注检查。输入模板从序列生成，没有使用 9GF9 的实验结合构象坐标。
+
+原始模型逐键复查发现 10/30 个有明显 NLE/HRG 局部键长异常，不能把运行通过、桥键闭合或高置信度等同于化学几何全部合格。所有原始坐标保留，具体数值已随交付标注。最终交付包的 30 个样本组合和 126 个文件哈希在本地核验通过。

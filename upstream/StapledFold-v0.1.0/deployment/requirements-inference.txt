@@ -1,0 +1,13 @@
+absl-py==2.4.0
+dm-haiku==0.0.13
+dm-tree==0.1.8
+jax[cuda12]==0.4.34
+jax-triton==0.2.0
+jaxtyping==0.2.34
+numpy==1.26.4
+rdkit==2024.3.5
+scipy==1.14.1
+triton==3.1.0
+tqdm==4.67.0
+typeguard==2.13.3
+zstandard==0.23.0

@@ -1,0 +1,13 @@
+{
+  "status": "GPU_E2E_CHECK_PASS",
+  "initialization": "esmfold",
+  "template_MD_steps": 500000,
+  "template_MD_time_ns": 1,
+  "af3_seeds": [
+    23
+  ],
+  "samples_per_seed": 1,
+  "num_recycles": 1,
+  "run": "/workspace/staplefold_integration_20261123_r3/gpu_validation/run",
+  "scope": "One H4 input; execution and output integrity, not general chemistry or predictive accuracy"
+}

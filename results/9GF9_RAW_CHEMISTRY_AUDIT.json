@@ -1,0 +1,693 @@
+{
+  "status": "RAW_CHEMISTRY_AUDIT_COMPLETE",
+  "models": 30,
+  "all_bridge_annotations_single": true,
+  "max_local_bond_deviation_A": 1.858371353523982,
+  "max_peptide_bond_deviation_A": 1.858371353523982,
+  "scope": "Measured distances against template force-field equilibria; not a full energy or affinity validation",
+  "local_bond_screen_failure_count": 10,
+  "best_confidence_model_local_audit": {
+    "file": "9GF9_seed6_sample3.cif",
+    "peptide_heavy_bond_max_deviation_from_template_forcefield_A": 0.16188844198528796,
+    "NLE_HRG_heavy_bond_max_deviation_A": 0.16188844198528796,
+    "bridge_annotation_single": true,
+    "local_bond_screen_deviation_over_0.2_A": false,
+    "worst_local_bond": {
+      "atoms": [
+        [
+          11,
+          "CA"
+        ],
+        [
+          11,
+          "CB"
+        ]
+      ],
+      "distance_A": 1.3735115580147121,
+      "forcefield_equilibrium_A": 1.5354,
+      "deviation_A": 0.16188844198528796
+    }
+  },
+  "models_details": [
+    {
+      "file": "9GF9_seed1_sample0.cif",
+      "peptide_heavy_bond_max_deviation_from_template_forcefield_A": 0.16801051634876063,
+      "NLE_HRG_heavy_bond_max_deviation_A": 0.16801051634876063,
+      "bridge_annotation_single": true,
+      "local_bond_screen_deviation_over_0.2_A": false,
+      "worst_local_bond": {
+        "atoms": [
+          [
+            11,
+            "CA"
+          ],
+          [
+            11,
+            "CB"
+          ]
+        ],
+        "distance_A": 1.3673894836512395,
+        "forcefield_equilibrium_A": 1.5354,
+        "deviation_A": 0.16801051634876063
+      }
+    },
+    {
+      "file": "9GF9_seed1_sample1.cif",
+      "peptide_heavy_bond_max_deviation_from_template_forcefield_A": 0.18263752147003842,
+      "NLE_HRG_heavy_bond_max_deviation_A": 0.16439416485559777,
+      "bridge_annotation_single": true,
+      "local_bond_screen_deviation_over_0.2_A": false,
+      "worst_local_bond": {
+        "atoms": [
+          [
+            11,
+            "CA"
+          ],
+          [
+            11,
+            "CB"
+          ]
+        ],
+        "distance_A": 1.3710058351444023,
+        "forcefield_equilibrium_A": 1.5354,
+        "deviation_A": 0.16439416485559777
+      }
+    },
+    {
+      "file": "9GF9_seed1_sample2.cif",
+      "peptide_heavy_bond_max_deviation_from_template_forcefield_A": 0.15947340312064617,
+      "NLE_HRG_heavy_bond_max_deviation_A": 0.15947340312064617,
+      "bridge_annotation_single": true,
+      "local_bond_screen_deviation_over_0.2_A": false,
+      "worst_local_bond": {
+        "atoms": [
+          [
+            11,
+            "CA"
+          ],
+          [
+            11,
+            "CB"
+          ]
+        ],
+        "distance_A": 1.375926596879354,
+        "forcefield_equilibrium_A": 1.5354,
+        "deviation_A": 0.15947340312064617
+      }
+    },
+    {
+      "file": "9GF9_seed1_sample3.cif",
+      "peptide_heavy_bond_max_deviation_from_template_forcefield_A": 0.2176119773461782,
+      "NLE_HRG_heavy_bond_max_deviation_A": 0.162887704973103,
+      "bridge_annotation_single": true,
+      "local_bond_screen_deviation_over_0.2_A": false,
+      "worst_local_bond": {
+        "atoms": [
+          [
+            11,
+            "CA"
+          ],
+          [
+            11,
+            "CB"
+          ]
+        ],
+        "distance_A": 1.372512295026897,
+        "forcefield_equilibrium_A": 1.5354,
+        "deviation_A": 0.162887704973103
+      }
+    },
+    {
+      "file": "9GF9_seed1_sample4.cif",
+      "peptide_heavy_bond_max_deviation_from_template_forcefield_A": 0.16532956385447117,
+      "NLE_HRG_heavy_bond_max_deviation_A": 0.16532956385447117,
+      "bridge_annotation_single": true,
+      "local_bond_screen_deviation_over_0.2_A": false,
+      "worst_local_bond": {
+        "atoms": [
+          [
+            11,
+            "CA"
+          ],
+          [
+            11,
+            "CB"
+          ]
+        ],
+        "distance_A": 1.370070436145529,
+        "forcefield_equilibrium_A": 1.5354,
+        "deviation_A": 0.16532956385447117
+      }
+    },
+    {
+      "file": "9GF9_seed2_sample0.cif",
+      "peptide_heavy_bond_max_deviation_from_template_forcefield_A": 0.16450758992545333,
+      "NLE_HRG_heavy_bond_max_deviation_A": 0.16450758992545333,
+      "bridge_annotation_single": true,
+      "local_bond_screen_deviation_over_0.2_A": false,
+      "worst_local_bond": {
+        "atoms": [
+          [
+            11,
+            "CA"
+          ],
+          [
+            11,
+            "CB"
+          ]
+        ],
+        "distance_A": 1.3708924100745468,
+        "forcefield_equilibrium_A": 1.5354,
+        "deviation_A": 0.16450758992545333
+      }
+    },
+    {
+      "file": "9GF9_seed2_sample1.cif",
+      "peptide_heavy_bond_max_deviation_from_template_forcefield_A": 0.20647821975384795,
+      "NLE_HRG_heavy_bond_max_deviation_A": 0.16205590619102317,
+      "bridge_annotation_single": true,
+      "local_bond_screen_deviation_over_0.2_A": false,
+      "worst_local_bond": {
+        "atoms": [
+          [
+            11,
+            "CA"
+          ],
+          [
+            11,
+            "CB"
+          ]
+        ],
+        "distance_A": 1.373344093808977,
+        "forcefield_equilibrium_A": 1.5354,
+        "deviation_A": 0.16205590619102317
+      }
+    },
+    {
+      "file": "9GF9_seed2_sample2.cif",
+      "peptide_heavy_bond_max_deviation_from_template_forcefield_A": 0.16533941739790148,
+      "NLE_HRG_heavy_bond_max_deviation_A": 0.16533941739790148,
+      "bridge_annotation_single": true,
+      "local_bond_screen_deviation_over_0.2_A": false,
+      "worst_local_bond": {
+        "atoms": [
+          [
+            11,
+            "CA"
+          ],
+          [
+            11,
+            "CB"
+          ]
+        ],
+        "distance_A": 1.3700605826020986,
+        "forcefield_equilibrium_A": 1.5354,
+        "deviation_A": 0.16533941739790148
+      }
+    },
+    {
+      "file": "9GF9_seed2_sample3.cif",
+      "peptide_heavy_bond_max_deviation_from_template_forcefield_A": 0.1823915483845957,
+      "NLE_HRG_heavy_bond_max_deviation_A": 0.1533826339730744,
+      "bridge_annotation_single": true,
+      "local_bond_screen_deviation_over_0.2_A": false,
+      "worst_local_bond": {
+        "atoms": [
+          [
+            11,
+            "CA"
+          ],
+          [
+            11,
+            "CB"
+          ]
+        ],
+        "distance_A": 1.3820173660269257,
+        "forcefield_equilibrium_A": 1.5354,
+        "deviation_A": 0.1533826339730744
+      }
+    },
+    {
+      "file": "9GF9_seed2_sample4.cif",
+      "peptide_heavy_bond_max_deviation_from_template_forcefield_A": 0.15625932552186605,
+      "NLE_HRG_heavy_bond_max_deviation_A": 0.15625932552186605,
+      "bridge_annotation_single": true,
+      "local_bond_screen_deviation_over_0.2_A": false,
+      "worst_local_bond": {
+        "atoms": [
+          [
+            11,
+            "CA"
+          ],
+          [
+            11,
+            "CB"
+          ]
+        ],
+        "distance_A": 1.379140674478134,
+        "forcefield_equilibrium_A": 1.5354,
+        "deviation_A": 0.15625932552186605
+      }
+    },
+    {
+      "file": "9GF9_seed3_sample0.cif",
+      "peptide_heavy_bond_max_deviation_from_template_forcefield_A": 0.1602501899792892,
+      "NLE_HRG_heavy_bond_max_deviation_A": 0.1602501899792892,
+      "bridge_annotation_single": true,
+      "local_bond_screen_deviation_over_0.2_A": false,
+      "worst_local_bond": {
+        "atoms": [
+          [
+            11,
+            "CA"
+          ],
+          [
+            11,
+            "CB"
+          ]
+        ],
+        "distance_A": 1.375149810020711,
+        "forcefield_equilibrium_A": 1.5354,
+        "deviation_A": 0.1602501899792892
+      }
+    },
+    {
+      "file": "9GF9_seed3_sample1.cif",
+      "peptide_heavy_bond_max_deviation_from_template_forcefield_A": 0.18147992589625606,
+      "NLE_HRG_heavy_bond_max_deviation_A": 0.16324476096908036,
+      "bridge_annotation_single": true,
+      "local_bond_screen_deviation_over_0.2_A": false,
+      "worst_local_bond": {
+        "atoms": [
+          [
+            11,
+            "CA"
+          ],
+          [
+            11,
+            "CB"
+          ]
+        ],
+        "distance_A": 1.3721552390309197,
+        "forcefield_equilibrium_A": 1.5354,
+        "deviation_A": 0.16324476096908036
+      }
+    },
+    {
+      "file": "9GF9_seed3_sample2.cif",
+      "peptide_heavy_bond_max_deviation_from_template_forcefield_A": 0.16149585078273776,
+      "NLE_HRG_heavy_bond_max_deviation_A": 0.16133850210407275,
+      "bridge_annotation_single": true,
+      "local_bond_screen_deviation_over_0.2_A": false,
+      "worst_local_bond": {
+        "atoms": [
+          [
+            11,
+            "CA"
+          ],
+          [
+            11,
+            "CB"
+          ]
+        ],
+        "distance_A": 1.3740614978959274,
+        "forcefield_equilibrium_A": 1.5354,
+        "deviation_A": 0.16133850210407275
+      }
+    },
+    {
+      "file": "9GF9_seed3_sample3.cif",
+      "peptide_heavy_bond_max_deviation_from_template_forcefield_A": 0.15617413017301662,
+      "NLE_HRG_heavy_bond_max_deviation_A": 0.15617413017301662,
+      "bridge_annotation_single": true,
+      "local_bond_screen_deviation_over_0.2_A": false,
+      "worst_local_bond": {
+        "atoms": [
+          [
+            11,
+            "CA"
+          ],
+          [
+            11,
+            "CB"
+          ]
+        ],
+        "distance_A": 1.3792258698269835,
+        "forcefield_equilibrium_A": 1.5354,
+        "deviation_A": 0.15617413017301662
+      }
+    },
+    {
+      "file": "9GF9_seed3_sample4.cif",
+      "peptide_heavy_bond_max_deviation_from_template_forcefield_A": 0.16011493863999227,
+      "NLE_HRG_heavy_bond_max_deviation_A": 0.16011493863999227,
+      "bridge_annotation_single": true,
+      "local_bond_screen_deviation_over_0.2_A": false,
+      "worst_local_bond": {
+        "atoms": [
+          [
+            11,
+            "CA"
+          ],
+          [
+            11,
+            "CB"
+          ]
+        ],
+        "distance_A": 1.3752850613600078,
+        "forcefield_equilibrium_A": 1.5354,
+        "deviation_A": 0.16011493863999227
+      }
+    },
+    {
+      "file": "9GF9_seed4_sample0.cif",
+      "peptide_heavy_bond_max_deviation_from_template_forcefield_A": 1.210123447359356,
+      "NLE_HRG_heavy_bond_max_deviation_A": 1.210123447359356,
+      "bridge_annotation_single": true,
+      "local_bond_screen_deviation_over_0.2_A": true,
+      "worst_local_bond": {
+        "atoms": [
+          [
+            8,
+            "CA"
+          ],
+          [
+            8,
+            "CB"
+          ]
+        ],
+        "distance_A": 2.745523447359356,
+        "forcefield_equilibrium_A": 1.5354,
+        "deviation_A": 1.210123447359356
+      }
+    },
+    {
+      "file": "9GF9_seed4_sample1.cif",
+      "peptide_heavy_bond_max_deviation_from_template_forcefield_A": 1.7019274471390755,
+      "NLE_HRG_heavy_bond_max_deviation_A": 1.7019274471390755,
+      "bridge_annotation_single": true,
+      "local_bond_screen_deviation_over_0.2_A": true,
+      "worst_local_bond": {
+        "atoms": [
+          [
+            11,
+            "CA"
+          ],
+          [
+            11,
+            "CB"
+          ]
+        ],
+        "distance_A": 3.2373274471390756,
+        "forcefield_equilibrium_A": 1.5354,
+        "deviation_A": 1.7019274471390755
+      }
+    },
+    {
+      "file": "9GF9_seed4_sample2.cif",
+      "peptide_heavy_bond_max_deviation_from_template_forcefield_A": 1.858371353523982,
+      "NLE_HRG_heavy_bond_max_deviation_A": 1.858371353523982,
+      "bridge_annotation_single": true,
+      "local_bond_screen_deviation_over_0.2_A": true,
+      "worst_local_bond": {
+        "atoms": [
+          [
+            11,
+            "CA"
+          ],
+          [
+            11,
+            "CB"
+          ]
+        ],
+        "distance_A": 3.393771353523982,
+        "forcefield_equilibrium_A": 1.5354,
+        "deviation_A": 1.858371353523982
+      }
+    },
+    {
+      "file": "9GF9_seed4_sample3.cif",
+      "peptide_heavy_bond_max_deviation_from_template_forcefield_A": 1.3060765527802611,
+      "NLE_HRG_heavy_bond_max_deviation_A": 1.3060765527802611,
+      "bridge_annotation_single": true,
+      "local_bond_screen_deviation_over_0.2_A": true,
+      "worst_local_bond": {
+        "atoms": [
+          [
+            11,
+            "CA"
+          ],
+          [
+            11,
+            "CB"
+          ]
+        ],
+        "distance_A": 2.8414765527802612,
+        "forcefield_equilibrium_A": 1.5354,
+        "deviation_A": 1.3060765527802611
+      }
+    },
+    {
+      "file": "9GF9_seed4_sample4.cif",
+      "peptide_heavy_bond_max_deviation_from_template_forcefield_A": 1.6664895983465762,
+      "NLE_HRG_heavy_bond_max_deviation_A": 1.6664895983465762,
+      "bridge_annotation_single": true,
+      "local_bond_screen_deviation_over_0.2_A": true,
+      "worst_local_bond": {
+        "atoms": [
+          [
+            11,
+            "CA"
+          ],
+          [
+            11,
+            "CB"
+          ]
+        ],
+        "distance_A": 3.2018895983465763,
+        "forcefield_equilibrium_A": 1.5354,
+        "deviation_A": 1.6664895983465762
+      }
+    },
+    {
+      "file": "9GF9_seed5_sample0.cif",
+      "peptide_heavy_bond_max_deviation_from_template_forcefield_A": 1.6951685258170892,
+      "NLE_HRG_heavy_bond_max_deviation_A": 1.6951685258170892,
+      "bridge_annotation_single": true,
+      "local_bond_screen_deviation_over_0.2_A": true,
+      "worst_local_bond": {
+        "atoms": [
+          [
+            11,
+            "CA"
+          ],
+          [
+            11,
+            "CB"
+          ]
+        ],
+        "distance_A": 3.2305685258170893,
+        "forcefield_equilibrium_A": 1.5354,
+        "deviation_A": 1.6951685258170892
+      }
+    },
+    {
+      "file": "9GF9_seed5_sample1.cif",
+      "peptide_heavy_bond_max_deviation_from_template_forcefield_A": 1.3089842918986876,
+      "NLE_HRG_heavy_bond_max_deviation_A": 1.3089842918986876,
+      "bridge_annotation_single": true,
+      "local_bond_screen_deviation_over_0.2_A": true,
+      "worst_local_bond": {
+        "atoms": [
+          [
+            11,
+            "CA"
+          ],
+          [
+            11,
+            "CB"
+          ]
+        ],
+        "distance_A": 2.8443842918986877,
+        "forcefield_equilibrium_A": 1.5354,
+        "deviation_A": 1.3089842918986876
+      }
+    },
+    {
+      "file": "9GF9_seed5_sample2.cif",
+      "peptide_heavy_bond_max_deviation_from_template_forcefield_A": 1.1878651358250076,
+      "NLE_HRG_heavy_bond_max_deviation_A": 1.1878651358250076,
+      "bridge_annotation_single": true,
+      "local_bond_screen_deviation_over_0.2_A": true,
+      "worst_local_bond": {
+        "atoms": [
+          [
+            8,
+            "CA"
+          ],
+          [
+            8,
+            "CB"
+          ]
+        ],
+        "distance_A": 2.7232651358250077,
+        "forcefield_equilibrium_A": 1.5354,
+        "deviation_A": 1.1878651358250076
+      }
+    },
+    {
+      "file": "9GF9_seed5_sample3.cif",
+      "peptide_heavy_bond_max_deviation_from_template_forcefield_A": 1.4719194043865707,
+      "NLE_HRG_heavy_bond_max_deviation_A": 1.4719194043865707,
+      "bridge_annotation_single": true,
+      "local_bond_screen_deviation_over_0.2_A": true,
+      "worst_local_bond": {
+        "atoms": [
+          [
+            11,
+            "CA"
+          ],
+          [
+            11,
+            "CB"
+          ]
+        ],
+        "distance_A": 3.0073194043865707,
+        "forcefield_equilibrium_A": 1.5354,
+        "deviation_A": 1.4719194043865707
+      }
+    },
+    {
+      "file": "9GF9_seed5_sample4.cif",
+      "peptide_heavy_bond_max_deviation_from_template_forcefield_A": 1.2314939264091787,
+      "NLE_HRG_heavy_bond_max_deviation_A": 1.2314939264091787,
+      "bridge_annotation_single": true,
+      "local_bond_screen_deviation_over_0.2_A": true,
+      "worst_local_bond": {
+        "atoms": [
+          [
+            8,
+            "CA"
+          ],
+          [
+            8,
+            "CB"
+          ]
+        ],
+        "distance_A": 2.7668939264091787,
+        "forcefield_equilibrium_A": 1.5354,
+        "deviation_A": 1.2314939264091787
+      }
+    },
+    {
+      "file": "9GF9_seed6_sample0.cif",
+      "peptide_heavy_bond_max_deviation_from_template_forcefield_A": 0.2139355138782213,
+      "NLE_HRG_heavy_bond_max_deviation_A": 0.1555050764641539,
+      "bridge_annotation_single": true,
+      "local_bond_screen_deviation_over_0.2_A": false,
+      "worst_local_bond": {
+        "atoms": [
+          [
+            11,
+            "CA"
+          ],
+          [
+            11,
+            "CB"
+          ]
+        ],
+        "distance_A": 1.3798949235358462,
+        "forcefield_equilibrium_A": 1.5354,
+        "deviation_A": 0.1555050764641539
+      }
+    },
+    {
+      "file": "9GF9_seed6_sample1.cif",
+      "peptide_heavy_bond_max_deviation_from_template_forcefield_A": 0.16039604724275391,
+      "NLE_HRG_heavy_bond_max_deviation_A": 0.1597423390974051,
+      "bridge_annotation_single": true,
+      "local_bond_screen_deviation_over_0.2_A": false,
+      "worst_local_bond": {
+        "atoms": [
+          [
+            11,
+            "CA"
+          ],
+          [
+            11,
+            "CB"
+          ]
+        ],
+        "distance_A": 1.375657660902595,
+        "forcefield_equilibrium_A": 1.5354,
+        "deviation_A": 0.1597423390974051
+      }
+    },
+    {
+      "file": "9GF9_seed6_sample2.cif",
+      "peptide_heavy_bond_max_deviation_from_template_forcefield_A": 0.15964602490125457,
+      "NLE_HRG_heavy_bond_max_deviation_A": 0.15964602490125457,
+      "bridge_annotation_single": true,
+      "local_bond_screen_deviation_over_0.2_A": false,
+      "worst_local_bond": {
+        "atoms": [
+          [
+            11,
+            "CA"
+          ],
+          [
+            11,
+            "CB"
+          ]
+        ],
+        "distance_A": 1.3757539750987455,
+        "forcefield_equilibrium_A": 1.5354,
+        "deviation_A": 0.15964602490125457
+      }
+    },
+    {
+      "file": "9GF9_seed6_sample3.cif",
+      "peptide_heavy_bond_max_deviation_from_template_forcefield_A": 0.16188844198528796,
+      "NLE_HRG_heavy_bond_max_deviation_A": 0.16188844198528796,
+      "bridge_annotation_single": true,
+      "local_bond_screen_deviation_over_0.2_A": false,
+      "worst_local_bond": {
+        "atoms": [
+          [
+            11,
+            "CA"
+          ],
+          [
+            11,
+            "CB"
+          ]
+        ],
+        "distance_A": 1.3735115580147121,
+        "forcefield_equilibrium_A": 1.5354,
+        "deviation_A": 0.16188844198528796
+      }
+    },
+    {
+      "file": "9GF9_seed6_sample4.cif",
+      "peptide_heavy_bond_max_deviation_from_template_forcefield_A": 0.34015727290573383,
+      "NLE_HRG_heavy_bond_max_deviation_A": 0.16321269500115276,
+      "bridge_annotation_single": true,
+      "local_bond_screen_deviation_over_0.2_A": false,
+      "worst_local_bond": {
+        "atoms": [
+          [
+            11,
+            "CA"
+          ],
+          [
+            11,
+            "CB"
+          ]
+        ],
+        "distance_A": 1.3721873049988473,
+        "forcefield_equilibrium_A": 1.5354,
+        "deviation_A": 0.16321269500115276
+      }
+    }
+  ]
+}

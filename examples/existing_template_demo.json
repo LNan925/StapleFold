@@ -1,0 +1,152 @@
+{
+  "name": "existing_template_demo",
+  "peptide": {
+    "chain_id": "P",
+    "tokens": [
+      "D",
+      "R",
+      "Y",
+      "Q",
+      "D",
+      "C",
+      "L",
+      "S",
+      "E",
+      "C",
+      "N",
+      "S",
+      "R",
+      "C",
+      "T",
+      "Y",
+      "I",
+      "P",
+      "D",
+      "ORA",
+      "A",
+      "G",
+      "M",
+      "ORB",
+      "A",
+      "C",
+      "I",
+      "G",
+      "L",
+      "C",
+      "A",
+      "P",
+      "A",
+      "C",
+      "L",
+      "T",
+      "S",
+      "R"
+    ],
+    "crosslink": {
+      "positions": [
+        20,
+        24
+      ],
+      "atoms": [
+        "C9",
+        "C2"
+      ],
+      "bond_order": 1,
+      "stereo": null
+    },
+    "disulfides": [
+      [
+        6,
+        34
+      ],
+      [
+        10,
+        30
+      ],
+      [
+        14,
+        26
+      ]
+    ],
+    "residue_names": [
+      "ASP",
+      "ARG",
+      "TYR",
+      "GLN",
+      "ASP",
+      "CYX",
+      "LEU",
+      "SER",
+      "GLU",
+      "CYX",
+      "ASN",
+      "SER",
+      "ARG",
+      "CYX",
+      "THR",
+      "TYR",
+      "ILE",
+      "PRO",
+      "ASP",
+      "ORA",
+      "ALA",
+      "GLY",
+      "MET",
+      "ORB",
+      "ALA",
+      "CYX",
+      "ILE",
+      "GLY",
+      "LEU",
+      "CYX",
+      "ALA",
+      "PRO",
+      "ALA",
+      "CYX",
+      "LEU",
+      "THR",
+      "SER",
+      "ARG"
+    ]
+  },
+  "template": {
+    "source": "existing",
+    "pdb": "../validation/legacy_template.pdb",
+    "provenance": "Historical deployment reference; interface test only",
+    "initialization": "esmfold",
+    "steps": 500000,
+    "report_interval": 100,
+    "platform": "CUDA",
+    "esm_device": "cuda",
+    "random_seed": 20261123,
+    "use_af3_template": true
+  },
+  "af3": {
+    "seeds": [
+      7,
+      19
+    ],
+    "num_samples": 2,
+    "num_recycles": 10,
+    "buckets": [
+      256,
+      512,
+      768,
+      1024,
+      1280,
+      1536,
+      2048,
+      2560,
+      3072,
+      4096
+    ]
+  },
+  "guidance": {
+    "root_repeat": 6,
+    "middle_repeat": 1,
+    "endpoint_weight": 2.0,
+    "beta_max": 0.4,
+    "late_window_start": 0.4,
+    "max_step": 1.0
+  }
+}

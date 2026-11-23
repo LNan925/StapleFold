@@ -1,0 +1,8 @@
+{
+  "status": "PARAMETER_CPU_ENERGY_FORCE_500_STEPS_PASS",
+  "energy_before_kJ_mol": -1264.8790257001153,
+  "energy_minimized_kJ_mol": -1655.6956773421853,
+  "steps": 500,
+  "platform": "CPU",
+  "scope": "Finite physical energy/forces, no missing parmchk revision flags; not the production template MD"
+}

@@ -1,0 +1,21 @@
+Info: acdoctor mode is on: check and diagnose problems in the input file.
+Info: The atom type is set to gaff2; the options available to the -at flag are
+      gaff, gaff2, amber, bcc, abcg2, and sybyl.
+
+-- Check Format for mol2 File --
+   Status: pass
+Info: Ignoring Mol2 record type (@<TRIPOS>SUBSTRUCTURE).
+Info: Finished reading file (input.mol2); atoms read (243), bonds read (245).
+Info: Determining atomic numbers from atomic symbols which are case sensitive.
+Running: /workspace/LN_projects/stapep/envs/stapep/bin/bondtype -j full -i ANTECHAMBER_BOND_TYPE.AC0 -o ANTECHAMBER_BOND_TYPE.AC -f ac
+Info: Bond types are assigned for valence state (25) with penalty (1).
+
+Running: /workspace/LN_projects/stapep/envs/stapep/bin/atomtype -i ANTECHAMBER_AC.AC0 -o ANTECHAMBER_AC.AC -p gaff2
+Info: Total number of electrons: 952; net charge: -1
+
+Running: /workspace/LN_projects/stapep/envs/stapep/bin/sqm -O -i sqm.in -o sqm.out
+
+Running: /workspace/LN_projects/stapep/envs/stapep/bin/am1bcc -i ANTECHAMBER_AM1BCC_PRE.AC -o ANTECHAMBER_AM1BCC.AC -f ac -t bcc -p /workspace/LN_projects/stapep/envs/stapep/dat/antechamber/BCCPARM.DAT -s 2 -j 1
+
+Running: /workspace/LN_projects/stapep/envs/stapep/bin/atomtype -f ac -p bcc -o ANTECHAMBER_AM1BCC.AC -i ANTECHAMBER_AM1BCC_PRE.AC
+

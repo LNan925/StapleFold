@@ -1,0 +1,21 @@
+* text=auto eol=lf
+*.py text eol=lf
+*.sh text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.cif text eol=lf
+*.pdb text eol=lf
+*.npz binary
+*.png binary
+*.jpg binary
+
+# Preserve byte-level parameter/source provenance across Windows/Linux clones.
+/src/** -text
+/upstream/** -text
+/audit/** -text
+/cases/9GF9/parameters_sp_planar/** -text
+/cases/9GF9/ff14SB_ARG_reference/** -text
+/validation/** -text

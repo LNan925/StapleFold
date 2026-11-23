@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "staplefold"
+version = "0.2.0.dev0"
+description = "Unified StaPep and modified AlphaFold 3 inference workflow"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/LNan925/StapleFold"
+Documentation = "https://github.com/LNan925/StapleFold/blob/main/docs/INSTALL.md"
+Issues = "https://github.com/LNan925/StapleFold/issues"
+
+[project.scripts]
+staplefold = "staplefold.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools]
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md", "upstream/StapledFold-v0.1.0/src/alphafold3/LICENSE", "upstream/StapledFold-v0.1.0/src/alphafold3/*TERMS*.md", "upstream/StapledFold-v0.1.0/src/alphafold3/WEIGHTS_PROHIBITED_USE_POLICY.md"]
+
+[tool.setuptools.package-data]
+staplefold = ["assets/*.cif", "assets/parameters/*"]

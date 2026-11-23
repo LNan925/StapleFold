@@ -1,0 +1,142 @@
+{
+  "config": {
+    "schema_version": 1,
+    "name": "h4_esmfold_gpu_smoke",
+    "peptide": {
+      "chain_id": "P",
+      "tokens": [
+        "A",
+        "A",
+        "S5",
+        "A",
+        "A",
+        "A",
+        "S5",
+        "A",
+        "A"
+      ],
+      "crosslink": {
+        "positions": [
+          3,
+          7
+        ],
+        "atoms": [
+          "C2",
+          "C2"
+        ],
+        "bond_order": 2,
+        "stereo": "E"
+      },
+      "disulfides": [],
+      "residue_names": [
+        "ALA",
+        "ALA",
+        "PS5",
+        "ALA",
+        "ALA",
+        "ALA",
+        "PS5",
+        "ALA",
+        "ALA"
+      ]
+    },
+    "template": {
+      "source": "stapep",
+      "initialization": "esmfold",
+      "steps": 500000,
+      "report_interval": 100,
+      "platform": "CUDA",
+      "esm_device": "cuda",
+      "random_seed": 20261123,
+      "use_af3_template": true
+    },
+    "af3": {
+      "seeds": [
+        23
+      ],
+      "num_samples": 1,
+      "num_recycles": 1,
+      "buckets": [
+        256
+      ]
+    },
+    "guidance": {
+      "root_repeat": 6,
+      "middle_repeat": 1,
+      "endpoint_weight": 2.0,
+      "beta_max": 0.4,
+      "late_window_start": 0.4,
+      "max_step": 1.0
+    }
+  },
+  "runtime": {
+    "stapep_python": "/workspace/LN_projects/stapep/envs/stapep/bin/python3.10",
+    "amberhome": "/workspace/LN_projects/stapep/envs/stapep",
+    "esmfold_model": "/workspace/LN_projects/stapep/models/esmfold_v1",
+    "stapep_module_paths": [
+      "/workspace/LN_projects/stapep/pilots/structural_selection_20261008/runtime_cuda129_v2/lib/python3.10/site-packages"
+    ],
+    "af3_python": "/workspace/envs/v010_nexus/bin/python3.11",
+    "af3_runner": "/workspace/repo_v010/src/alphafold3/run_alphafold.py",
+    "model_dir": "/af3-runtime/af3_top83/runtime_v2/workspace/repos/Proteina-Complexa-dev/community_models/ckpts/AF3",
+    "environment": {
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2",
+      "OPENMM_CPU_THREADS": "2",
+      "HF_HUB_OFFLINE": "1",
+      "TRANSFORMERS_OFFLINE": "1"
+    },
+    "stapep_environment": {
+      "LD_LIBRARY_PATH": "/workspace/LN_projects/stapep/pilots/structural_selection_20261008/runtime_cuda129_v2/lib:/workspace/LN_projects/stapep/envs/stapep/lib:/usr/local/nvidia/lib:/usr/local/nvidia/lib64",
+      "OPENMM_PLUGIN_DIR": "/workspace/LN_projects/stapep/pilots/structural_selection_20261008/runtime_cuda129_v2/lib/plugins",
+      "OPENMM_CACHE_DIR": "/tmp/staplefold-openmm-cache",
+      "MPLCONFIGDIR": "/tmp/staplefold-matplotlib"
+    },
+    "af3_environment": {
+      "LD_LIBRARY_PATH": "/usr/local/nvidia/lib:/usr/local/nvidia/lib64",
+      "XLA_FLAGS": "--xla_gpu_enable_triton_gemm=false",
+      "TRITON_PTXAS_PATH": "/workspace/envs/v010_nexus/lib/python3.11/site-packages/nvidia/cuda_nvcc/bin/ptxas",
+      "JAX_COMPILATION_CACHE_DIR": "/workspace/staplefold_integration_20261123_r3/gpu_validation/jax_cache"
+    }
+  },
+  "source_files": {
+    "__init__.py": "7638d7216ed1ea28f8be0d79853eec169cfcd2506a16f08cea089203ceca31f4",
+    "__main__.py": "3129adff95e0f38b87ab34cddfc27082c7892bcaec267ff5d40f160fdf55b44a",
+    "backends/__init__.py": "bdccdeff51287bed154e66b2db2249fd70a5d04b3e96f9761e43b4cd3665bde4",
+    "backends/features.py": "6b6814a6432662c005fd649c530fb04cc5147d5d8624c89385a296f4b9a04c8e",
+    "backends/outputs.py": "714ed2ba8bb99fe5cf595eddbab2f112041f66477710a04fde705cad158bb9a9",
+    "backends/reference.py": "bc482ceaa3e6a7aaf91005ea5797ffc0361d9af5f201e048b8a54d984c623aed",
+    "backends/template.py": "e3fa49186c5acb6ca24b2836e65cbe8b9e4d00c75d5424bd83f05d8d7f5b0698",
+    "backends/token_mapping.py": "8a6f57d2539d98cd8343786dbace938ca96e27f0cb1121b6bf5742d643f7cd2f",
+    "cli.py": "ab6077d5267ecf1becaadc7ff26059bb877a44f8ff4fc3568524f812f9cf599e",
+    "config.py": "4a286dc659c2fa7138a9d5d6fb3542573dea72c11238ab412045170946384005",
+    "inference.py": "a082b70f4b973ad738703b5a5fdb777ba88901e746976927ce5492b7c4da2e3d",
+    "inputs.py": "b6032a95046206572170a611f2780124f55b2d966a9757da8bb23aefbd8f2b85",
+    "io.py": "d5d541b7f01267b458870efa0839e35edeb85313c4762c4ddeb7609615675063",
+    "pipeline.py": "0fa06deb6a3ab075e4d305ffabdfc0fdc934f39543d48e56c119c65d2a3c536a",
+    "worker.py": "24347b1ff45cb01f9b496f50fbe66db6914c906762d725f5160d91b73ecd7cb0",
+    "assets/custom_components.cif": "649a25953f434a1fdacda40f0a5c4475137d9934d484edf8c9438678d273f8b7",
+    "assets/parameters/ORA.prepin": "978fba1ca2885f7cc197806d514d64acd1ed97d17abb087581a7d686556e03d7",
+    "assets/parameters/ORB.prepin": "ce073adff0cedcdbfd4fbf3e441e1dea658b96baa32ad704759ce423f379fa1c",
+    "assets/parameters/frcmod.ORA": "ceea4a505a6ee9fd8196255e16ef7739b1064e66fb0a688359d419dc819f29ff",
+    "assets/parameters/frcmod.ORA_ORB": "697d6d28650401807efdc304920a3bbe87faa404fda0ff06ff423161a5b914f5",
+    "assets/parameters/frcmod.ORB": "c38b0832a0c6fe08274c445fc62ddb79f3359fb5e28515c6b359b5941158d10f",
+    "assets/parameters/frcmod.pr3": "2c8282aab7ae89f2a1889a9750f4f601d9116dc99383ea5bcbadccbfc8f7dbca",
+    "assets/parameters/frcmod.pr5": "56d09e2ac80fc991815ddb1dd2c259ae55637b2c0ff6cddad700fcf28751e4aa",
+    "assets/parameters/frcmod.pr8": "56d09e2ac80fc991815ddb1dd2c259ae55637b2c0ff6cddad700fcf28751e4aa",
+    "assets/parameters/frcmod.ps3": "2c8282aab7ae89f2a1889a9750f4f601d9116dc99383ea5bcbadccbfc8f7dbca",
+    "assets/parameters/frcmod.ps5": "f06014c6ea0f7afc622979fb9f541f3348ff707237e3b23c81c6f945ecee904c",
+    "assets/parameters/frcmod.ps8": "f06014c6ea0f7afc622979fb9f541f3348ff707237e3b23c81c6f945ecee904c",
+    "assets/parameters/parameter_identity.json": "692048eced901167c8358bc692a7a94a443544f60307bc23c8869c76c019da03",
+    "assets/parameters/pr3.prepin": "d92a522a35e9510c142c10c26d9ef7014200213e3ce6fe1d7d1cd88847104fcd",
+    "assets/parameters/pr5.prepin": "6068822ea6c31c3fc60364842800068811e3104e3d1c56763501f0a929788b32",
+    "assets/parameters/pr8.prepin": "e48e8dd13c14c1bb9d1b2817dcc85a7a9694d6aa0da326bf9721d44366c739a0",
+    "assets/parameters/ps3.prepin": "5b4e18e66a83b951b56b8c5cdbc0a91eec3596d2e7915ba8d2bbcce4cb2e4dd4",
+    "assets/parameters/ps5.prepin": "787419756ed323694384a1cbcbe79cb720d72b3efd62485a018c4c279ba134e0",
+    "assets/parameters/ps8.prepin": "5240fced9745059157ea326e1cd5ae60ec630168bfe62d3868fa2011a266929e"
+  },
+  "external_files": {
+    "/workspace/repo_v010/src/alphafold3/run_alphafold.py": "90bfc2615a7d51e7989b39311cb20e4b8ce1b9b8d6cc5354c2e9d0a26ee155bd"
+  },
+  "identity_sha256": "2a3d6db43fc7d2a28b9c13a0377e1dfe431722c75c0e14016368210802d107da"
+}

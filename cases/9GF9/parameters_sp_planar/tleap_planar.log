@@ -1,0 +1,60 @@
+-I: Adding /workspace/LN_projects/stapep/envs/stapep/dat/leap/prep to search path.
+-I: Adding /workspace/LN_projects/stapep/envs/stapep/dat/leap/lib to search path.
+-I: Adding /workspace/LN_projects/stapep/envs/stapep/dat/leap/parm to search path.
+-I: Adding /workspace/LN_projects/stapep/envs/stapep/dat/leap/cmd to search path.
+-f: Source build.leap.
+
+Welcome to LEaP!
+(no leaprc in search path)
+Sourcing: ./build.leap
+----- Source: /workspace/LN_projects/stapep/envs/stapep/dat/leap/cmd/leaprc.gaff2
+----- Source of /workspace/LN_projects/stapep/envs/stapep/dat/leap/cmd/leaprc.gaff2 done
+Log file: ./leap.log
+Loading parameters: /workspace/LN_projects/stapep/envs/stapep/dat/leap/parm/gaff2.dat
+Reading title:
+AMBER General Force Field for organic molecules (Version 2.2.20, March 2021)
+Loading parameters: ./frcmod.stapled_peptide
+Reading force field modification type file (frcmod)
+Reading title:
+Remark line goes here
+Loading Mol2 file: ./typed.mol2
+Reading MOLECULE named STAPLEFOLD_SEQUENCE_BUILT
+Checking 'pep'....
+
+/workspace/LN_projects/stapep/envs/stapep/bin/teLeap: Warning!
+The unperturbed charge of the unit (-0.999999) is not zero.
+Checking parameters for unit 'pep'.
+Checking for bond parameters.
+Checking for angle parameters.
+check:  Warnings: 1
+Unit is OK.
+Checking Unit.
+
+/workspace/LN_projects/stapep/envs/stapep/bin/teLeap: Warning!
+The unperturbed charge of the unit (-0.999999) is not zero.
+
+/workspace/LN_projects/stapep/envs/stapep/bin/teLeap: Note.
+Ignoring the warning from Unit Checking.
+
+Building topology.
+Building atom parameters.
+Building bond parameters.
+Building angle parameters.
+Building proper torsion parameters.
+Building improper torsion parameters.
+ total 51 improper torsions applied
+Building H-Bond parameters.
+Incorporating Non-Bonded adjustments.
+Not Marking per-residue atom chain types.
+Marking per-residue atom chain types.
+  (Residues lacking connect0/connect1 - 
+   these don't have chain types marked:
+
+	res	total affected
+
+	MOL	1
+  )
+ (no restraints)
+	Quit
+
+Exiting LEaP: Errors = 0; Warnings = 2; Notes = 1.

@@ -1,0 +1,6 @@
+source leaprc.gaff2
+loadAmberParams frcmod.stapled_peptide
+pep = loadMol2 typed.mol2
+check pep
+saveAmberParm pep peptide.prmtop peptide.inpcrd
+quit

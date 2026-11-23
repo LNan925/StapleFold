@@ -1,0 +1,18 @@
+{
+  "policy": "preregistered_temporal_v1_inherited_193_v3",
+  "hold_reasons": [
+    "guanidine_plane_max_A"
+  ],
+  "windows": {
+    "all": {
+      "fraction": 0.0002,
+      "longest": 1
+    },
+    "postburn": {
+      "fraction": 0.0,
+      "longest": 0
+    }
+  },
+  "overlap_max_A": 0.6070454788208011,
+  "planarity_max_deg": 0.0
+}

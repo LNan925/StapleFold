@@ -1,0 +1,66 @@
+{
+  "status": "FEATURE_INPUT_PASS",
+  "seeds": [
+    {
+      "seed": 1,
+      "endpoint_token_rows": [
+        46,
+        61
+      ],
+      "bond_order": 1,
+      "atom_count": 293
+    },
+    {
+      "seed": 2,
+      "endpoint_token_rows": [
+        46,
+        61
+      ],
+      "bond_order": 1,
+      "atom_count": 293
+    },
+    {
+      "seed": 3,
+      "endpoint_token_rows": [
+        46,
+        61
+      ],
+      "bond_order": 1,
+      "atom_count": 293
+    },
+    {
+      "seed": 4,
+      "endpoint_token_rows": [
+        46,
+        61
+      ],
+      "bond_order": 1,
+      "atom_count": 293
+    },
+    {
+      "seed": 5,
+      "endpoint_token_rows": [
+        46,
+        61
+      ],
+      "bond_order": 1,
+      "atom_count": 293
+    },
+    {
+      "seed": 6,
+      "endpoint_token_rows": [
+        46,
+        61
+      ],
+      "bond_order": 1,
+      "atom_count": 293
+    }
+  ],
+  "npz_sha256": "c921b81a756de45f4efe7cf05ebe0fb18b538410a190035ece7980195fd60906",
+  "anchor_count": 45,
+  "target_count": 19,
+  "selected_bucket": 256,
+  "chain_count": 1,
+  "guidance_chain": "A",
+  "predicted_geometry_screening": false
+}

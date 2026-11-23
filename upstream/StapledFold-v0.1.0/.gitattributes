@@ -1,0 +1,8 @@
+README.md text eol=lf
+CHANGELOG.md text eol=lf
+CITATION.cff text eol=lf
+deployment/** text eol=lf
+docs/DEPLOYMENT_CN.md text eol=lf
+docs/INPUTS.md text eol=lf
+docs/RESOURCES.md text eol=lf
+docs/TROUBLESHOOTING.md text eol=lf

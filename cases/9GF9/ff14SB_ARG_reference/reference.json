@@ -1,0 +1,24 @@
+{
+  "status": "FF14SB_ARG_GUANIDINIUM_IMPROPER_REFERENCE",
+  "terms": [
+    {
+      "atom_names": [
+        "NE",
+        "NH1",
+        "CZ",
+        "NH2"
+      ],
+      "types": [
+        "N2",
+        "N2",
+        "CA",
+        "N2"
+      ],
+      "phi_k_kcal_mol": 10.5,
+      "periodicity": 2,
+      "phase_deg": 180.00007714362235
+    }
+  ],
+  "source_parameter_file": "/workspace/LN_projects/stapep/envs/stapep/dat/leap/parm/parm10.dat",
+  "source_sha256": "dc0c02d28fb7ee4f04d0a5edee3cd62968ba5e9bdb69e0f728bf01d242d7d062"
+}

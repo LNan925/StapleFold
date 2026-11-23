@@ -1,0 +1,21 @@
+{
+  "status": "STAPLEDFOLD_OUTPUT_INTEGRITY_PASS",
+  "sample_models": 1,
+  "seeds": [
+    23
+  ],
+  "samples_per_seed": 1,
+  "input_sha256": "1a27d425fcf934ad9787312235dee1ff82b35f0176f2802be91204d039ebfb8f",
+  "checks": "File completeness, CIF coordinates, JSON, ranking and top-model consistency",
+  "geometry_or_accuracy_validated": false,
+  "files": {
+    "h4_esmfold_gpu_smoke/seed-23_sample-0/h4_esmfold_gpu_smoke_seed-23_sample-0_model.cif": "6da96794d8409cca85e93566471c98338866274d47ada6c9dc1016097d77b170",
+    "h4_esmfold_gpu_smoke/seed-23_sample-0/h4_esmfold_gpu_smoke_seed-23_sample-0_summary_confidences.json": "7157b5556c95e9e4563ac7431658a7c39e9f59b88f77566905555ccdcd20dc25",
+    "h4_esmfold_gpu_smoke/seed-23_sample-0/h4_esmfold_gpu_smoke_seed-23_sample-0_confidences.json": "f7b12f6168b12cf12f0d09f7babb20afa40f18d4803e41e7d1c26a2e607191d2",
+    "h4_esmfold_gpu_smoke/h4_esmfold_gpu_smoke_model.cif": "6da96794d8409cca85e93566471c98338866274d47ada6c9dc1016097d77b170",
+    "h4_esmfold_gpu_smoke/h4_esmfold_gpu_smoke_summary_confidences.json": "7157b5556c95e9e4563ac7431658a7c39e9f59b88f77566905555ccdcd20dc25",
+    "h4_esmfold_gpu_smoke/h4_esmfold_gpu_smoke_confidences.json": "f7b12f6168b12cf12f0d09f7babb20afa40f18d4803e41e7d1c26a2e607191d2",
+    "h4_esmfold_gpu_smoke/h4_esmfold_gpu_smoke_ranking_scores.csv": "f13d3763781627aff1aa4124d6609565de6cb5903d49b6d32f13c4286d0038a1",
+    "h4_esmfold_gpu_smoke/TERMS_OF_USE.md": "7ab1c4ef16a8fe88db3ccef813a5e28dec63b1e2d336876e5ae60b6d6b4686b8"
+  }
+}

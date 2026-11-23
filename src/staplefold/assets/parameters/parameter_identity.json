@@ -1,0 +1,12 @@
+{
+  "files": {
+    "ORB.prepin": "ce073adff0cedcdbfd4fbf3e441e1dea658b96baa32ad704759ce423f379fa1c",
+    "frcmod.ORA": "ceea4a505a6ee9fd8196255e16ef7739b1064e66fb0a688359d419dc819f29ff",
+    "frcmod.ORA_ORB": "697d6d28650401807efdc304920a3bbe87faa404fda0ff06ff423161a5b914f5",
+    "covalent_info.csv": "d170e6e713511004fc402f254fdaae502313585f22f6a868083f604a0b153505",
+    "audit.json": "38e6de07ce6f00bf80de6717004b254e41b9317922b2f30b045285a1fc323e29",
+    "ORA.prepin": "978fba1ca2885f7cc197806d514d64acd1ed97d17abb087581a7d686556e03d7",
+    "frcmod.ORB": "c38b0832a0c6fe08274c445fc62ddb79f3359fb5e28515c6b359b5941158d10f"
+  },
+  "fit_report_sha256": "18716dcbf93cfbbd047fd0554f56b5bc32afc0158aeca61ac347c3d433f9c292"
+}
