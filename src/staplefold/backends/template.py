@@ -418,7 +418,7 @@ def generate(case, settings, out):
         assert all(np.isfinite([float(r['potential_kJ_mol']),float(r['kinetic_kJ_mol'])]).all() for r in energies)
         xyz=trajectory[:,remap,:]
         trajectory_metrics=geometry(xyz,spec)
-        decision=temporal_qc(xyz,spec,out,burn)
+        decision=temporal_qc(xyz,spec,out,burn,settings.get('temporal_bond_policy','strict'))
         hold=decision['hold_reasons']
         dump(out/'trajectory_qc.json',{'status':'PASS' if not hold else 'HELD','frames':frames,'metrics':trajectory_metrics,'hold_reasons':hold})
         trajectory_hold=list(hold)
@@ -529,6 +529,14 @@ def guided_positions(m,top,system,spec,remap,out,platform_name):
         f=mm.CustomTorsionForce('repair_t*(1-cos(theta-target))')
         f.addGlobalParameter('repair_t',1000);f.addPerTorsionParameter('target')
         f.addTorsion(*[int(remap[i]) for i in spec['alkene_torsion']],[target]);guided.addForce(f)
+    # Repair only secondary backbone amide initialization. Tertiary amides
+    # (including X-Pro) retain their chemically allowed cis/trans basins.
+    omega_bonds=[b for b in spec.get('peptide_omega',[]) if not b['cis_allowed']]
+    if omega_bonds:
+        omega_force=mm.CustomTorsionForce('repair_omega*(1+cos(theta))')
+        omega_force.addGlobalParameter('repair_omega',1000)
+        for bond in omega_bonds:omega_force.addTorsion(*[int(remap[i]) for i in bond['indices']],[])
+        guided.addForce(omega_force)
     integrator=mm.VerletIntegrator(1*unit.femtoseconds);integrator.setConstraintTolerance(1e-6)
     ctx=mm.Context(guided,integrator,mm.Platform.getPlatformByName(platform_name),platform_properties(platform_name))
     ctx.setPositions(coords*unit.angstrom)
@@ -536,6 +544,7 @@ def guided_positions(m,top,system,spec,remap,out,platform_name):
     schedule=[(1e6,1000),(1e7,1000),(1e8,1000),(1e7,1000),(1e6,100),(1e5,10),(0,0)]
     for k,t in schedule:
         ctx.setParameter('repair_k',k)
+        if omega_bonds:ctx.setParameter('repair_omega',t)
         if spec.get('alkene_torsion'):ctx.setParameter('repair_t',t)
         mm.LocalEnergyMinimizer.minimize(ctx,1,10000)
         positions=np.asarray(ctx.getState(getPositions=True).getPositions(asNumpy=True).value_in_unit(unit.angstrom))
@@ -549,6 +558,8 @@ def guided_positions(m,top,system,spec,remap,out,platform_name):
     dump(out/'guided_initialization.json',{'before':before,'after_guidance':after,
        'schedule':schedule,'target_signed_volume_nm3':0.006,
        'expected_alkene_EZ':spec.get('expected_alkene_EZ'),'stereochemistry_source':'Preserved reference topology stereochemical definitions; no reference coordinates',
+       'secondary_amides_initialized_trans':[b['positions'] for b in omega_bonds],
+       'tertiary_amide_cis_permission':'No imposed trans target for tertiary amides',
        'all_repair_forces_removed_before_production':True})
     del ctx,integrator,guided
     assert not after['wrong_chirality'],('GUIDANCE_CHIRALITY_HELD',after)
@@ -556,25 +567,41 @@ def guided_positions(m,top,system,spec,remap,out,platform_name):
         assert after['alkene_EZ_first']==spec['expected_alkene_EZ'],'GUIDANCE_REFERENCE_EZ_MISMATCH'
     return fixed*unit.angstrom
 
-def temporal_qc(x,spec,out,burn):
+def temporal_qc(x,spec,out,burn,bond_policy='strict'):
     import numpy as np
+    if bond_policy not in ('strict','thermal'):
+        raise ValueError('Unknown temporal_bond_policy: '+str(bond_policy))
+    if not 0 <= burn < len(x):
+        raise ValueError('Temporal QC requires a nonempty postburn window')
     metrics=geometry(x,spec)
-    hard=[k for k in issues(metrics) if k not in ['nonbonded_overlap_max_A','alkene_planarity_max_deg']]
+    # The published default rejects every heavy-bond excursion above 0.2 A.
+    # The explicit thermal policy instead applies temporal alert windows.
+    # Final minimized templates always retain the 0.1 A limit.
+    temporal_keys=['nonbonded_overlap_max_A','alkene_planarity_max_deg']
+    if bond_policy=='thermal':temporal_keys.append('heavy_bond_max_A')
+    hard=[k for k in issues(metrics) if k not in temporal_keys]
     if metrics.get('alkene_EZ_first')!=spec.get('expected_alkene_EZ'):hard.append('expected_source_EZ_configuration')
-    overlap=np.zeros(len(x));plane=np.zeros(len(x))
+    overlap=np.zeros(len(x));plane=np.zeros(len(x));bond_deviation=np.zeros(len(x))
+    for a,b,req in spec['heavy_bonds']:
+        bond_deviation=np.maximum(bond_deviation,abs(np.linalg.norm(x[:,a]-x[:,b],axis=1)-req))
     for start in range(0,len(spec['nonbonded_pairs']),100):
         p=np.asarray(spec['nonbonded_pairs'][start:start+100]);a=p[:,0].astype(int);b=p[:,1].astype(int)
         overlap=np.maximum(overlap,(p[:,2]-np.linalg.norm(x[:,a]-x[:,b],axis=2)).max(axis=1))
     if spec.get('alkene_torsion'):
         tors=dihedral(x,spec['alkene_torsion']);plane=np.minimum(abs(tors),180-abs(tors))
-    bad=(overlap>.6)|(plane>30);windows={}
-    for name,start in [('all',0),('postburn',burn)]:
-        mask=bad[start:];longest=cur=0
+    bad=(overlap>.6)|(plane>30)
+    if bond_policy=='thermal':bad=bad|(bond_deviation>.2)
+    windows={};bond_windows={}
+    def window(mask):
+        longest=cur=0
         for hit in mask:cur=cur+1 if hit else 0;longest=max(longest,cur)
-        windows[name]={'fraction':float(mask.mean()),'longest':longest}
-        if mask.mean()>.01 or longest>5:hard.append(name+'_temporal_geometry')
+        return {'fraction':float(mask.mean()),'longest':longest,'flagged_frames':int(mask.sum()),'frames':len(mask)}
+    for name,start in [('all',0),('postburn',burn)]:
+        windows[name]=window(bad[start:]);bond_windows[name]=window((bond_deviation>.2)[start:])
+        if windows[name]['fraction']>.01 or windows[name]['longest']>5:hard.append(name+'_temporal_geometry')
     if overlap.max()>.8 or plane.max()>45:hard.append('gross_geometry_limit')
-    result={'policy':'preregistered_temporal_v1_inherited_193_v3','hold_reasons':sorted(set(hard)), 'windows':windows,'overlap_max_A':float(overlap.max()),'planarity_max_deg':float(plane.max())}
+    if bond_deviation.max()>.3:hard.append('gross_heavy_bond_limit')
+    result={'policy':'temporal_v2_heavy_bond_thermal_alerts' if bond_policy=='thermal' else 'temporal_v1_strict_heavy_bonds','temporal_bond_policy':bond_policy,'hold_reasons':sorted(set(hard)), 'windows':windows,'heavy_bond_windows':bond_windows,'heavy_bond_max_A':float(bond_deviation.max()),'heavy_bond_alert_A':.2,'gross_heavy_bond_limit_A':.3,'final_minimized_heavy_bond_limit_A':.1,'overlap_max_A':float(overlap.max()),'planarity_max_deg':float(plane.max())}
     dump(out/'temporal_qc.json',result)
     return result
 

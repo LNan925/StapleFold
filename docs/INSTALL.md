@@ -1,6 +1,6 @@
 # 在 Linux 服务器部署 StapleFold
 
-这是 `0.2.0.dev0` 研究预发布版。统一入口已经完成真实 StaPep → 改造 AF3 计算；新组合包尚未在一台全新、无预装依赖的服务器上完成安装验证。以下把可直接验证的入口安装和需要单独准备的计算后端分开说明。
+这是 `0.2.0.dev1` 研究预发布版。历史源码快照已经完成真实 StaPep → 改造 AF3 计算；本次更新没有新增 GPU/MD 结果，也未在一台全新、无预装依赖的服务器上验证完整后端安装。以下把入口安装和需要单独准备的计算后端分开说明。
 
 ## 1. 下载并安装统一入口
 
@@ -9,13 +9,13 @@ git clone https://github.com/LNan925/StapleFold.git
 cd StapleFold
 python3.11 -m venv .venv
 source .venv/bin/activate
-python -m pip install .
+python -m pip install ".[test]"
 staplefold --version
 staplefold inspect --config examples/h4.json
 python -m unittest discover -s tests -v
 ```
 
-入口使用 Python 3.11+，依赖由标准库实现。上述操作不会安装 StaPep、AF3、CUDA 或模型权重，也没有运行预测。
+入口使用 Python 3.11+，配置与调度部分使用标准库。`.[test]` 另外安装轻量几何回归测试所需的 NumPy；只安装入口时可使用 `pip install .`。上述操作不会安装 StaPep、AF3、CUDA 或模型权重，也没有运行预测。
 
 可以先做不需要模型环境的输入组装检查：
 
@@ -32,7 +32,7 @@ StaPep 和 AF3 使用不同环境，统一入口通过各自的 Python 调用它
 
 - StaPep 上游：[dahuilangda/stapep_package](https://github.com/dahuilangda/stapep_package)。本项目审计的版本为 `0.3.0`，提交 `dcbb648a017ab59028aa4b5a0af8e3093b166c71`。
 - 按该提交的上游安装说明准备 AmberTools、OpenMM、ParmEd、NumPy、pandas、RDKit、pytraj、Biopython、NetworkX、matplotlib、requests、PyTorch 和 transformers。不要把这些包装进 AF3 的 JAX 环境。
-- 本次真实测试的 StaPep 解释器为 Python 3.10，另有匹配驱动的 OpenMM CUDA 覆盖环境。当前仓库没有把这个环境封装成已验证的通用安装器。
+- 历史真实测试的 StaPep 解释器为 Python 3.10，另有匹配驱动的 OpenMM CUDA 覆盖环境。当前仓库没有把这个环境封装成已验证的通用安装器。
 - ESMFold 初始化使用本地 Hugging Face/transformers 格式的模型目录，配置为 `esmfold_model`。模型须按其发布方许可单独获取。
 - `amberhome` 指向含 `bin/tleap` 的 AmberTools 根目录。
 - NLE–HRG 注册图后端还需要 `cases/9GF9/parameters_sp_planar/` 中匹配的完整参数。换序列、端帽或拓扑时，需要重新构建和审计参数。
@@ -68,7 +68,7 @@ bash upstream/StapledFold-v0.1.0/deployment/install_linux.sh \
 
 它安装 Python 3.11.13、JAX 0.4.34/CUDA 12 依赖，编译 C++ 扩展并恢复 CCD。执行前需有 Conda、Linux x86_64 和兼容的 NVIDIA 驱动；编译及解析依赖需要网络。
 
-**CCD 资源尚未随本预发布版分发。** 冻结快照中的 `download_ccd.sh` 指向旧仓库的历史 release，本次检查该旧仓库 API 返回 404，不应把它作为当前可用下载入口。安装器要求匹配的 CCD 归档；其原始归档 SHA-256 为 `7cefb8bce7adfcb16fc6b2b35cf366fa2c912b2e6cb25ca7b1bb32b2df1c477b`。来源文件和预期哈希见快照的 `deployment/runtime_resources.json`、`ccd_download_manifest.json`。没有该资源时，可以先验证入口和输入组装；还不能按上述安装器完成实际 AF3 部署。
+**CCD 资源尚未随本预发布版分发。** 冻结快照中的 `download_ccd.sh` 指向旧仓库的历史 release，2026-11-23 发布检查时该旧仓库 API 返回 404，本次未更换此下载入口。安装器要求匹配的 CCD 归档；其原始归档 SHA-256 为 `7cefb8bce7adfcb16fc6b2b35cf366fa2c912b2e6cb25ca7b1bb32b2df1c477b`。来源文件和预期哈希见快照的 `deployment/runtime_resources.json`、`ccd_download_manifest.json`。没有该资源时，可以先验证入口和输入组装；还不能按上述安装器完成实际 AF3 部署。
 
 AF3 模型权重须通过 [Google DeepMind 的官方申请流程](https://github.com/google-deepmind/alphafold3#obtaining-model-parameters)获得，按其条款使用，不能从本仓库下载。`model_dir` 指向使用者自己的授权权重目录。
 

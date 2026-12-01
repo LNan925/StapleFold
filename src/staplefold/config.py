@@ -100,7 +100,7 @@ def normalize_config(raw, base):
         from .chemistry import validate_graph
         validate_graph(graph, names, c["peptide"]["crosslink"])
     template = c.setdefault("template", {})
-    allowed(template, ("source", "pdb", "pdb_chain", "provenance", "initialization", "steps", "report_interval", "platform", "esm_device", "random_seed", "use_af3_template", "expected_charge", "backend"), "template")
+    allowed(template, ("source", "pdb", "pdb_chain", "provenance", "initialization", "steps", "report_interval", "platform", "esm_device", "random_seed", "use_af3_template", "expected_charge", "backend", "timestep_fs", "esmfold_parent_map", "temporal_bond_policy"), "template")
     template.setdefault("backend", "molecular_graph" if graph else "legacy")
     require(template["backend"] == ("molecular_graph" if graph else "legacy"), "Template backend must match the registered chemistry")
     template.setdefault("source", "stapep")
@@ -109,8 +109,19 @@ def normalize_config(raw, base):
         require("pdb" in template, "Existing template requires template.pdb")
         template["pdb"] = absolute(template["pdb"], base)
         require(bool(template.get("provenance")), "Existing template requires an explicit provenance description")
+    parent_map = template.setdefault("esmfold_parent_map", {})
+    require(isinstance(parent_map, dict) and all(isinstance(k, str) and isinstance(v, str) and len(v) == 1 and v in AA for k, v in parent_map.items()), "Invalid template.esmfold_parent_map")
     template.setdefault("initialization", "esmfold")
     require(template["initialization"] in ("esmfold", "sequence"), "template.initialization must be esmfold or sequence")
+    if parent_map:
+        require(template["source"] == "stapep" and template["backend"] == "molecular_graph" and template["initialization"] == "esmfold", "Nonempty template.esmfold_parent_map requires a generated molecular_graph template with ESMFold initialization")
+        parent_residues = {r["ccd"] for r in graph["residues"] if r["ccd"] not in graph["cap_names"]}
+        require(set(parent_map) <= parent_residues, f"template.esmfold_parent_map contains absent or cap CCD keys: {sorted(set(parent_map) - parent_residues)}")
+    template.setdefault("timestep_fs", 2.0)
+    require(type(template["timestep_fs"]) in (int, float) and 0 < template["timestep_fs"] <= 2 and math.isfinite(template["timestep_fs"]), "template.timestep_fs must be finite and in (0,2]")
+    require(template["backend"] == "molecular_graph" or template["timestep_fs"] == 2, "Non-default timestep requires molecular_graph backend")
+    template.setdefault("temporal_bond_policy", "strict")
+    require(template["temporal_bond_policy"] in ("strict", "thermal"), "template.temporal_bond_policy must be strict or thermal")
     template.setdefault("steps", 500000)
     template.setdefault("report_interval", 100)
     steps = positive_int(template["steps"], "template.steps")
@@ -149,7 +160,9 @@ def normalize_config(raw, base):
     if "user_ccd" in af3:
         af3["user_ccd_text"] = Path(absolute(af3.pop("user_ccd"), base)).read_text(encoding="utf-8")
     guidance = c.setdefault("guidance", {})
-    allowed(guidance, ("root_repeat", "middle_repeat", "endpoint_weight", "beta_max", "late_window_start", "max_step"), "guidance")
+    allowed(guidance, ("enabled", "root_repeat", "middle_repeat", "endpoint_weight", "beta_max", "late_window_start", "max_step"), "guidance")
+    guidance.setdefault("enabled", True)
+    require(type(guidance["enabled"]) is bool, "guidance.enabled must be boolean")
     for key, default in (("root_repeat", 6), ("middle_repeat", 1)):
         guidance.setdefault(key, default)
         positive_int(guidance[key], "guidance." + key)

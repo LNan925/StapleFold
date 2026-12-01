@@ -1,9 +1,27 @@
 """Campaign-independent V9.3B guidance generation using actual AF3 atom slots."""
 from __future__ import annotations
 
+import copy
 from pathlib import Path
 
 from staplefold.io import chain_ids, read_json, require, sha256, write_json
+
+
+def reconcile_reference_atoms(lookup, reference, residue_count):
+    """Match reference heavy atoms, allowing only an unpredicted terminal OXT.
+
+    Receptor atoms are outside this check. The returned reference is independent
+    of the input, which remains the complete provenance record.
+    """
+    cid = reference["guidance_chain"]
+    reference_atoms = {(cid, a["resi"], a["name"]) for a in reference["atoms"] if a["element"] not in ("H", "D")}
+    actual_atoms = {k for k in lookup if k[0] == cid}
+    missing = reference_atoms - actual_atoms
+    require(all(k[1] == residue_count and k[2] == "OXT" for k in missing), f"Unmapped reference atoms: {sorted(missing)}")
+    require(not actual_atoms - reference_atoms, "Unexpected peptide feature atoms")
+    guidance_ref = copy.deepcopy(reference)
+    guidance_ref["atoms"] = [a for a in guidance_ref["atoms"] if (cid, a["resi"], a["name"]) in actual_atoms]
+    return guidance_ref, sorted(missing)
 
 
 def make_payload(lookup, reference, bucket, options):
@@ -100,12 +118,13 @@ def generate(input_path, reference_path, output, config):
         require({tuple(x) for x in np.argwhere(pairmask > 0).tolist()} == expected_pairs, "Extra covalent token mask differs from input")
         require(all(orders[i, j] == order for (i, j), order in expected_orders.items()), "Extra covalent bond-order metadata differs from input")
         checks.append({"seed": int(seed), "atom_count": len(lookup), "bucket": bucket})
-    payload = make_payload(lookup0, ref, selected_bucket, config["guidance"])
+    guidance_ref, missing = reconcile_reference_atoms(lookup0, ref, len(config["peptide"]["residue_names"]))
+    payload = make_payload(lookup0, guidance_ref, selected_bucket, config["guidance"])
     npz = output / "guidance.npz"
     np.savez_compressed(npz, **payload)
     with np.load(npz, allow_pickle=False) as saved:
         require(set(saved.files) == set(payload) and all(np.array_equal(saved[k], v) for k, v in payload.items()), "Guidance serialization changed arrays")
-    summary = {"status": "STAPLEFOLD_FEATURES_PASS", "guidance_chain": cid, "chain_ids": [c.id for c in fi.chains], "seeds": checks, "selected_bucket": selected_bucket, "input_sha256": sha256(input_path), "reference_sha256": sha256(reference_path), "npz_sha256": sha256(npz), "anchor_count": len(payload["anchor_rows"]), "target_count": len(payload["target_rows"]), "predicted_geometry_screening": False}
+    summary = {"status": "STAPLEFOLD_FEATURES_PASS", "guidance_chain": cid, "chain_ids": [c.id for c in fi.chains], "seeds": checks, "selected_bucket": selected_bucket, "input_sha256": sha256(input_path), "reference_sha256": sha256(reference_path), "npz_sha256": sha256(npz), "anchor_count": len(payload["anchor_rows"]), "target_count": len(payload["target_rows"]), "predicted_geometry_screening": False, "guidance_enabled": config["guidance"].get("enabled", True), "unpredicted_terminal_atoms": sorted(missing)}
     summary["runtime_sources"] = {name: {"path": module.__file__, "sha256": sha256(module.__file__)} for name, module in (("folding_input", folding_input), ("diffusion_head", diffusion_head))}
     write_json(output / "feature_summary.json", summary)
     return summary

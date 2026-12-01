@@ -1,6 +1,6 @@
 {
-  "version": "0.2.0.dev0",
-  "publication_date": "2026-11-23",
+  "version": "0.2.0.dev1",
+  "publication_date": "2026-12-01",
   "description": "Hashes refer to Git index blob bytes; this manifest excludes itself. Historical SOURCE_INVENTORY.json describes the original collection, not this publication manifest.",
   "files": [
     {
@@ -10,23 +10,23 @@
     },
     {
       "path": ".github/workflows/ci.yml",
-      "bytes": 872,
-      "sha256": "56f23046aa983fe4fda8832807340c5294d2cf48e01e672c8682216acccd4f56"
+      "bytes": 906,
+      "sha256": "6ff9923407afa6f9b20e1cc3d3524f2a98041499c0af8cd8bf6bb6709d10b604"
     },
     {
       "path": ".gitignore",
-      "bytes": 1370,
-      "sha256": "1ce360c56a4e2eb565f534ea4a38d9299f97ff113a28c465aede1a1aabc6e1b8"
+      "bytes": 1412,
+      "sha256": "877832614b7a6fbc9f1a3e3c91d16037e4e9a2ff8ddeaff95bb179547207bfa0"
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 1339,
-      "sha256": "7bd4fc03ba1f9a5eb2f7bb5ab8ed2d9d321437c33d499d097ba6a1149337b187"
+      "bytes": 3237,
+      "sha256": "6f24988fa34b66d3388858aa335c502fe821dcb09145826f27feb91092057fd7"
     },
     {
       "path": "CITATION.cff",
       "bytes": 427,
-      "sha256": "7e05eb03d236bee9415ecc28189f5cc0faf4c40e76e7e41cad0dac570fb1cf53"
+      "sha256": "fbb0b041f96192d85d27af4ef5eb326a95ab6da27222de2e2846d4740ad62e08"
     },
     {
       "path": "LICENSE",
@@ -35,8 +35,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8976,
-      "sha256": "40a2c60e4109d60eafcd3414785f90ba21bfff97e9d1891aaa4ab8de9b2d7c91"
+      "bytes": 9868,
+      "sha256": "3588bb3a1c649934a88c29c9c0db7a905cf109448960ec761c1d0100db71949d"
     },
     {
       "path": "SOURCE_AUDIT.md",
@@ -55,8 +55,8 @@
     },
     {
       "path": "VALIDATION.md",
-      "bytes": 5997,
-      "sha256": "28b03408bff9da1124943074eae59ffc2ab94602f5d9b6c22fae9e5ea33d3af9"
+      "bytes": 7475,
+      "sha256": "9c4ad0d61d246bed8ac49d47f85a0948a70d8048a4a0d80685ba9f066213f0a1"
     },
     {
       "path": "audit/features_complex.py",
@@ -255,13 +255,18 @@
     },
     {
       "path": "docs/INPUTS.md",
-      "bytes": 2703,
-      "sha256": "1e085dbb0eea73befc46970c89e9acd9d84db06a802c230f3f1cb840372eaedb"
+      "bytes": 7408,
+      "sha256": "3ff5274be5734dc0cd85af85bfafa876564410b0f1cc818db61d22ded4a289bc"
     },
     {
       "path": "docs/INSTALL.md",
-      "bytes": 6075,
-      "sha256": "75fc294a58cc19a7f066cad1a07101af0f66259e113f458a24541a8a4b394b8d"
+      "bytes": 6230,
+      "sha256": "e0b927b0ac5d89a087f17d481945802951711b62b5f5d880766e0a452890e11b"
+    },
+    {
+      "path": "docs/guidance_ablation.md",
+      "bytes": 1608,
+      "sha256": "8991fd415463191477be02fb02e671601d299c79fbdaf7312813bbc9977428d7"
     },
     {
       "path": "examples/batch.json",
@@ -295,8 +300,8 @@
     },
     {
       "path": "pyproject.toml",
-      "bytes": 967,
-      "sha256": "df6a8fb5f3c8ca60f47bdb65a9e04d349d4fe51213b571a053e8a11a82ef9e62"
+      "bytes": 1023,
+      "sha256": "bea741ce612b20236b75efee47295eed22b6bd6e84c418a61e6b53947b6350c4"
     },
     {
       "path": "results/9GF9_FINAL_VERIFICATION.json",
@@ -321,7 +326,7 @@
     {
       "path": "src/staplefold/__init__.py",
       "bytes": 110,
-      "sha256": "7638d7216ed1ea28f8be0d79853eec169cfcd2506a16f08cea089203ceca31f4"
+      "sha256": "f760c91703025f60b6074ee0560d724ccf3ae5cbdc9e72988a6cbd704c66f942"
     },
     {
       "path": "src/staplefold/__main__.py",
@@ -430,13 +435,13 @@
     },
     {
       "path": "src/staplefold/backends/features.py",
-      "bytes": 8089,
-      "sha256": "6b6814a6432662c005fd649c530fb04cc5147d5d8624c89385a296f4b9a04c8e"
+      "bytes": 9280,
+      "sha256": "e8dc7c9284e0220852c97fa79004338e3111e4644845e48a12bc7cf7d1fb2d9b"
     },
     {
       "path": "src/staplefold/backends/graph_template.py",
-      "bytes": 13046,
-      "sha256": "aa904a201f9a976d10c963c9eca8b1c5ab314568c0b3c8c6c6c69ee293b622a7"
+      "bytes": 19389,
+      "sha256": "132cbf6948ab00f518a96a8a693ce224b92da6cbb36ca14e863d57892c3fc8cc"
     },
     {
       "path": "src/staplefold/backends/outputs.py",
@@ -450,8 +455,8 @@
     },
     {
       "path": "src/staplefold/backends/template.py",
-      "bytes": 34150,
-      "sha256": "e3fa49186c5acb6ca24b2836e65cbe8b9e4d00c75d5424bd83f05d8d7f5b0698"
+      "bytes": 36302,
+      "sha256": "406a89edbb4b95dd663eaef6bf97997c61ba8c2755bbb523e8b934da10bfdf35"
     },
     {
       "path": "src/staplefold/backends/token_mapping.py",
@@ -470,13 +475,13 @@
     },
     {
       "path": "src/staplefold/config.py",
-      "bytes": 11926,
-      "sha256": "782da6ecaf9802c19ac27b3f59ddd2b7ad485ea18d54b0311fb0f0993fcde0b5"
+      "bytes": 13475,
+      "sha256": "59e0ce5834f30a7efe3149d1e05251aa57190a64d59edf85aa8202b0f2847c17"
     },
     {
       "path": "src/staplefold/inference.py",
-      "bytes": 5258,
-      "sha256": "a082b70f4b973ad738703b5a5fdb777ba88901e746976927ce5492b7c4da2e3d"
+      "bytes": 5360,
+      "sha256": "8f5b17e089329b8e8a24c915be23a1984bc3babfb9685affada7df24c9e31928"
     },
     {
       "path": "src/staplefold/inputs.py",
@@ -504,14 +509,34 @@
       "sha256": "3306853c76ebf40e5796827fd6bf34c72b3bca16e6857346a1488dee359d7925"
     },
     {
+      "path": "tests/test_amide_policy.py",
+      "bytes": 4074,
+      "sha256": "5d6656d3f3d43f6616ba240425fc8e908713c000965bb44f0c3bc03e8948d3ff"
+    },
+    {
+      "path": "tests/test_feature_mapping.py",
+      "bytes": 3952,
+      "sha256": "1c35baf72535eadee7345fe7431c8852535a5d41a47a02095cca261d3913984f"
+    },
+    {
+      "path": "tests/test_graph_geometry.py",
+      "bytes": 4552,
+      "sha256": "bbd185ab5485741bf162a933fea0d7933710bcfc3a53f970cbee859d8447c974"
+    },
+    {
       "path": "tests/test_interfaces.py",
-      "bytes": 5269,
-      "sha256": "cbe7bca01f379c8d41e61f534b54e2b996949b5d63be4b3e563283d43bd8f7e8"
+      "bytes": 7882,
+      "sha256": "738abc0737c008296a5728c2d4f87f4c71ae392a81299a6341387af124e11d68"
     },
     {
       "path": "tests/test_registered_chemistry.py",
-      "bytes": 2175,
-      "sha256": "62e2928c444d9e7ed24bb5f948857dfbd9f06533a017775befe0df703e4bfd1a"
+      "bytes": 5550,
+      "sha256": "576f8990bd7bcc2672420e6ba9edcd4134fa5f529633056ddc228da987eb45c1"
+    },
+    {
+      "path": "tests/test_temporal_geometry.py",
+      "bytes": 2673,
+      "sha256": "8b58f4cdaf0094ebd42f7ac388281d09d7776ed2841c202aefb36be15e5dd4e2"
     },
     {
       "path": "upstream/StapledFold-v0.1.0/.gitattributes",
@@ -2047,25 +2072,11 @@
       "path": "validation/publication_checks.json",
       "bytes": 1284,
       "sha256": "3b9c335977b44b699299c29f4ececc54ec64c89a5e8056fd1676d101828d5d5b"
-    }
-  ],
-  "excluded_local_material": [
-    "model weights and full CCD",
-    "local Conda/venv environments",
-    "temporary Kubernetes jobs and local runtime configuration",
-    "failed parameterization work directories",
-    "duplicate model/result archives and unrelated StaPep datasets/models"
-  ],
-  "release_attachments": [
-    {
-      "name": "staplefold-0.2.0.dev0-py3-none-any.whl",
-      "bytes": 106381,
-      "sha256": "a056940617041bd3ee94187567ef9520ba9b442899430e0162fc8afc18204013"
     },
     {
-      "name": "9GF9_StapleFold_30_models_with_QC.zip",
-      "bytes": 1941219,
-      "sha256": "65d827a261c6b1ede47f5adf7e49eccf1732cbf1ff71a7ab8d1a91ba00b56e26"
+      "path": "validation/publication_checks_dev1.json",
+      "bytes": 4103,
+      "sha256": "2c4c4bb7bc0e8f96ab89c8cd1ab6262a5f60447b720a3dd75e616c95cadb27b4"
     }
   ]
 }

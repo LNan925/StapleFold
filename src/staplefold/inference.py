@@ -20,7 +20,7 @@ def environment(runtime, guidance=None, backend=None):
     env.update(PYTHONNOUSERSITE="1", PYTHONOPTIMIZE="0", XLA_PYTHON_CLIENT_PREALLOCATE="false")
     if guidance is not None:
         options, npz = guidance
-        env.update({"AF3_HF3_V9_FRAGMENT_GUIDANCE_NPZ": str(Path(npz).resolve()), "AF3_HF3_V9_ENABLE": "1", "AF3_HF3_EXTRA_COV_ENABLE": "0", "AF3_HF3_V9_LOCAL_FRAME": "0", "AF3_HF3_V9_GROUP_CROSSLINK_ENABLE": "0", "AF3_HF3_V9_SCHEDULE": "late_window", "AF3_HF3_V9_LATE_WINDOW_START": str(options["late_window_start"]), "AF3_HF3_V9_BETA_MAX": str(options["beta_max"]), "AF3_HF3_V9_BETA_MIN": "0.0", "AF3_HF3_V9_BETA_POWER": "1.0", "AF3_HF3_V9_MAX_STEP": str(options["max_step"]), "AF3_HF3_V10_TOPOLOGY_ENABLE": "0", "AF3_HF3_V11_ENABLE": "0"})
+        env.update({"AF3_HF3_V9_FRAGMENT_GUIDANCE_NPZ": str(Path(npz).resolve()), "AF3_HF3_V9_ENABLE": "1" if options.get("enabled", True) else "0", "AF3_HF3_EXTRA_COV_ENABLE": "0", "AF3_HF3_V9_LOCAL_FRAME": "0", "AF3_HF3_V9_GROUP_CROSSLINK_ENABLE": "0", "AF3_HF3_V9_SCHEDULE": "late_window", "AF3_HF3_V9_LATE_WINDOW_START": str(options["late_window_start"]), "AF3_HF3_V9_BETA_MAX": str(options["beta_max"]), "AF3_HF3_V9_BETA_MIN": "0.0", "AF3_HF3_V9_BETA_POWER": "1.0", "AF3_HF3_V9_MAX_STEP": str(options["max_step"]), "AF3_HF3_V10_TOPOLOGY_ENABLE": "0", "AF3_HF3_V11_ENABLE": "0"})
     return env
 
 
@@ -43,7 +43,7 @@ def predict(request):
     for name, module in (("folding_input", folding_input), ("diffusion_head", diffusion_head)):
         require(sha256(module.__file__) == summary["runtime_sources"][name]["sha256"], f"AF3 {name} changed after feature checks")
     command = prediction_command(runtime, config, request["input"], output / "predictions", summary["selected_bucket"])
-    write_json(output / "invocation.json", {"command": command, "input_sha256": summary["input_sha256"], "guidance_sha256": summary["npz_sha256"], "devices": [str(d) for d in jax.devices()], "af3_runner_sha256": sha256(runtime["af3_runner"])})
+    write_json(output / "invocation.json", {"command": command, "input_sha256": summary["input_sha256"], "guidance_sha256": summary["npz_sha256"], "devices": [str(d) for d in jax.devices()], "af3_runner_sha256": sha256(runtime["af3_runner"]), "guidance_enabled": config["guidance"].get("enabled", True)})
     subprocess.run(command, env=environment(runtime, (config["guidance"], request["guidance"]), backend="af3"), check=True)
     from .backends.outputs import validate
     result = validate(Path(request["input"]), output / "predictions", samples=config["af3"]["num_samples"])

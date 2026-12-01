@@ -1,0 +1,88 @@
+{
+  "version": "0.2.0.dev1",
+  "checked_at_utc": "2026-12-01T11:27:08.680442+00:00",
+  "status": "PASS",
+  "scope": "CPU unit tests, wheel build/install, installed CLI inspect/prepare/resume and package/source byte integrity",
+  "not_run": [
+    "GPU inference",
+    "MD simulation",
+    "new accuracy evaluation",
+    "clean-server heavy backend installation"
+  ],
+  "python": "3.11.3 | packaged by Anaconda, Inc. | (main, Apr 19 2023, 23:46:34) [MSC v.1916 64 bit (AMD64)]",
+  "numpy": "2.4.6",
+  "tests_passed": 45,
+  "checks": [
+    {
+      "name": "unit_tests",
+      "exit_code": 0,
+      "log_sha256": "d5e772cef9ef8503c928e680865167f9579f87dc9381b2513345cb25496eddde"
+    },
+    {
+      "name": "build_wheel",
+      "exit_code": 0,
+      "log_sha256": "ded4393d557af6f74d57a59fb66b373c79c87d84278a7b1bcd2a3a608f3310e4"
+    },
+    {
+      "name": "install_wheel",
+      "exit_code": 0,
+      "log_sha256": "bd62fc1701900800b121c0f2a0922571e8bea8facaa90cea539c5e894950a20e"
+    },
+    {
+      "name": "installed_version",
+      "exit_code": 0,
+      "log_sha256": "f14bc8d81c693d8b67fda1bf10385c25a71792c3084eb1f060af76c61b5e5d28"
+    },
+    {
+      "name": "installed_import",
+      "exit_code": 0,
+      "log_sha256": "22f84ffe7916599c37eae1502bdb5b53b2e6fb059efe17567c31129a614827a6"
+    },
+    {
+      "name": "inspect_h4",
+      "exit_code": 0,
+      "log_sha256": "3952aa9ab8131e36177c7f70f89c0c074f897b94201f832492ea3e85849b90d9"
+    },
+    {
+      "name": "inspect_registered_9gf9",
+      "exit_code": 0,
+      "log_sha256": "e5ddfbaaa115d46a071af7e03765edd02a387adc7aa98b11bd87e921742b9919"
+    },
+    {
+      "name": "installed_prepare",
+      "exit_code": 0,
+      "log_sha256": "fe656cd19abeca729cf47abd1070c4e37dd60da73efaed432f0dbbff818d94de"
+    },
+    {
+      "name": "installed_resume",
+      "exit_code": 0,
+      "log_sha256": "3c99843c50d827e03bcd7fcc4e599d520619a54d899ca6436d380fe11e507819"
+    }
+  ],
+  "wheel": {
+    "name": "staplefold-0.2.0.dev1-py3-none-any.whl",
+    "bytes": 116957,
+    "sha256": "f4fdeb38e37a33b3b0f301bba8222a588403a569e3d8e204bdfc972187ec56bd",
+    "matched_source_and_asset_files": 36
+  },
+  "protected_upstream_and_parameter_changes": [],
+  "source_sha256": {
+    "src/staplefold/__init__.py": "f760c91703025f60b6074ee0560d724ccf3ae5cbdc9e72988a6cbd704c66f942",
+    "src/staplefold/__main__.py": "3129adff95e0f38b87ab34cddfc27082c7892bcaec267ff5d40f160fdf55b44a",
+    "src/staplefold/backends/__init__.py": "bdccdeff51287bed154e66b2db2249fd70a5d04b3e96f9761e43b4cd3665bde4",
+    "src/staplefold/backends/features.py": "e8dc7c9284e0220852c97fa79004338e3111e4644845e48a12bc7cf7d1fb2d9b",
+    "src/staplefold/backends/graph_template.py": "132cbf6948ab00f518a96a8a693ce224b92da6cbb36ca14e863d57892c3fc8cc",
+    "src/staplefold/backends/outputs.py": "714ed2ba8bb99fe5cf595eddbab2f112041f66477710a04fde705cad158bb9a9",
+    "src/staplefold/backends/reference.py": "bc482ceaa3e6a7aaf91005ea5797ffc0361d9af5f201e048b8a54d984c623aed",
+    "src/staplefold/backends/template.py": "406a89edbb4b95dd663eaef6bf97997c61ba8c2755bbb523e8b934da10bfdf35",
+    "src/staplefold/backends/token_mapping.py": "8a6f57d2539d98cd8343786dbace938ca96e27f0cb1121b6bf5742d643f7cd2f",
+    "src/staplefold/chemistry.py": "03f314ed7bb5fb74ed981000df0bdb4c6c2081d8f6b0ce5122a05d33ffd023b0",
+    "src/staplefold/cli.py": "ab6077d5267ecf1becaadc7ff26059bb877a44f8ff4fc3568524f812f9cf599e",
+    "src/staplefold/config.py": "59e0ce5834f30a7efe3149d1e05251aa57190a64d59edf85aa8202b0f2847c17",
+    "src/staplefold/inference.py": "8f5b17e089329b8e8a24c915be23a1984bc3babfb9685affada7df24c9e31928",
+    "src/staplefold/inputs.py": "1de2dcc1fde4ed7edd9c9dc47b324974f5a8de83ea00ccf8d775a5f43b798b2f",
+    "src/staplefold/io.py": "d5d541b7f01267b458870efa0839e35edeb85313c4762c4ddeb7609615675063",
+    "src/staplefold/pipeline.py": "9d94b171efe65356d990020da4b2646e8df3f405808ae66947f383ffd6a5260c",
+    "src/staplefold/worker.py": "c233e62978470a8a578b5c8c32c95889cd083da9a2b6c7fcc17bc6b7b7704df9"
+  }
+}

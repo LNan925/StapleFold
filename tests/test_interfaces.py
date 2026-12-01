@@ -8,6 +8,7 @@ from pathlib import Path
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
@@ -84,6 +85,50 @@ class Interfaces(unittest.TestCase):
     def test_conflicting_ccd_is_rejected(self):
         with self.assertRaisesRegex(ValueError, "Conflicting"):
             merge_ccd("data_FOO\n_chem_comp.id FOO\n", "data_FOO\n_chem_comp.id BAR\n")
+
+    def test_guidance_ablation_preserves_other_inference_settings(self):
+        full = fixture_config()["guidance"]
+        self.assertIs(full["enabled"], True)
+        off = dict(full, enabled=False)
+        enabled = environment({}, (full, "fragment.npz"))
+        disabled = environment({}, (off, "fragment.npz"))
+        self.assertEqual([k for k in enabled if enabled[k] != disabled[k]], ["AF3_HF3_V9_ENABLE"])
+        self.assertEqual(disabled["AF3_HF3_V9_ENABLE"], "0")
+        for invalid in (0, 1, "false", None):
+            config = fixture_config()
+            config["guidance"]["enabled"] = invalid
+            with self.assertRaisesRegex(ValueError, "guidance.enabled"):
+                normalize_config(config, ROOT)
+
+    def test_guidance_config_overrides_stale_runtime_flags(self):
+        options = dict(fixture_config()["guidance"], enabled=False)
+        runtime = {"environment": {"AF3_HF3_V9_ENABLE": "1"}, "af3_environment": {"AF3_HF3_V9_ENABLE": "1"}}
+        with patch.dict(os.environ, {"AF3_HF3_V9_ENABLE": "1", "AF3_HF3_STALE": "1"}):
+            env = environment(runtime, (options, "fragment.npz"), backend="af3")
+        self.assertEqual(env["AF3_HF3_V9_ENABLE"], "0")
+        self.assertNotIn("AF3_HF3_STALE", env)
+        self.assertEqual(env["AF3_HF3_V9_FRAGMENT_GUIDANCE_NPZ"], str(Path("fragment.npz").resolve()))
+
+    def test_legacy_rejects_ignored_graph_settings(self):
+        for settings, error in (({"timestep_fs": 1}, "Non-default timestep"),
+                                ({"esmfold_parent_map": {"ORA": "A"}}, "esmfold_parent_map")):
+            with self.subTest(settings=settings):
+                config = fixture_config()
+                config["template"]["source"] = "stapep"
+                config["template"].update(settings)
+                with self.assertRaisesRegex(ValueError, error):
+                    normalize_config(config, ROOT)
+
+    def test_temporal_bond_policy_defaults_strict_and_requires_explicit_choice(self):
+        config = fixture_config()
+        self.assertEqual(config["template"]["temporal_bond_policy"], "strict")
+        config["template"]["temporal_bond_policy"] = "thermal"
+        self.assertEqual(normalize_config(config, ROOT)["template"]["temporal_bond_policy"], "thermal")
+        for invalid in (None, True, "relaxed", "STRICT", 1, []):
+            with self.subTest(invalid=invalid):
+                config["template"]["temporal_bond_policy"] = invalid
+                with self.assertRaisesRegex(ValueError, "temporal_bond_policy"):
+                    normalize_config(config, ROOT)
 
     def test_inference_uses_configurable_samples_and_recycles(self):
         with tempfile.TemporaryDirectory() as temp:

@@ -59,6 +59,7 @@ kubeconfig*
 !/validation/cluster_results_r3/CPU_INTEGRATION_CHECKS.json
 !/validation/cluster_results_r3/CPU_TEMPLATE_CHECK.json
 !/validation/publication_checks.json
+!/validation/publication_checks_dev1.json
 
 # Unrelated StaPep permeability models, notebooks and datasets are not required.
 /upstream/stapep-0.3.0/models/

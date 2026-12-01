@@ -1,10 +1,10 @@
 # StapleFold
 
-StaPep 模板构建与改造 AlphaFold 3 的统一入口，开发版本 `0.2.0.dev0`。
+StaPep 模板构建与改造 AlphaFold 3 的统一入口，开发版本 `0.2.0.dev1`。
 
 **研究预发布版。** [服务器安装](docs/INSTALL.md) · [输入说明](docs/INPUTS.md) · [验证记录](VALIDATION.md) · [版本变化](CHANGELOG.md) · [许可与来源](THIRD_PARTY_NOTICES.md)
 
-本仓库发布统一入口、改造 AF3 源码、输入示例和选取的验证证据。模型权重、完整 CCD 和受体搜索数据库需要另外配置；`pip install .` 只安装统一入口。9GF9 测试生成了 30 个原始模型，其中 10 个存在局部键长偏差 >0.2 Å，详见[结果与几何限制](results/README.md)。
+本仓库发布统一入口、改造 AF3 源码、输入示例和选取的验证证据。模型权重、完整 CCD 和受体搜索数据库需要另外配置；`pip install .` 只安装统一入口。历史版本的 9GF9 测试生成了 30 个原始模型，其中 10 个存在局部键长偏差 >0.2 Å，详见[结果与几何限制](results/README.md)。本次更新包含运行兼容修复和显式配置选项，没有新增 GPU/MD 结果。
 
 输入肽序列、订书连接定义和可选的复合物上下文后，依次执行：
 
@@ -56,17 +56,21 @@ Windows 可使用 `py -3.11 staplefold.py` 做配置检查和已有模板的输�
 | `peptide.disulfides` | 原生二硫键位点；同时保留在 StaPep 拓扑和 AF3 连接记录中 |
 | `template.source` | `stapep` 自动生成，或 `existing` 导入明确来源的 PDB |
 | `template.initialization` | 默认 `esmfold`；`sequence` 使用序列构建初始化，仍运行 MD/QC |
-| `template.steps` / `report_interval` | 默认 500000 步 / 100；2 fs 步长，即 1 ns、5000 帧 |
+| `template.steps` / `report_interval` | 默认 500000 步 / 100；默认 2 fs 步长，即 1 ns、5000 帧 |
+| `template.timestep_fs` | 默认 2 fs；注册图后端可设有限数值 `(0,2]`，模拟时长为步数 × 时间步 |
+| `template.esmfold_parent_map` | 注册图 ESMFold 初始化专用的 CCD → 标准单字母代理映射；不改变化学图或 AF3 残基身份 |
+| `template.temporal_bond_policy` | 默认 `strict`；`thermal` 显式启用有限的轨迹键长波动容忍，详见[输入说明](docs/INPUTS.md) |
 | `template.platform` | `CUDA`、`CPU` 或 `Reference`；默认 CUDA |
 | `template.use_af3_template` | 默认 true，保留原流程的全长 AF3 常规模板；false 时只使用局部片段引导 |
 | `af3.seeds` | 非空、无重复的 uint32 整数列表，例如 `[7,19]` 或 `[0,17,93]` |
 | `af3.num_samples` / `num_recycles` | 默认每种子 5 个样本、10 次 recycle |
 | `af3.buckets` | 严格递增的 padding bucket 列表；实际选用值由特征检查确定并传给推理 |
 | `guidance` | 锚点重复权重、端点权重、引导窗口与步长；默认保留原 V9.3B 设置 |
+| `guidance.enabled` | 默认 true；false 仅关闭局部 V9 引导，常规模板和化学输入仍保留，见[消融说明](docs/guidance_ablation.md) |
 
 当前明确支持一条被引导的肽链、一个订书桥和可选的原生二硫键。烃桥使用支持的 PR/PS 残基、C2–C2 双键及显式 E/Z；当前单键类型为 ORA C9–ORB C2。肽链不包含 ACE/NME 端帽，交联位点必须位于内部。未实现的化学定义会直接报错，不会自动替换为其他类型。
 
-以上是默认的原有模板路径。当前源码另有显式 `chemistry` 注册模式，用完整肽原子图、匹配 CCD 和经审计的外部 Amber 参数支持新的化学类型及端帽；`template.backend` 为 `molecular_graph`，参数由 `runtime.graph_parameters_dir` 指定。首个案例是 [9GF9 的 NLE–HRG 及 ACE/CONH2 端帽](cases/9GF9/README.md)。该案例已完成 30 个原始预测，但 10/30 存在明显局部键长异常，不能据此宣称该化学类型已普遍验证或模型几何全部合格。仅输入 NLE/HRG 名称、没有完整注册数据时，入口仍会拒绝。
+以上是默认的原有模板路径。当前源码另有显式 `chemistry` 注册模式，用完整肽原子图、匹配 CCD 和经审计的外部 Amber 参数支持新的化学类型及端帽；`template.backend` 为 `molecular_graph`，参数由 `runtime.graph_parameters_dir` 指定。首个案例是 [9GF9 的 NLE–HRG 及 ACE/CONH2 端帽](cases/9GF9/README.md)。该案例在历史源码快照上已完成 30 个原始预测，但 10/30 存在明显局部键长异常，不能据此宣称该化学类型已普遍验证或模型几何全部合格。仅输入 NLE/HRG 名称、没有完整注册数据时，入口仍会拒绝。
 
 可以逐段执行：
 
@@ -129,7 +133,7 @@ staplefold batch --manifest examples/batch.json --runtime runtime.json --output 
 
 公共环境变量放在 runtime 的 `environment`；分别作用于 StaPep/AF3 的变量可放入 `stapep_environment`、`af3_environment`，例如不同的动态库路径。已有的、经过验证的 OpenMM 覆盖安装可通过 `stapep_module_paths` 显式指定，不需要更改原环境。环境配置、源码及输入哈希写入运行记录。
 
-每个运行目录包含 `run_manifest.json`、`events.jsonl`、`status.json`、各阶段 `receipt.json`、日志和独立 attempt 目录。特征阶段保存实际原子映射、引导 NPZ 及所选 bucket；预测阶段保存推理调用参数和 `output_validation.json`。
+每个运行目录包含 `run_manifest.json`、`events.jsonl`、`status.json`、各阶段 `receipt.json`、日志和独立 attempt 目录。特征阶段保存实际原子映射、引导 NPZ 及所选 bucket；预测阶段保存推理调用参数和 `output_validation.json`。当 AF3 特征不含引导肽最后一个残基的 `OXT` 时，仅从引导参考中省略该原子并记录 `unpredicted_terminal_atoms`；其他重原子不匹配仍报错。
 
 输入检查或模板 QC 失败不会写入成功 receipt。`STAPLEFOLD_RUN_COMPLETE` 表示预测和输出完整性检查完成；不代表预测准确性、结合能力或活性已经验证。
 
