@@ -2,6 +2,8 @@
 
 StaPep 模板构建与改造 AlphaFold 3 的统一入口，开发版本 `0.2.0.dev1`。
 
+项目正式名称为 **StapleFold**，Python 包和命令为 `staplefold`；引用本项目请使用根目录的 [CITATION.cff](CITATION.cff)。历史源码快照 `upstream/StapledFold-v0.1.0/` 中的标题、旧 URL，以及部分路径、环境变量和状态标记保留了旧拼写 `StapledFold`，用于来源核对与运行兼容，不作为当前项目名称。
+
 **研究预发布版。** [服务器安装](docs/INSTALL.md) · [输入说明](docs/INPUTS.md) · [验证记录](VALIDATION.md) · [版本变化](CHANGELOG.md) · [许可与来源](THIRD_PARTY_NOTICES.md)
 
 本仓库发布统一入口、改造 AF3 源码、输入示例和选取的验证证据。模型权重、完整 CCD 和受体搜索数据库需要另外配置；`pip install .` 只安装统一入口。历史版本的 9GF9 测试生成了 30 个原始模型，其中 10 个存在局部键长偏差 >0.2 Å，详见[结果与几何限制](results/README.md)。本次更新包含运行兼容修复和显式配置选项，没有新增 GPU/MD 结果。

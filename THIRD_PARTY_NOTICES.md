@@ -32,7 +32,7 @@ terms remain applicable. AF3 weights are neither bundled nor downloaded by this
 package. The runtime must point to an authorized weight installation.
 
 `src/staplefold/backends/token_mapping.py` and `outputs.py` preserve the inspected
-StapledFold mapping and output-integrity utilities. `template.py` and
+historical modified-AF3 mapping and output-integrity utilities. `template.py` and
 `reference.py` were extracted from the existing project StaPep template worker;
 the reproducible extraction and the original scripts are retained in `audit/`.
 Numerical topology/geometry/QC routines are retained while campaign-specific

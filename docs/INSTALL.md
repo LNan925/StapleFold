@@ -54,6 +54,8 @@ StaPep 和 AF3 使用不同环境，统一入口通过各自的 Python 调用它
 
 源码和原安装器位于：
 
+以下路径保留历史目录的旧拼写；当前项目正式名称为 **StapleFold**，请引用根目录的 [CITATION.cff](../CITATION.cff)。历史快照内的旧仓库链接和引用文件属于原始记录，当前安装应以本页为准。
+
 ```text
 upstream/StapledFold-v0.1.0/src/alphafold3/
 upstream/StapledFold-v0.1.0/deployment/install_linux.sh
