@@ -12,7 +12,7 @@ exec > >(tee "$RUN/validation.log") 2>&1
 trap 'rc=$?; if [[ $rc -ne 0 ]]; then printf "FAILED exit=%s\n" "$rc" > "$RUN/FAILED.txt"; fi' EXIT
 unset PYTHONPATH PYTHONHOME JAX_PLATFORMS
 export PYTHONNOUSERSITE=1 CUDA_VISIBLE_DEVICES="${CUDA_VISIBLE_DEVICES:-0}"
-export STAPLEDFOLD_PYTHON="$PREFIX/bin/python"
+export STAPLEFOLD_PYTHON="$PREFIX/bin/python"
 export ROOT RUN
 "$PREFIX/bin/python" -m pip check
 "$PREFIX/bin/python" -m pip freeze > "$RUN/pip_freeze.txt"
@@ -58,6 +58,6 @@ bash "$ROOT/deployment/run_installed_inference.sh" \
 tar -czf "$RUN/evidence.tar.gz" -C "$RUN" \
     runtime.json pip_freeze.txt nvidia_smi.txt output_validation.json \
     work/feature_summary.json work/input.json work/reference.json work/guidance.npz
-echo 'STAPLEDFOLD_FULL_VALIDATION_PASS' | tee "$RUN/COMPLETE.txt"
+echo 'STAPLEFOLD_FULL_VALIDATION_PASS' | tee "$RUN/COMPLETE.txt"
 echo "EVIDENCE_ARCHIVE=$RUN/evidence.tar.gz"
 sha256sum "$RUN/evidence.tar.gz"

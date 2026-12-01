@@ -1,8 +1,15 @@
-# Frozen CCD resource
+# Historical frozen CCD resource
 
-Release: https://github.com/LNan925/StapledFold/releases/tag/ccd-snapshot-20261020
+Historical release URL (preserved provenance, not a new current-repository release):
+https://github.com/LNan925/StapledFold/releases/tag/ccd-snapshot-20261020
 
-Download with `bash deployment/download_ccd.sh DESTINATION.tar.xz`.
+The 2026-11-23 publication check returned 404 for the old repository API. The
+`0.2.0.dev2` naming migration preserves the original resource manifest and URL;
+it does not establish present download availability or publish a replacement.
+Use the [current installation guide](../../../docs/INSTALL.md) for deployment
+requirements. The following describes the historical resource and downloader.
+
+The historical download command is `bash deployment/download_ccd.sh DESTINATION.tar.xz`.
 The archive is split into 17 assets; the downloader verifies every part, assembles
 it in order, and verifies the resulting archive. Verified parts can be reused
 after an interrupted download. See deployment/ccd_download_manifest.json.
@@ -28,6 +35,10 @@ access. The downloader sends credentials only to the GitHub API and strips them
 on redirects. Never save tokens in scripts or commit them. For a public repository
 no token is required. A 404 may indicate missing access rather than missing data.
 
-The legacy publish_ccd_release.py utility can additionally upload the original
-gzip archive. The primary distribution used here is the multipart XZ archive.
-Resource publication is independent of full GPU inference validation.
+The `publish_ccd_release.py` utility can separately publish the original gzip
+archive. Its current target is `LNan925/StapleFold`, with the asset name
+`StapleFold_ccd_snapshot.8rfwnbij.tar.gz`. The naming migration did not run that
+publisher or upload a new asset. The historical multipart XZ distribution and
+its manifest still refer to the old URL above; they are not automatically
+redirected by the publisher setting. Resource publication is independent of
+full GPU inference validation.

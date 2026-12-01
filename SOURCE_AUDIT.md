@@ -4,6 +4,8 @@
 
 此文件记录首次定位源码时的状态。后续通用接口和统一入口已经在 `src/staplefold/` 实现，使用方法与最新验证结果分别见 `README.md` 和 `VALIDATION.md`；以下原始源码核查记录保留。
 
+2026-12-01 命名迁移补注：下表的本地副本路径、Pod/PVC 名称和远程路径保持首次核查时的原文。当前仓库中对应目录已由 `upstream/StapledFold-v0.1.0` 改为 `upstream/StapleFold-v0.1.0`；现行路径及逐文件哈希映射见 [NAMING_MIGRATION.json](NAMING_MIGRATION.json)，使用方法见[迁移说明](docs/NAMING_MIGRATION.md)。此补注不表示重新执行了当时的集群核查，也不改变 `SOURCE_INVENTORY.json` 的历史含义。
+
 ## 已找到的代码
 
 | 组件 | Pod / 容器 | 容器内路径 | 本地副本 |

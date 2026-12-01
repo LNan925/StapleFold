@@ -25,5 +25,5 @@ with np.load(root/'examples/SB0260_G0_20_24_N/guidance.npz',allow_pickle=False) 
     for name in old.files:
         assert old[name].dtype==new[name].dtype, name
         assert np.array_equal(old[name],new[name]), name
-print('STAPLEDFOLD_EXAMPLE_GUIDANCE_PASS')
+print('STAPLEFOLD_EXAMPLE_GUIDANCE_PASS')
 PY

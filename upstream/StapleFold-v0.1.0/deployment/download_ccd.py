@@ -32,9 +32,11 @@ def main():
     token = os.environ.get('GH_TOKEN') or os.environ.get('GITHUB_TOKEN')
     private_assets = {}
     if token:
+        # This release locator matches the frozen source URLs in
+        # ccd_download_manifest.json; preserve it when changing the project name.
         request = urllib.request.Request(
             'https://api.github.com/repos/LNan925/StapledFold/releases/tags/ccd-snapshot-20261020',
-            headers={'Authorization': 'Bearer ' + token, 'User-Agent': 'StapledFold'})
+            headers={'Authorization': 'Bearer ' + token, 'User-Agent': 'StapleFold'})
         with urllib.request.urlopen(request, timeout=60) as response:
             private_assets = {a['name']: a['url'] for a in json.load(response)['assets']}
 
@@ -55,7 +57,7 @@ def main():
         if token:
             request = urllib.request.Request(private_assets[part['name']], headers={
                 'Authorization': 'Bearer ' + token, 'Accept': 'application/octet-stream',
-                'User-Agent': 'StapledFold'})
+                'User-Agent': 'StapleFold'})
         else:
             request = urllib.request.Request(part['url'])
         with opener.open(request, timeout=180) as source, partial.open('wb') as f:

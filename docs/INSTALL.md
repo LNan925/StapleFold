@@ -1,6 +1,6 @@
 # 在 Linux 服务器部署 StapleFold
 
-这是 `0.2.0.dev1` 研究预发布版。历史源码快照已经完成真实 StaPep → 改造 AF3 计算；本次更新没有新增 GPU/MD 结果，也未在一台全新、无预装依赖的服务器上验证完整后端安装。以下把入口安装和需要单独准备的计算后端分开说明。
+这是 `0.2.0.dev2` 研究预发布版。历史源码快照已经完成真实 StaPep → 改造 AF3 计算；本次命名迁移没有新增 GPU/MD 结果，也未在一台全新、无预装依赖的服务器上验证完整后端安装。以下把入口安装和需要单独准备的计算后端分开说明。已有部署升级时，请先阅读[命名迁移说明](NAMING_MIGRATION.md)。
 
 ## 1. 下载并安装统一入口
 
@@ -54,23 +54,23 @@ StaPep 和 AF3 使用不同环境，统一入口通过各自的 Python 调用它
 
 源码和原安装器位于：
 
-以下路径保留历史目录的旧拼写；当前项目正式名称为 **StapleFold**，请引用根目录的 [CITATION.cff](../CITATION.cff)。历史快照内的旧仓库链接和引用文件属于原始记录，当前安装应以本页为准。
+以下为 `0.2.0.dev2` 的现行目录。旧配置中的 `af3_runner` 若仍指向旧目录，需要更新到实际新路径；原始历史报告中的路径不作回写。
 
 ```text
-upstream/StapledFold-v0.1.0/src/alphafold3/
-upstream/StapledFold-v0.1.0/deployment/install_linux.sh
+upstream/StapleFold-v0.1.0/src/alphafold3/
+upstream/StapleFold-v0.1.0/deployment/install_linux.sh
 ```
 
 原安装器接受一个**不存在的新环境目录**和一个**匹配的 CCD 归档**：
 
 ```bash
-bash upstream/StapledFold-v0.1.0/deployment/install_linux.sh \
+bash upstream/StapleFold-v0.1.0/deployment/install_linux.sh \
   /absolute/new-af3-env /absolute/resources/compatible-ccd.tar.xz
 ```
 
 它安装 Python 3.11.13、JAX 0.4.34/CUDA 12 依赖，编译 C++ 扩展并恢复 CCD。执行前需有 Conda、Linux x86_64 和兼容的 NVIDIA 驱动；编译及解析依赖需要网络。
 
-**CCD 资源尚未随本预发布版分发。** 冻结快照中的 `download_ccd.sh` 指向旧仓库的历史 release，2026-11-23 发布检查时该旧仓库 API 返回 404，本次未更换此下载入口。安装器要求匹配的 CCD 归档；其原始归档 SHA-256 为 `7cefb8bce7adfcb16fc6b2b35cf366fa2c912b2e6cb25ca7b1bb32b2df1c477b`。来源文件和预期哈希见快照的 `deployment/runtime_resources.json`、`ccd_download_manifest.json`。没有该资源时，可以先验证入口和输入组装；还不能按上述安装器完成实际 AF3 部署。
+**CCD 资源尚未随本预发布版分发。** 历史 `download_ccd.sh` 及其清单指向旧仓库的历史 release，2026-11-23 发布检查时该旧仓库 API 返回 404。本次保留资源清单的原始 URL，没有把它替换为当前仓库尚未发布的资源地址。安装器要求匹配的 CCD 归档；其原始归档 SHA-256 为 `7cefb8bce7adfcb16fc6b2b35cf366fa2c912b2e6cb25ca7b1bb32b2df1c477b`。来源文件和预期哈希见历史基础目录中的 `deployment/runtime_resources.json`、`ccd_download_manifest.json`。没有该资源时，可以先验证入口和输入组装；还不能按上述安装器完成实际 AF3 部署。
 
 AF3 模型权重须通过 [Google DeepMind 的官方申请流程](https://github.com/google-deepmind/alphafold3#obtaining-model-parameters)获得，按其条款使用，不能从本仓库下载。`model_dir` 指向使用者自己的授权权重目录。
 
@@ -88,7 +88,7 @@ cp examples/runtime.example.json runtime.json
 | `amberhome` | AmberTools 根目录 |
 | `esmfold_model` | 本地 ESMFold 模型目录 |
 | `af3_python` | 改造 AF3 环境的 Python |
-| `af3_runner` | 克隆仓库下 `upstream/StapledFold-v0.1.0/src/alphafold3/run_alphafold.py` 的绝对路径 |
+| `af3_runner` | 克隆仓库下 `upstream/StapleFold-v0.1.0/src/alphafold3/run_alphafold.py` 的绝对路径 |
 | `model_dir` | 自行获取授权的 AF3 权重目录 |
 | `graph_parameters_dir` | 仅完整化学图模式需要，必须匹配输入肽的参数目录 |
 

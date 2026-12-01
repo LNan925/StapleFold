@@ -11,9 +11,9 @@ import urllib.request
 from pathlib import Path
 
 SHA = '5d19fec8e5bf7bbb8b2a7607f2b0a1eacfa42e64ec91ffdc65f1a4d4ccbe65d4'
-NAME = 'StapledFold_ccd_snapshot.8rfwnbij.tar.gz'
+NAME = 'StapleFold_ccd_snapshot.8rfwnbij.tar.gz'
 TAG = 'ccd-snapshot-20261020'
-REPO = 'LNan925/StapledFold'
+REPO = 'LNan925/StapleFold'
 
 
 def main():
@@ -38,13 +38,13 @@ def main():
         except (OSError, subprocess.TimeoutExpired):
             pass
     if not token:
-        token = getpass.getpass('GitHub token (Contents read/write for StapledFold; input hidden): ')
+        token = getpass.getpass('GitHub token (Contents read/write for StapleFold; input hidden): ')
     if not token:
         raise SystemExit('No GitHub authentication; archive preserved')
 
     def request(url, data=None, content_type='application/json'):
         headers = {'Authorization': 'Bearer ' + token, 'Accept': 'application/vnd.github+json',
-                   'X-GitHub-Api-Version': '2022-11-28', 'User-Agent': 'StapledFold-resource-publisher'}
+                   'X-GitHub-Api-Version': '2022-11-28', 'User-Agent': 'StapleFold-resource-publisher'}
         if data is not None:
             headers['Content-Type'] = content_type
         with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=headers), timeout=1200) as r:

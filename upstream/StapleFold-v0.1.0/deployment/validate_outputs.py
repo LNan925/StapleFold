@@ -108,7 +108,7 @@ def validate(input_path, output_dir, samples=5, cif_parser=parse_cif):
         raise ValueError('Output terms missing')
     for p in (ranking, terms):
         hashes[str(p.relative_to(output_dir))] = sha256(p)
-    return dict(status='STAPLEDFOLD_OUTPUT_INTEGRITY_PASS', sample_models=len(expected),
+    return dict(status='STAPLEFOLD_OUTPUT_INTEGRITY_PASS', sample_models=len(expected),
                 seeds=seeds, samples_per_seed=samples, input_sha256=sha256(input_path),
                 checks='File completeness, CIF coordinates, JSON, ranking and top-model consistency',
                 geometry_or_accuracy_validated=False, files=hashes)

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Historical StapleFold v0.1.0 metadata; cite the exact source commit and the original AlphaFold 3 publication. For the current unified workflow, use the repository-root CITATION.cff."
+title: "StapleFold"
+type: software
+version: 0.1.0
+date-released: 2026-10-20
+url: "https://github.com/LNan925/StapleFold/blob/main/CITATION.cff"
+authors:
+  - name: "LNan925"
+repository-code: "https://github.com/LNan925/StapleFold"
+license: CC-BY-NC-SA-4.0
+abstract: "Historical v0.1.0 modified AlphaFold 3 with covalent bond-order features and reference-coordinate fragment guidance. Name and current repository links were corrected in the unified workflow's 0.2.0.dev2 migration; the original version and release date are retained."

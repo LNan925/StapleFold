@@ -3,13 +3,14 @@ set -euo pipefail
 
 if [[ $# -ne 5 ]]; then
     echo "Usage: $0 INPUT_JSON GUIDANCE_NPZ OUTPUT_DIR MODEL_DIR BUCKET" >&2
-    echo "Set STAPLEDFOLD_PYTHON to the Python executable of your AF3 environment." >&2
+    echo "Set STAPLEFOLD_PYTHON to the Python executable of your AF3 environment." >&2
     exit 2
 fi
 
 REPO_ROOT="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
 AF3_CODE="$REPO_ROOT/src/alphafold3"
-AF3_PY="${STAPLEDFOLD_PYTHON:?Set STAPLEDFOLD_PYTHON to your AF3 Python executable}"
+# Prefer the current name; retain the former variable for compatibility.
+AF3_PY="${STAPLEFOLD_PYTHON:-${STAPLEDFOLD_PYTHON:?Set STAPLEFOLD_PYTHON to your AF3 Python executable}}"
 
 INPUT_JSON="$(realpath -e -- "$1")"
 GUIDANCE_NPZ="$(realpath -e -- "$2")"

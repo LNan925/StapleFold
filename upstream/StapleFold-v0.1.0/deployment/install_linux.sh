@@ -20,7 +20,7 @@ PY="$PREFIX/bin/python"
 "$PY" -m pip install -c "$ROOT/deployment/constraints-observed.txt" \
     -r "$ROOT/deployment/requirements-inference.txt"
 "$PY" -m pip install 'scikit-build-core==0.10.7' 'pybind11==2.12.0'
-BUILD="$(mktemp -d "${TMPDIR:-/tmp}/StapledFold_build.XXXXXX")"
+BUILD="$(mktemp -d "${TMPDIR:-/tmp}/StapleFold_build.XXXXXX")"
 export ROOT BUILD
 "$PY" - <<'PY'
 import os, shutil
@@ -55,7 +55,7 @@ for module in (alphafold3.cpp, folding_input, diffusion_head):
 ccd=chemical_components.Ccd()
 assert 'ALA' in ccd
 print('JAX_VERSION',jax.__version__)
-print('STAPLEDFOLD_INSTALL_IMPORT_PASS')
+print('STAPLEFOLD_INSTALL_IMPORT_PASS')
 PY
 echo "NEW_ENVIRONMENT=$PREFIX"
 echo "BUILD_DIRECTORY_RETAINED=$BUILD"

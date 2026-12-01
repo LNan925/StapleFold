@@ -10,7 +10,7 @@ model parameter / output terms. No model parameters are included.
 Original AlphaFold 3 copyright notices, the code license, and
 `WEIGHTS_TERMS_OF_USE.md`, `WEIGHTS_PROHIBITED_USE_POLICY.md`, and
 `OUTPUT_TERMS_OF_USE.md` are preserved in
-`upstream/StapledFold-v0.1.0/src/alphafold3/`. AlphaFold 3 is originally developed
+`upstream/StapleFold-v0.1.0/src/alphafold3/`. AlphaFold 3 is originally developed
 by Google DeepMind and Isomorphic Labs. This workflow changes input assembly,
 atom mapping, template generation and inference-time guidance; it is not a new
 jointly trained AF3 checkpoint.
@@ -26,13 +26,22 @@ license version from that classifier. StaPep's publication is
 
 ## Source snapshots and scientific resources
 
-The modified AlphaFold 3 implementation remains in the frozen
-`upstream/StapledFold-v0.1.0` snapshot. Its license, notices, weight terms and output
-terms remain applicable. AF3 weights are neither bundled nor downloaded by this
-package. The runtime must point to an authorized weight installation.
+The modified AlphaFold 3 implementation is based on the historical v0.1.0
+snapshot, now located at `upstream/StapleFold-v0.1.0`. The `0.2.0.dev2` naming
+migration changes directory and launcher names, public documentation, and
+deployment interface labels; the entire directory is therefore not described as
+an unchanged frozen snapshot. Original evidence, resource manifests and the
+initial `SOURCE_INVENTORY.json` remain historical records. `NAMING_MIGRATION.json`
+records the old/new path mapping and file hashes; `RELEASE_MANIFEST.json` records
+the current release. See [migration details](docs/NAMING_MIGRATION.md).
+Its license, notices, weight terms and output terms remain applicable. AF3
+weights are neither bundled nor downloaded by this package. The runtime must
+point to an authorized weight installation.
 
-`src/staplefold/backends/token_mapping.py` and `outputs.py` preserve the inspected
-historical modified-AF3 mapping and output-integrity utilities. `template.py` and
+`src/staplefold/backends/token_mapping.py` and `outputs.py` derive from the inspected
+historical modified-AF3 mapping and output-integrity utilities. The latter's new
+success status uses the StapleFold spelling after the naming migration; original
+reports retain their recorded spelling. `template.py` and
 `reference.py` were extracted from the existing project StaPep template worker;
 the reproducible extraction and the original scripts are retained in `audit/`.
 Numerical topology/geometry/QC routines are retained while campaign-specific

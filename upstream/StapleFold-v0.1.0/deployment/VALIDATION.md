@@ -1,5 +1,12 @@
 # Deployment validation — 2026-10-20
 
+This file records historical v0.1.0 observations. Original status strings,
+commits, resource visibility and hashes below are retained as recorded; they
+are not present-day deployment claims. The unified workflow's `0.2.0.dev2`
+[naming migration](../../../docs/NAMING_MIGRATION.md) changes current interface
+names without rerunning these GPU/installation experiments. New tool output
+uses `STAPLEFOLD_*` markers; original evidence still contains `STAPLEDFOLD_*`.
+
 Validation was performed in a newly created Conda environment on the
 original Linux server. This is not yet validation on a separate machine.
 

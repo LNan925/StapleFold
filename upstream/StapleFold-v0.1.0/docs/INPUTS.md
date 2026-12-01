@@ -1,5 +1,10 @@
 # Input contract and reference provenance
 
+This is the historical v0.1.0 generator contract, with current launcher names.
+For the unified workflow, use [the root input guide](../../../docs/INPUTS.md).
+The [naming migration](../../../docs/NAMING_MIGRATION.md) does not validate new
+model predictions or broaden this generator's scientific input limits.
+
 `scripts/round2_guidance/features.py WORK` reads input.json and reference.json.
 It imports installed AF3 and adjacent token_mapping.py. Do not run Python with -O:
 the original generator uses assertions for its technical checks.
@@ -42,9 +47,12 @@ and must be disclosed in evaluation.
 Prepare input.json and reference.json in a new WORK, meeting the above contract.
 Use the installed Python with PYTHONNOUSERSITE=1 and unset PYTHONPATH/PYTHONHOME to
 run `scripts/round2_guidance/features.py WORK`. Require FEATURE_INPUT_PASS and read
-selected_bucket from feature_summary.json. Set STAPLEDFOLD_PYTHON and run
+selected_bucket from feature_summary.json. Set STAPLEFOLD_PYTHON and run
 `deployment/run_installed_inference.sh INPUT GUIDANCE NEW_OUTPUT MODELS BUCKET`.
 Then run `deployment/validate_outputs.py --input INPUT --output OUTPUT --report NEW_REPORT`.
+
+The previous `STAPLEDFOLD_PYTHON` name is accepted only as a fallback when the new
+variable is unset or empty. Paths above are relative to `upstream/StapleFold-v0.1.0/`.
 
 Unsupported seeds/chains/crosslinks need separately validated generator changes.
 A generic sequence-to-reference converter is not provided. This example is a

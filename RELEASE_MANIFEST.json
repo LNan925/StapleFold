@@ -1,7 +1,7 @@
 {
-  "version": "0.2.0.dev1",
+  "version": "0.2.0.dev2",
   "publication_date": "2026-12-01",
-  "description": "Hashes refer to Git index blob bytes; this manifest excludes itself. Historical SOURCE_INVENTORY.json describes the original collection, not this publication manifest.",
+  "description": "Hashes refer to Git index blob bytes; this manifest excludes itself. Historical SOURCE_INVENTORY.json describes the original collection, not this publication manifest. NAMING_MIGRATION.json maps historical upstream paths to the current names.",
   "files": [
     {
       "path": ".gitattributes",
@@ -10,23 +10,23 @@
     },
     {
       "path": ".github/workflows/ci.yml",
-      "bytes": 906,
-      "sha256": "6ff9923407afa6f9b20e1cc3d3524f2a98041499c0af8cd8bf6bb6709d10b604"
+      "bytes": 1221,
+      "sha256": "44bd484cd7f84855521ee16cc94d591ee2d7dff5ad20f16ed08433fab5fe17f4"
     },
     {
       "path": ".gitignore",
-      "bytes": 1412,
-      "sha256": "877832614b7a6fbc9f1a3e3c91d16037e4e9a2ff8ddeaff95bb179547207bfa0"
+      "bytes": 1454,
+      "sha256": "2d863c34bb905a823d8d7c1c1ae8413bfbffdf31d013a50e3f7f45878acd27e9"
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 3237,
-      "sha256": "6f24988fa34b66d3388858aa335c502fe821dcb09145826f27feb91092057fd7"
+      "bytes": 4512,
+      "sha256": "840889b2bdd6b3158ea79c1a6ab4374774e90a753f8629e3020298d9db67171a"
     },
     {
       "path": "CITATION.cff",
       "bytes": 427,
-      "sha256": "fbb0b041f96192d85d27af4ef5eb326a95ab6da27222de2e2846d4740ad62e08"
+      "sha256": "c68b00abc73e930c554e5bfcb44f826d11befc2c70a482a6e9e7e23223df3029"
     },
     {
       "path": "LICENSE",
@@ -34,14 +34,19 @@
       "sha256": "1349a4b6148492b44f629e64eed676612e234fe9a839e4f3b277c1482c8849f1"
     },
     {
+      "path": "NAMING_MIGRATION.json",
+      "bytes": 112510,
+      "sha256": "ac0e731609695203e226f4cf8804350735cef82509d10c5c8df3d40a1465aff4"
+    },
+    {
       "path": "README.md",
-      "bytes": 10239,
-      "sha256": "869c111858dd6ce880671b74fb23d8ab40bd1da500b88dd32138741b94a6fdaf"
+      "bytes": 10256,
+      "sha256": "34a88b66591fadae0be4da85319f9f97e5fd605b1de724037ab63659eab217f9"
     },
     {
       "path": "SOURCE_AUDIT.md",
-      "bytes": 4589,
-      "sha256": "137dd63ff1c49a11fb83d1fa338eca365babf469a65b455f4481a2b64e7fb658"
+      "bytes": 5076,
+      "sha256": "7fee9277fc4082e489b47800d98974f2eba9c0ce4ae4c9bf6a6cad38547e6665"
     },
     {
       "path": "SOURCE_INVENTORY.json",
@@ -50,13 +55,13 @@
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
-      "bytes": 3985,
-      "sha256": "b36abb0e27ce04bd2a7dcbcf4fb6c0f98f1f632fa5b66c8a5753a95c2055c118"
+      "bytes": 4643,
+      "sha256": "37bdc8fad0eb4cadf6ab243aeabf6311df79465c86cf473fb090b8dc832ed75d"
     },
     {
       "path": "VALIDATION.md",
-      "bytes": 7475,
-      "sha256": "9c4ad0d61d246bed8ac49d47f85a0948a70d8048a4a0d80685ba9f066213f0a1"
+      "bytes": 8885,
+      "sha256": "c9b17d4fbaa6378bc3c7948b0c43ea256f83b6b9c0cac056a7b93a15eaed7764"
     },
     {
       "path": "audit/features_complex.py",
@@ -245,8 +250,8 @@
     },
     {
       "path": "cases/9GF9/runtime.example.json",
-      "bytes": 533,
-      "sha256": "93b3588828d539d049de2a321e12bfb4b90ab68ca00301cbd13b11098c224abf"
+      "bytes": 532,
+      "sha256": "761ff35acafd93ce9518316c5691c98251eba15087b75deaa61bd75863a9ea58"
     },
     {
       "path": "cases/9GF9/source_facts.json",
@@ -260,8 +265,13 @@
     },
     {
       "path": "docs/INSTALL.md",
-      "bytes": 6480,
-      "sha256": "fcd2792bd214a6a8debdebae176a79b9e306eef5b4d623c30ff059b35156fa22"
+      "bytes": 6571,
+      "sha256": "dae3495ff9be40a6d0acb8727352ecbfbb41fa6b3b9336f585c4d2747a6e09bc"
+    },
+    {
+      "path": "docs/NAMING_MIGRATION.md",
+      "bytes": 4582,
+      "sha256": "389132d536db21bece5ec25fe2658337c14aa47556a29681e4d4c625877f692d"
     },
     {
       "path": "docs/guidance_ablation.md",
@@ -300,8 +310,8 @@
     },
     {
       "path": "pyproject.toml",
-      "bytes": 1023,
-      "sha256": "bea741ce612b20236b75efee47295eed22b6bd6e84c418a61e6b53947b6350c4"
+      "bytes": 1020,
+      "sha256": "9c0a28d6ebb56a53c47528929240550f383c2172f7d0b226571c500e85b0f0a6"
     },
     {
       "path": "results/9GF9_FINAL_VERIFICATION.json",
@@ -320,13 +330,13 @@
     },
     {
       "path": "results/README.md",
-      "bytes": 1859,
-      "sha256": "314d6c962da9f5125163f9e6a99caa58782e18cd1128151d48161a1e190317e1"
+      "bytes": 1858,
+      "sha256": "c239f6e14fb6add1332ecc9c8747e7528006939ae460c76b8aaf307097e7834c"
     },
     {
       "path": "src/staplefold/__init__.py",
       "bytes": 110,
-      "sha256": "f760c91703025f60b6074ee0560d724ccf3ae5cbdc9e72988a6cbd704c66f942"
+      "sha256": "6dc894012477bea0532d8f0553d07e295082c3a7b9696b0027c1bf8264e22f77"
     },
     {
       "path": "src/staplefold/__main__.py",
@@ -445,8 +455,8 @@
     },
     {
       "path": "src/staplefold/backends/outputs.py",
-      "bytes": 6436,
-      "sha256": "714ed2ba8bb99fe5cf595eddbab2f112041f66477710a04fde705cad158bb9a9"
+      "bytes": 6435,
+      "sha256": "7940c0a5235a8e2b73dab293d8dd93168fef20c2b13973a2168c3581c38f317e"
     },
     {
       "path": "src/staplefold/backends/reference.py",
@@ -529,6 +539,11 @@
       "sha256": "738abc0737c008296a5728c2d4f87f4c71ae392a81299a6341387af124e11d68"
     },
     {
+      "path": "tests/test_naming_compatibility.py",
+      "bytes": 8638,
+      "sha256": "096cfa98078749df87e0d9e7191811898e22ee1f40afe2d69d86bb14281911ab"
+    },
+    {
       "path": "tests/test_registered_chemistry.py",
       "bytes": 5550,
       "sha256": "576f8990bd7bcc2672420e6ba9edcd4134fa5f529633056ddc228da987eb45c1"
@@ -539,1322 +554,1322 @@
       "sha256": "8b58f4cdaf0094ebd42f7ac388281d09d7776ed2841c202aefb36be15e5dd4e2"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/.gitattributes",
+      "path": "upstream/StapleFold-v0.1.0/.gitattributes",
       "bytes": 225,
       "sha256": "943ca39938ec427d76e69db3fe84a194f7cf33d4e8894f6396103b04e52efeed"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/.gitignore",
+      "path": "upstream/StapleFold-v0.1.0/.gitignore",
       "bytes": 440,
       "sha256": "fbc6f94180aac725131d599e0907e19d56edd158eb46b6183945e0777efba9e3"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/CHANGELOG.md",
-      "bytes": 761,
-      "sha256": "ef43796085b89583ad77ba2e4f7b194ba31547ff87b97ed5f7321cbee5ef7bb2"
+      "path": "upstream/StapleFold-v0.1.0/CHANGELOG.md",
+      "bytes": 1210,
+      "sha256": "0c6cff1f3d3765a54002db22c509235bb313d34c1c5b0a6b30578f88e755c4f8"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/CITATION.cff",
-      "bytes": 472,
-      "sha256": "13c211fb2a5111c3ac7153bd72f6f15f0fcc042b0c204e6591cf5df61e54d934"
+      "path": "upstream/StapleFold-v0.1.0/CITATION.cff",
+      "bytes": 745,
+      "sha256": "9e0f9eff2d23eb30aa7d51335cd63cc30f2e95e819611bed48af3ce0f499b183"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/README.md",
-      "bytes": 3198,
-      "sha256": "bb7c0e64d1c849e69bcc4aac91c33f845c27ab0952ab84b20737da1e96083c1c"
+      "path": "upstream/StapleFold-v0.1.0/README.md",
+      "bytes": 3484,
+      "sha256": "54d2421b83b75439937bae2a0a6c49019b8bda7743faa8dd8ad804bc29ceaf00"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/deployment/README.md",
-      "bytes": 746,
-      "sha256": "bff756916d064e74f4d71ee78b4e16680db679b05db255d2d2e79e5db36f62e5"
+      "path": "upstream/StapleFold-v0.1.0/deployment/README.md",
+      "bytes": 1053,
+      "sha256": "f04835c440a4d88c0eb66942101b7eb8850832d9f4ad8772f5cc69f2f05654e8"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/deployment/VALIDATION.md",
-      "bytes": 3610,
-      "sha256": "e17a8d9b52df9696868f810563f5f6b30a68d11c3c0f5b0dcbb9b8599ab67670"
+      "path": "upstream/StapleFold-v0.1.0/deployment/VALIDATION.md",
+      "bytes": 4073,
+      "sha256": "b2942d1a7c854d6b75d04e812f13d356fd0c919849653c63c4852ac971360540"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/deployment/ccd_download_manifest.json",
+      "path": "upstream/StapleFold-v0.1.0/deployment/ccd_download_manifest.json",
       "bytes": 5414,
       "sha256": "02694483a76ca9a70e9b5a2e1df48cced5f875021bbf9a57eb0bd2b2cf3f2a62"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/deployment/check_example.sh",
-      "bytes": 1362,
-      "sha256": "48eb438bd5d39bbf8038f7e15033e7a6c33418d1f5a9b35a1f506ff9a439df5c"
+      "path": "upstream/StapleFold-v0.1.0/deployment/check_example.sh",
+      "bytes": 1361,
+      "sha256": "feddf94f60065b937cfc15d3798b3479a4da395e4d846c6e0b9bdb7230dac8aa"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/deployment/constraints-observed.txt",
+      "path": "upstream/StapleFold-v0.1.0/deployment/constraints-observed.txt",
       "bytes": 1456,
       "sha256": "170450cb439df274a9743ab63830650eee2f361f44923291bde26f699e438acc"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/deployment/download_ccd.py",
-      "bytes": 3512,
-      "sha256": "e19362386f89d18cb3a41cc7fcce4c75d4caaeca37d76bb2eea0ec8d388ab580"
+      "path": "upstream/StapleFold-v0.1.0/deployment/download_ccd.py",
+      "bytes": 3657,
+      "sha256": "1c44422e3ad92cb19d288c2eaa0c5f79171201ff09e213530828094662dab460"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/deployment/download_ccd.sh",
+      "path": "upstream/StapleFold-v0.1.0/deployment/download_ccd.sh",
       "bytes": 323,
       "sha256": "9fc315f41b7d21c53f5a36f8b281fde5db8e937250fbcbdf6939973dd022b2ac"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/deployment/evidence/output_validation_20261020.json",
+      "path": "upstream/StapleFold-v0.1.0/deployment/evidence/output_validation_20261020.json",
       "bytes": 18096,
       "sha256": "03a88424c6d022f35ad2d9f0c46a89416c3ffdf151c9daa20015993c6c65dc4c"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/deployment/evidence/validation_provenance_20261020.json",
+      "path": "upstream/StapleFold-v0.1.0/deployment/evidence/validation_provenance_20261020.json",
       "bytes": 915,
       "sha256": "765fb5065f522b14ecccf644e30d55c9f2e471688b25b202ece4c5a571c76343"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/deployment/install_linux.sh",
-      "bytes": 2804,
-      "sha256": "bb13ecf0bbb90d8686e8af408df2011bf034674522dc167bb436ac47b263ed8a"
+      "path": "upstream/StapleFold-v0.1.0/deployment/install_linux.sh",
+      "bytes": 2802,
+      "sha256": "0bce152cd3be785b13afec13020da0fc6c5ab3efed6d3e9b039b35e9f5957931"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/deployment/publish_ccd_release.py",
-      "bytes": 4723,
-      "sha256": "5e8cffd4d1933aecdfd786c5b1474c12d5921c7c96d500308b129b0db2942525"
+      "path": "upstream/StapleFold-v0.1.0/deployment/publish_ccd_release.py",
+      "bytes": 4719,
+      "sha256": "5526b5bb4450ca6173249fd4e35fcf652bfe87b4ef2a6b1cbe8a7b61c4b6ccf6"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/deployment/requirements-inference.txt",
+      "path": "upstream/StapleFold-v0.1.0/deployment/requirements-inference.txt",
       "bytes": 210,
       "sha256": "179396a5d3a6d0651786dde3f996637318eecb307c9a3aea2868ae38b16d454a"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/deployment/restore_ccd.py",
+      "path": "upstream/StapleFold-v0.1.0/deployment/restore_ccd.py",
       "bytes": 2698,
       "sha256": "de312e41fef564e252dbc786298241433e86a0259c2592a09ea6d2fe019b1847"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/deployment/run_installed_inference.sh",
-      "bytes": 2128,
-      "sha256": "328008a62ecbddabde5f14f8f681b2fdb19ba9de5e5cc1fb2025811a1b1d231b"
+      "path": "upstream/StapleFold-v0.1.0/deployment/run_installed_inference.sh",
+      "bytes": 2221,
+      "sha256": "695eeb183569abd2d98757646acccee12b572eadb7cd2f44496fe61dbc251606"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/deployment/run_validation.sh",
-      "bytes": 3857,
-      "sha256": "cdb7bd5f37b010702072156ee20869b849b21e7d02c47441a3eeaefe45959592"
+      "path": "upstream/StapleFold-v0.1.0/deployment/run_validation.sh",
+      "bytes": 3855,
+      "sha256": "9127779965df1f0614737e7e3ca3cbfd5ad56d99016e1e45938d4c1e8c4c3436"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/deployment/runtime_resources.json",
+      "path": "upstream/StapleFold-v0.1.0/deployment/runtime_resources.json",
       "bytes": 1816,
       "sha256": "47c017a5a414c4f3007dd7c1b7efd0ff86057e4479dc09331e31fc8667578242"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/deployment/tests/test_cif_parser.py",
+      "path": "upstream/StapleFold-v0.1.0/deployment/tests/test_cif_parser.py",
       "bytes": 1689,
       "sha256": "dfe00134c44343778ccbc9fa9e37b4d1ef5b8082513c57f3f31443ccc6a26270"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/deployment/tests/test_download_ccd.py",
+      "path": "upstream/StapleFold-v0.1.0/deployment/tests/test_download_ccd.py",
       "bytes": 1962,
       "sha256": "67ae98f7f6b2966cfea6086d3edd36e523c7327adcb44d07871bd26559113dd6"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/deployment/tests/test_validate_outputs.py",
+      "path": "upstream/StapleFold-v0.1.0/deployment/tests/test_validate_outputs.py",
       "bytes": 3272,
       "sha256": "e3b24f81ccc426284ca5889e551ad20a2aee22f9c4f186dd53015e536af2edab"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/deployment/validate_existing.sh",
-      "bytes": 1404,
-      "sha256": "981e19b8ed27563ca6865a387b94d9a9cabbe7ff0d39d2d72f9cf2edb75939b6"
+      "path": "upstream/StapleFold-v0.1.0/deployment/validate_existing.sh",
+      "bytes": 1403,
+      "sha256": "26dd509bd31b866b470a1b57a86ed364e4dbd4bb833f2b53dc27fb18a5ffcdb2"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/deployment/validate_outputs.py",
-      "bytes": 6436,
-      "sha256": "714ed2ba8bb99fe5cf595eddbab2f112041f66477710a04fde705cad158bb9a9"
+      "path": "upstream/StapleFold-v0.1.0/deployment/validate_outputs.py",
+      "bytes": 6435,
+      "sha256": "7940c0a5235a8e2b73dab293d8dd93168fef20c2b13973a2168c3581c38f317e"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/docs/DEPLOYMENT_CN.md",
-      "bytes": 2432,
-      "sha256": "7a274398d130ddbaf8019f42ac09219e907ca9e4a4db47a55f932ba636202a51"
+      "path": "upstream/StapleFold-v0.1.0/docs/DEPLOYMENT_CN.md",
+      "bytes": 3303,
+      "sha256": "1086add21abb452ca6aa431983bbe94116f76f29d4519425224fca43cb467066"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/docs/INPUTS.md",
-      "bytes": 2718,
-      "sha256": "9b2cf139125bd5313fc53c7687a16acf0f6f74b9c37f4d0cf5049ba6c0e0238e"
+      "path": "upstream/StapleFold-v0.1.0/docs/INPUTS.md",
+      "bytes": 3198,
+      "sha256": "892c4e5269d008c14f61004cf783b872b911328242727f9c3164014b7f8ac34b"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/docs/RESOURCES.md",
-      "bytes": 1866,
-      "sha256": "71ddb535b5a52de2ba5b8aae5214c35eaede67e750cf4f28db66fa17ed94b850"
+      "path": "upstream/StapleFold-v0.1.0/docs/RESOURCES.md",
+      "bytes": 2631,
+      "sha256": "e9263dd9145b08d7c5a18c8e5ccace6f1da49a6248607a376f1f55f5a7c32cfb"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/docs/TROUBLESHOOTING.md",
+      "path": "upstream/StapleFold-v0.1.0/docs/TROUBLESHOOTING.md",
       "bytes": 1144,
       "sha256": "035c1d96419a6c81c92aaddb8db6026822b275760860b3b53ebfa9461fcd6d2a"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/docs/excluded_large_files.json",
+      "path": "upstream/StapleFold-v0.1.0/docs/excluded_large_files.json",
       "bytes": 453,
       "sha256": "2dd9d76f4e5301c828acc329a37baa2e243e7b02642ffd46a39695c5e5a46ce8"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/docs/source_manifest.md",
+      "path": "upstream/StapleFold-v0.1.0/docs/source_manifest.md",
       "bytes": 3959,
       "sha256": "fe448bb2000101e3240dc96fb497aa8778b32ce3c899e987d8aad76d218bb995"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/environment/environment-history.yml",
+      "path": "upstream/StapleFold-v0.1.0/environment/environment-history.yml",
       "bytes": 2846,
       "sha256": "b7c25454c2065b5c17d24bc8773660026d2f5ae19958ca2338061f0120a85ea2"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/environment/environment.yml",
+      "path": "upstream/StapleFold-v0.1.0/environment/environment.yml",
       "bytes": 4113,
       "sha256": "99150b612311c27764f36823a96e6f30d9ae98e22942b78ff61294dc924cb741"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/environment/requirements-freeze.txt",
+      "path": "upstream/StapleFold-v0.1.0/environment/requirements-freeze.txt",
       "bytes": 1656,
       "sha256": "af7bcdafa5423ad83a5f0a7e3533de06330e5b9bbdc268f102237232d87094ab"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/examples/SB0260_G0_20_24_N/feature_summary.json",
+      "path": "upstream/StapleFold-v0.1.0/examples/SB0260_G0_20_24_N/feature_summary.json",
       "bytes": 1133,
       "sha256": "97b9881ea883320eb16a682472bd81c7d94cf3e2af5f1fda8f49cbe3f7bf278b"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/examples/SB0260_G0_20_24_N/guidance.npz",
+      "path": "upstream/StapleFold-v0.1.0/examples/SB0260_G0_20_24_N/guidance.npz",
       "bytes": 3224,
       "sha256": "c921b81a756de45f4efe7cf05ebe0fb18b538410a190035ece7980195fd60906"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/examples/SB0260_G0_20_24_N/input.json",
+      "path": "upstream/StapleFold-v0.1.0/examples/SB0260_G0_20_24_N/input.json",
       "bytes": 37586,
       "sha256": "762a5acd1a989938a251d92ef0f62c8990a5500b345419fe813858094841e001"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/examples/SB0260_G0_20_24_N/reference.json",
+      "path": "upstream/StapleFold-v0.1.0/examples/SB0260_G0_20_24_N/reference.json",
       "bytes": 103179,
       "sha256": "d834404717d5583a25db9df9cf75bc7c19bc3cbbb80abd5b9607f9f16ddb00e5"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/scripts/build_v93b_root_weighted_npz_from_data_json.py",
+      "path": "upstream/StapleFold-v0.1.0/scripts/build_v93b_root_weighted_npz_from_data_json.py",
       "bytes": 6547,
       "sha256": "dd45da70adcfb7be3d616bc3d79662efde7e0c2f0fd62f02b8b607637cb3e556"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/scripts/delete_invalid_HIE_to_G_results.sh",
+      "path": "upstream/StapleFold-v0.1.0/scripts/delete_invalid_HIE_to_G_results.sh",
       "bytes": 2711,
       "sha256": "f5e45beb92c59d840fc7b9af313511029a9ea79ac30a4cab6ddf018ea1c0d4a3"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/scripts/dump_token_atom_table_generic.py",
+      "path": "upstream/StapleFold-v0.1.0/scripts/dump_token_atom_table_generic.py",
       "bytes": 12174,
       "sha256": "73a149628cf23a09a0c6a20a3baad13903d176aa251ff866b510b7bf11abec34"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/scripts/inspect_9gfc_extra_cov_batch_mapping.py",
+      "path": "upstream/StapleFold-v0.1.0/scripts/inspect_9gfc_extra_cov_batch_mapping.py",
       "bytes": 3543,
       "sha256": "1a5a0f3dfafcb39078e9d3d7f49d989c35db32713878d285c98147612a578913"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/scripts/inspect_9gfc_extra_cov_batch_mapping_v2.py",
+      "path": "upstream/StapleFold-v0.1.0/scripts/inspect_9gfc_extra_cov_batch_mapping_v2.py",
       "bytes": 3363,
       "sha256": "b93704ab0e1fba0cc8c44416db7fde4905da7499c29fccf160d9a9f776baf7ee"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/scripts/inspect_extra_cov_bondorder_feature_roundtrip.py",
+      "path": "upstream/StapleFold-v0.1.0/scripts/inspect_extra_cov_bondorder_feature_roundtrip.py",
       "bytes": 10703,
       "sha256": "a3e699f71d76cc6ab2a1b19961229eee14b6bf1f6479f87cc30fb2d2e26e4ea1"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/scripts/inspect_extra_cov_bondorder_mapping.py",
+      "path": "upstream/StapleFold-v0.1.0/scripts/inspect_extra_cov_bondorder_mapping.py",
       "bytes": 8249,
       "sha256": "f75e7ab272227ca8a0a253a43fdec570e45912fd9cf06f7bbf02ee5410397a3b"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/scripts/prepare_9GF9_9GFE_9GFI_SMILES_V3_seed1.sh",
+      "path": "upstream/StapleFold-v0.1.0/scripts/prepare_9GF9_9GFE_9GFI_SMILES_V3_seed1.sh",
       "bytes": 16229,
       "sha256": "e12b8414c6aeeff62b737a28efe8a09c9b96ee7b47fded068deb946ad7af22be"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/scripts/round2_guidance/features.py",
+      "path": "upstream/StapleFold-v0.1.0/scripts/round2_guidance/features.py",
       "bytes": 5500,
       "sha256": "4cf8656c9472e232be7a3e8f26329fb8c34b0edeb717b244090f29b62bf73e94"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/scripts/round2_guidance/token_mapping.py",
+      "path": "upstream/StapleFold-v0.1.0/scripts/round2_guidance/token_mapping.py",
       "bytes": 12893,
       "sha256": "8a6f57d2539d98cd8343786dbace938ca96e27f0cb1121b6bf5742d643f7cd2f"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/scripts/run_9GF9_9GFE_9GFI_SMILES_V3_6seeds.sh",
+      "path": "upstream/StapleFold-v0.1.0/scripts/run_9GF9_9GFE_9GFI_SMILES_V3_6seeds.sh",
       "bytes": 8074,
       "sha256": "0184884e33d5dc88c412ffd05d5cbeda926902d7d89534383fb85bc4e880997b"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/scripts/run_9GF9_9GFE_9GFI_SMILES_V3_6seeds_HIEfix.sh",
+      "path": "upstream/StapleFold-v0.1.0/scripts/run_9GF9_9GFE_9GFI_SMILES_V3_6seeds_HIEfix.sh",
       "bytes": 7503,
       "sha256": "56eeb8364ac32bc87c61fb228ca6f164da09d496d0a4f68b7d2d5a2deeaa5868"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/scripts/run_9GF9_9GFE_9GFI_SMILES_V3_seed1_HIEfix.sh",
+      "path": "upstream/StapleFold-v0.1.0/scripts/run_9GF9_9GFE_9GFI_SMILES_V3_seed1_HIEfix.sh",
       "bytes": 4624,
       "sha256": "b42e3594b47ec6ddacdee7e59737d92cb5b560f96b2e6bb81fe54b84fc4d2d3b"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/scripts/run_af3_staple_dataonly_and_npz.py",
+      "path": "upstream/StapleFold-v0.1.0/scripts/run_af3_staple_dataonly_and_npz.py",
       "bytes": 6915,
       "sha256": "c5b171778ffca4ea6b2eec4c375a6ed42846d14149874719b58eccd9ee008403"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/scripts/run_af3_staple_strict_v93b.sh",
+      "path": "upstream/StapleFold-v0.1.0/scripts/run_af3_staple_strict_v93b.sh",
       "bytes": 2780,
       "sha256": "399f4d10069f2697be5abaf1215a0a797ce7e1f3cca173ff973842b7070d0506"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/scripts/run_stapledfold_inference.sh",
-      "bytes": 2145,
-      "sha256": "67704525f914094f6e13b4d380172a13aa868a806ae785fb8c4d8f21780c232d"
+      "path": "upstream/StapleFold-v0.1.0/scripts/run_staplefold_inference.sh",
+      "bytes": 2238,
+      "sha256": "a8ea482b4fadb14321a3143a9c37c0b0d66b2b9410738680078a3ccfcf1342e2"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/scripts/test_stage3a_feat_batch_bondorder.py",
+      "path": "upstream/StapleFold-v0.1.0/scripts/test_stage3a_feat_batch_bondorder.py",
       "bytes": 10138,
       "sha256": "cc04cbaafa9c43e3f5f41d081435fb75cab0db6cd6fec5c4b89fb8485654a4a5"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/scripts/test_stage3b_network_boundary_bondorder.py",
+      "path": "upstream/StapleFold-v0.1.0/scripts/test_stage3b_network_boundary_bondorder.py",
       "bytes": 11327,
       "sha256": "25a421556b4546fc789d01a110a921c6a6126d5bf698f0e04e928873456aabc8"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/scripts/test_stage3c_guidance_npz_separation.py",
+      "path": "upstream/StapleFold-v0.1.0/scripts/test_stage3c_guidance_npz_separation.py",
       "bytes": 13913,
       "sha256": "2e276ea4fd58e46aa9b3d2925144d149ed809513e1efca78627501937e3a64e6"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/scripts/test_stage4b_output_bond_injection.py",
+      "path": "upstream/StapleFold-v0.1.0/scripts/test_stage4b_output_bond_injection.py",
       "bytes": 4639,
       "sha256": "14e3de7f5370e8c52c20b8fb6c014697f918562f94e893243e80eb173e3ce217"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/scripts/test_stage4c_cif_serialization.py",
+      "path": "upstream/StapleFold-v0.1.0/scripts/test_stage4c_cif_serialization.py",
       "bytes": 8267,
       "sha256": "2d8e86034acf341c2722b0460301381d82013e9dd2af1aef7eb25719a1a5abc5"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/.github/workflows/ci.yaml",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/.github/workflows/ci.yaml",
       "bytes": 997,
       "sha256": "8e55c478d14b0ae360a0863a36a77ab831e6622674836f255e23bd83616497e6"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/AF3_run.sh",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/AF3_run.sh",
       "bytes": 1132,
       "sha256": "12b64a4fde090988b2107b36dae1280bfdcd64f06e956c3369440ad1a06a6ac0"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/CMakeLists.txt",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/CMakeLists.txt",
       "bytes": 2870,
       "sha256": "7ffccb0ccd63ed98e26944dea8835eab8c4a50f33f8719227427fcdd68577f15"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/LICENSE",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/LICENSE",
       "bytes": 20849,
       "sha256": "1349a4b6148492b44f629e64eed676612e234fe9a839e4f3b277c1482c8849f1"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/OUTPUT_TERMS_OF_USE.md",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/OUTPUT_TERMS_OF_USE.md",
       "bytes": 13036,
       "sha256": "7ab1c4ef16a8fe88db3ccef813a5e28dec63b1e2d336876e5ae60b6d6b4686b8"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/README.md",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/README.md",
       "bytes": 12767,
       "sha256": "3d92c3a780dbc2106fe89745a0b571bc9f8c95d119c5daeb40c9822f88954b10"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/WEIGHTS_PROHIBITED_USE_POLICY.md",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/WEIGHTS_PROHIBITED_USE_POLICY.md",
       "bytes": 7080,
       "sha256": "4992aebdc29bc7a9260bed6373bad05bb5a7e1b783451cd170163dd259f46c45"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/WEIGHTS_TERMS_OF_USE.md",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/WEIGHTS_TERMS_OF_USE.md",
       "bytes": 16209,
       "sha256": "e7a923f0e360a907ec2a343c9b17834b7d6d079225283b0905dffc3716742fc8"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/dev-requirements.txt",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/dev-requirements.txt",
       "bytes": 39478,
       "sha256": "1774248c7c80fc6e4aa871ac4914982a729f89da10211d6c049cfca072740b24"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/docker/Dockerfile",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/docker/Dockerfile",
       "bytes": 4090,
       "sha256": "8c5276e7c16db0fc682e0909eeacc70d45417551772d721a01bb9006828917f3"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/docker/dockerignore",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/docker/dockerignore",
       "bytes": 23,
       "sha256": "3b7424d0d851286dc88a86cc05737aa25587f8098d578e9303d3f824a29c6538"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/docker/jackhmmer_seq_limit.patch",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/docker/jackhmmer_seq_limit.patch",
       "bytes": 3344,
       "sha256": "df9e3ae35ad1659921d96ebfca67a9616a7a467ddde2be18a56f9bd3edb38c41"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/docs/contributing.md",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/docs/contributing.md",
       "bytes": 1109,
       "sha256": "277d6825bcabe7819d5c13218fccfd852b47ee9a6dd150f3ba51c0cfcd4946dc"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/docs/header.jpg",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/docs/header.jpg",
       "bytes": 389621,
       "sha256": "d119d45bde6ed0bbbcc0d82424b6eb1deb9b7d679313f4db1c8c8064efa2ea09"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/docs/input.md",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/docs/input.md",
       "bytes": 38009,
       "sha256": "e596a767eecceabd756fccb908a705f838445a7944fe3552f92743d4591e6943"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/docs/installation.md",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/docs/installation.md",
       "bytes": 17882,
       "sha256": "83535a06b740da1e9298676da4b1fa552a25deb69036d3c6f62128cb24d38a7e"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/docs/known_issues.md",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/docs/known_issues.md",
       "bytes": 659,
       "sha256": "a239d4be02240a1da8e31d07e2d2b6c73bfbf13b862608f143cd27865e43bb6e"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/docs/metadata_antibody_antigen.csv",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/docs/metadata_antibody_antigen.csv",
       "bytes": 5336,
       "sha256": "8dd037b9a472b2394864bbbe4e8d9225921e2263720bbb2001f9be289f2402a1"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/docs/metadata_antibody_antigen.md",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/docs/metadata_antibody_antigen.md",
       "bytes": 533,
       "sha256": "2c7c10c94a4e3c41ea5b1fd4ce6044c36de7cc8be9524846c17af03307a6125c"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/docs/output.md",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/docs/output.md",
       "bytes": 13238,
       "sha256": "6c28f200f2e6035c075019775ee26cc5099b784fd99e7d90e088a1377cd053e8"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/docs/performance.md",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/docs/performance.md",
       "bytes": 10517,
       "sha256": "0467b1a22abeb95023dae375cc421d511293055504080e53bec5323da149b0ff"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/fetch_databases.sh",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/fetch_databases.sh",
       "bytes": 1714,
       "sha256": "152b5a1a2af4c3128f9618939adec8f0389b604ddc767e3de81ccb8a6dc00d19"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/fold_input.json",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/fold_input.json",
       "bytes": 492,
       "sha256": "8d37690e644b2097378df63f4ada9b0950bea163e5ac346e5ca9b4543601d969"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/legal/WEIGHTS_PROHIBITED_USE_POLICY-Bahasa-Indonesia.md",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/legal/WEIGHTS_PROHIBITED_USE_POLICY-Bahasa-Indonesia.md",
       "bytes": 7822,
       "sha256": "ec55cdd3b0e5da31d51ac85f236dd705ab2a6783c274285a9c59f1f3826c86d1"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/legal/WEIGHTS_PROHIBITED_USE_POLICY-Espanol-Latinoamerica.md",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/legal/WEIGHTS_PROHIBITED_USE_POLICY-Espanol-Latinoamerica.md",
       "bytes": 8259,
       "sha256": "1456af921ed0419c74fe316edd9b6210a8174dc908027ffc8974cfdeb4006357"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/legal/WEIGHTS_PROHIBITED_USE_POLICY-Francais-Canada.md",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/legal/WEIGHTS_PROHIBITED_USE_POLICY-Francais-Canada.md",
       "bytes": 8814,
       "sha256": "27a7ddc41e1901378457337e06ef567234a23d92f7b2cccdc6f46c800cae84bf"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/legal/WEIGHTS_PROHIBITED_USE_POLICY-Portugues-Brazil.md",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/legal/WEIGHTS_PROHIBITED_USE_POLICY-Portugues-Brazil.md",
       "bytes": 7652,
       "sha256": "ddfabb7c22a45c8bc24da9054248470ca9a1f870bd22c5570aa823c678c352cd"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/legal/WEIGHTS_TERMS_OF_USE-Bahasa-Indonesia.md",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/legal/WEIGHTS_TERMS_OF_USE-Bahasa-Indonesia.md",
       "bytes": 18081,
       "sha256": "ec25a03195a9636a0028801d9471f46aeff6a2a798f0000920e077900f3059b5"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/legal/WEIGHTS_TERMS_OF_USE-Espanol-Latinoamerica.md",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/legal/WEIGHTS_TERMS_OF_USE-Espanol-Latinoamerica.md",
       "bytes": 18742,
       "sha256": "c085151cd13e6b212fecc146bcafa49cdfa8e9c503426fe573b17fe288594d7b"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/legal/WEIGHTS_TERMS_OF_USE-Francais-Canada.md",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/legal/WEIGHTS_TERMS_OF_USE-Francais-Canada.md",
       "bytes": 19965,
       "sha256": "a8936412d6759862ea9f9955342edeee7d5d1b2b5fe07792a48d20972c32b907"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/legal/WEIGHTS_TERMS_OF_USE-Portugues-Brazil.md",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/legal/WEIGHTS_TERMS_OF_USE-Portugues-Brazil.md",
       "bytes": 17624,
       "sha256": "47520e483328ad5451828bde7f1965ce6d44a81361ecb71bda410dfb35302fb8"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/pyproject.toml",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/pyproject.toml",
       "bytes": 1022,
       "sha256": "e9b2ced05d9f6be35e238b6d09ad9a111c20a48f2cf964d66ec4f47b0b015f78"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/requirements.txt",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/requirements.txt",
       "bytes": 39416,
       "sha256": "851f61c15521ef80a232098f99a6ccda96106b2c3c73a59cc01750d61c63585e"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/run_alphafold.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/run_alphafold.py",
       "bytes": 33034,
       "sha256": "90bfc2615a7d51e7989b39311cb20e4b8ce1b9b8d6cc5354c2e9d0a26ee155bd"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/run_alphafold.py.bk",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/run_alphafold.py.bk",
       "bytes": 33085,
       "sha256": "08117a6efc6d525466a62ad71303e066dab314cc0aaee379c66ebcbcaac22121"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/run_alphafold_data_test.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/run_alphafold_data_test.py",
       "bytes": 9631,
       "sha256": "64eb719f0e767be798e3858126371307f71253b8a6f577dec53a702f5ae79209"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/run_alphafold_test.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/run_alphafold_test.py",
       "bytes": 15661,
       "sha256": "ef4036bc6273138608f982e1cd6fe2f05dd17da16cee4ff3e9620fc97ac22f92"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/OUTPUT_TERMS_OF_USE.md",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/OUTPUT_TERMS_OF_USE.md",
       "bytes": 13036,
       "sha256": "7ab1c4ef16a8fe88db3ccef813a5e28dec63b1e2d336876e5ae60b6d6b4686b8"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/__init__.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/__init__.py",
       "bytes": 591,
       "sha256": "b9304fc8dbe0e65660e6054865e56e61d668356b7f2cf0646f8eb5f701152714"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/build_data.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/build_data.py",
       "bytes": 1460,
       "sha256": "b319617158a8e44e654fd3f1778511253dc827d2956d912d4b04583bf530093f"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/common/base_config.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/common/base_config.py",
       "bytes": 4795,
       "sha256": "49e6da8b48da6f001d96d2b033674341fce4f3e1788ddc72f5aca57d109b51eb"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/common/folding_input.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/common/folding_input.py",
       "bytes": 58719,
       "sha256": "2afbb447314203ab1f3d2a1b81c70ec500f436299c2dbb38f937254e1d463b1c"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/common/folding_input.py.before_bondorder_20260920",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/common/folding_input.py.before_bondorder_20260920",
       "bytes": 57473,
       "sha256": "994a435247974e81756ab5c4c6e0d15880ce8017cdfa1e78f4894173ce535980"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/common/resources.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/common/resources.py",
       "bytes": 2221,
       "sha256": "f5b80d38aa6130a81f42ff5ec965b0011b53b189039c0971399b2e14c57c7488"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/common/testing/data.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/common/testing/data.py",
       "bytes": 2121,
       "sha256": "4a3947a0efb6d0be9a01c7bfececf4dbab9a35af92e7ebdd707dd1d15b23864b"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/constants/atom_types.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/constants/atom_types.py",
       "bytes": 10673,
       "sha256": "ad944cd9bdb08d15942e3c928c10e9a4ec176e6b4dde5f89fd8bfc4fc58986d5"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/constants/chemical_component_sets.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/constants/chemical_component_sets.py",
       "bytes": 1532,
       "sha256": "a7f6a5e21a794930569ec3a7fc2288296df1d674115c2d5421283c4758139d14"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/constants/chemical_components.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/constants/chemical_components.py",
       "bytes": 6648,
       "sha256": "f676f3cfbb6c6627a6116f91ad44e1d7b0744eb0184bc2bf587826213016d025"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/constants/converters/ccd_pickle_gen.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/constants/converters/ccd_pickle_gen.py",
       "bytes": 1547,
       "sha256": "bfed947df6ae32fd35850816e7e1ef152cea1b0bf2dc7b7559a95a1d923af9f4"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/constants/converters/chemical_component_sets_gen.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/constants/converters/chemical_component_sets_gen.py",
       "bytes": 2491,
       "sha256": "17223c66ba4530a6ab181ef5b021f7c3fb1aa9df926b56af1f3f48350e72adde"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/constants/converters/chemical_component_sets_gen_copy.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/constants/converters/chemical_component_sets_gen_copy.py",
       "bytes": 2491,
       "sha256": "17223c66ba4530a6ab181ef5b021f7c3fb1aa9df926b56af1f3f48350e72adde"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/constants/mmcif_names.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/constants/mmcif_names.py",
       "bytes": 7200,
       "sha256": "3a0e0e8678668fcfb4c15ed27c7cf0abd1ae0701bfe3c8c2b34a7e49d1602f83"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/constants/periodic_table.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/constants/periodic_table.py",
       "bytes": 12970,
       "sha256": "f689edee59e14c6d15559d394bc7fb497e1e068fc9b1d1231f1f0bef841e2b8c"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/constants/residue_names.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/constants/residue_names.py",
       "bytes": 22196,
       "sha256": "005f7ba6ef82615dc3eacda24931b3be17e62d01937708d21e60d31f5a9e6a86"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/constants/side_chains.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/constants/side_chains.py",
       "bytes": 4084,
       "sha256": "2cd0b60c482bd376fd73f7862ab211f6a12082832c0b208867ce43a3754f21be"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/cpp.cc",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/cpp.cc",
       "bytes": 2146,
       "sha256": "df6929f0e4d31575bda5d171847f32ff6492f0beffdd541c2cf3716f69a9bb9b"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/data/cpp/msa_profile_pybind.cc",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/data/cpp/msa_profile_pybind.cc",
       "bytes": 2853,
       "sha256": "ae26a01b643c48f6e8fa31d9087967cacb0199fe6665a77ad45b3069591770dd"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/data/cpp/msa_profile_pybind.h",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/data/cpp/msa_profile_pybind.h",
       "bytes": 860,
       "sha256": "f9f3274ea3513ff0cf690ff25dbf069d74802c2b248b472143fe91c190c38ea5"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/data/featurisation.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/data/featurisation.py",
       "bytes": 4260,
       "sha256": "011857bed81ba12a2d602ef700f489afdf6f552fde416521f84c3a7e0b09f6a0"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/data/msa.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/data/msa.py",
       "bytes": 11575,
       "sha256": "8fee9dd9a13268f88518a33313f9394b7ee7e2b8ffa8e8c10218c35af614a93a"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/data/msa_config.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/data/msa_config.py",
       "bytes": 5044,
       "sha256": "42f9480106527e2fffa2b136dfa92db131c3fea065bc82782cce3a2cf83a37a0"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/data/msa_features.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/data/msa_features.py",
       "bytes": 6595,
       "sha256": "c881a8a4078ce8b9d90936904b04b2bc0719b568baf58847739a5fe3877a3d7e"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/data/msa_identifiers.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/data/msa_identifiers.py",
       "bytes": 2858,
       "sha256": "f07426a94b774456cfae7334da9c3e6a2a6857b088d852700886e2c84eab0cad"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/data/msa_store.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/data/msa_store.py",
       "bytes": 2301,
       "sha256": "00a9c89be90cfa0cff7d469735617b4e6079d3ce078a3d2921d76f1ee6b1b689"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/data/parsers.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/data/parsers.py",
       "bytes": 6281,
       "sha256": "1ff6516fb2a143fcce3a86acb54358def5cccf79695d208ff958d10f8945d084"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/data/pipeline.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/data/pipeline.py",
       "bytes": 21306,
       "sha256": "591a6792b53c4e3858fa5fb51097d06c93739f7865745c4465896c651058c0ba"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/data/structure_stores.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/data/structure_stores.py",
       "bytes": 3396,
       "sha256": "6a2b61ba77b9d2996240beece4b291e45765dffa4b7224ce749e414c649b47ad"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/data/template_realign.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/data/template_realign.py",
       "bytes": 6871,
       "sha256": "68dae0dedddb28a0061e924f55964bef139689d0f8a4632fee17bc492713de0e"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/data/template_store.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/data/template_store.py",
       "bytes": 1727,
       "sha256": "4fe66be9232d3b4439c539b164c5c70da17c11cde0d587332cb71af6b569261f"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/data/templates.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/data/templates.py",
       "bytes": 34755,
       "sha256": "03d7be0ae51805feea19709b39f9d912b22e1b0fd188e3ac2ded6f29635d5c8e"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/data/tools/hmmalign.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/data/tools/hmmalign.py",
       "bytes": 4726,
       "sha256": "e3b148c538570e591c3456ffe3cb17b3140b574d7eb0e99f8c0e8b8a2f5c9214"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/data/tools/hmmbuild.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/data/tools/hmmbuild.py",
       "bytes": 4774,
       "sha256": "db84f4ac4f38d89b39786f4fbe2ae0693c6f17ca92a4c922e95e6634383994cc"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/data/tools/hmmsearch.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/data/tools/hmmsearch.py",
       "bytes": 5180,
       "sha256": "ec356269d2f2cce67da80e131f84817d8f2c9f6b3e1a05179100fc3631b2f987"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/data/tools/jackhmmer.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/data/tools/jackhmmer.py",
       "bytes": 5315,
       "sha256": "388e04d9404324d6d9ea7c04cb8680c7e67f6e6279763534600f0c2d88be2d6a"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/data/tools/msa_tool.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/data/tools/msa_tool.py",
       "bytes": 959,
       "sha256": "89155b85ed9fc1b47ce2d371374d4f3de0b0c7568f9a6870832c95a74e3ed088"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/data/tools/nhmmer.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/data/tools/nhmmer.py",
       "bytes": 6324,
       "sha256": "603afb73d09ccb81281c8518263840a057de3b565a9109619439bb0b59d6775a"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/data/tools/rdkit_utils.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/data/tools/rdkit_utils.py",
       "bytes": 18736,
       "sha256": "4f9a9123635e4458acc1031ebd698c75475d2dce3a2671a89e07a436e09e2562"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/data/tools/subprocess_utils.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/data/tools/subprocess_utils.py",
       "bytes": 3848,
       "sha256": "83906a06f071dfb7101731631a1e2008cd8f2cca4d0367944768b82c42a67330"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/jax/attention/attention.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/jax/attention/attention.py",
       "bytes": 5570,
       "sha256": "bafccd02fbae28611ddc0b6174c0899d19af7b63343d1be31b1378f6b70f780b"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/jax/attention/attention_base.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/jax/attention/attention_base.py",
       "bytes": 12540,
       "sha256": "b4ea700f3e5a3e648f1d2f4a8d2677d1c9eff1e5cca0b0431fcdf7225d1792ef"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/jax/attention/attention_call_arg_specs.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/jax/attention/attention_call_arg_specs.py",
       "bytes": 1872,
       "sha256": "74ce05004d96ea44036c632c6c2d6409ee1718495a977513289b3c8352af52cc"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/jax/attention/flash_attention.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/jax/attention/flash_attention.py",
       "bytes": 20973,
       "sha256": "4bdac6dbbd7860557219bd171c9eae35e60b67d75610d20f83ee280137cfcd61"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/jax/attention/xla_attention.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/jax/attention/xla_attention.py",
       "bytes": 4527,
       "sha256": "baecf2b5d9aeb1c87738bc4f34aff47b3e72bd28e836b6d90d8405d5a2ee2ff3"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/jax/common/array_view.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/jax/common/array_view.py",
       "bytes": 14634,
       "sha256": "d8205f956c980b0335cee29f1521e88c36bd215fe7892f9ca06549bde0b66854"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/jax/common/precision.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/jax/common/precision.py",
       "bytes": 3231,
       "sha256": "f61c288d72b4d559e2b3c7aa0ec02658381bf185ab4c6f6cb0939452fbf26640"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/jax/common/triton_utils.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/jax/common/triton_utils.py",
       "bytes": 3942,
       "sha256": "57727ced8cf2e20c43ad546794336d166c8d2ee0991b6315a2704273e50a0eda"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/jax/gated_linear_unit/block.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/jax/gated_linear_unit/block.py",
       "bytes": 4288,
       "sha256": "eaa7069a9183cb7d5c5f0cedec458aa07a1be56b5b42811c79709195b9a0dedf"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/jax/gated_linear_unit/gated_linear_unit.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/jax/gated_linear_unit/gated_linear_unit.py",
       "bytes": 4354,
       "sha256": "b09decc068ad1801f05316967891a78c7d0ff13ad1c585ad045a772bdb4b058e"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/jax/gated_linear_unit/gated_linear_unit_base.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/jax/gated_linear_unit/gated_linear_unit_base.py",
       "bytes": 4215,
       "sha256": "f76aa722ba2418a307c1e3c5b2d8a7063b2785d1f795e22fe3ea74fc2b8e1ec6"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/jax/gated_linear_unit/matmul_config.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/jax/gated_linear_unit/matmul_config.py",
       "bytes": 2363,
       "sha256": "d3d28a9968ff458be741de4ef79c2fbe1431adf5f568740eb2adb1d017cec4e8"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/jax/gated_linear_unit/matmul_ext.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/jax/gated_linear_unit/matmul_ext.py",
       "bytes": 9249,
       "sha256": "9c7545ff31b29e2a8279302c19baac3bb25dc0e6143def1a3e04f81273a16df9"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/jax/geometry/__init__.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/jax/geometry/__init__.py",
       "bytes": 1099,
       "sha256": "b7b921584b7b3d3dca0b2070bd87d24c902f1e2d6b8c3b3abb70ba32aad9fdaa"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/jax/geometry/rigid_matrix_vector.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/jax/geometry/rigid_matrix_vector.py",
       "bytes": 7673,
       "sha256": "27bd4bf474d1cc8ff393d58fafec97928de964ca435c9fe263098dd53ba28fe9"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/jax/geometry/rotation_matrix.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/jax/geometry/rotation_matrix.py",
       "bytes": 9333,
       "sha256": "0afc7e2a6187e9b210e5c5a98e7881c89a68b5d4a28772a9019b2b718ef3b928"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/jax/geometry/struct_of_array.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/jax/geometry/struct_of_array.py",
       "bytes": 7692,
       "sha256": "96b4bca51fd5eec1e3ffc4690036155dee747c3348ae53eea668383690849503"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/jax/geometry/utils.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/jax/geometry/utils.py",
       "bytes": 4663,
       "sha256": "5eccf637615ff91708aa43350b00299b784519b2518206466f6f8723304677bb"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/jax/geometry/vector.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/jax/geometry/vector.py",
       "bytes": 6776,
       "sha256": "a78e58ea4085d596fcbc7f91e1dbf85390c4ec1983d04289c90436bad2ac9525"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/atom_layout/atom_layout.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/atom_layout/atom_layout.py",
       "bytes": 38423,
       "sha256": "6928b043b3d06b4a17a82903267d27bbf4be437743aaa03edc4230f6c7d651a6"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/components/haiku_modules.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/components/haiku_modules.py",
       "bytes": 10421,
       "sha256": "a1f5a5bea28234514386be83f5167c9ab0093363964ceedf7a6bee6f4c917413"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/components/mapping.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/components/mapping.py",
       "bytes": 8058,
       "sha256": "467597e81510242cfe89356b955db330f927740ea52acfb9addfd6fdd8576105"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/components/utils.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/components/utils.py",
       "bytes": 2497,
       "sha256": "4fbf5d2dc8786a51964e59d928735e8bea09c718f4a9a55f71144071a9da276c"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/confidence_types.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/confidence_types.py",
       "bytes": 9611,
       "sha256": "c46caf203b0d82e172b025e18fc020344a5884d68d07482344c4c22cac799c82"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/confidences.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/confidences.py",
       "bytes": 23555,
       "sha256": "ed29ce028139ae118b9cd9bdd9484fd847b4da9f9d505dc184d006bf5c322170"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/data3.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/data3.py",
       "bytes": 3902,
       "sha256": "d393c7130ca354f61dcfc753c7dce07e9897c6471348b982b34276ece7ce1e4a"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/data_constants.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/data_constants.py",
       "bytes": 1055,
       "sha256": "89d99f3e8489c5ed2d303c15e8138d5750a301033725f084c3efb1fe26a6208f"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/feat_batch.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/feat_batch.py",
       "bytes": 3065,
       "sha256": "73f207a1bfbe47031d652dda5b7fafdba4db20db89fdcb25342544da0acd4718"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/features.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/features.py",
       "bytes": 78873,
       "sha256": "76e696a2737cad1b23e18d3d6aa81b1b2af689f7de7705bd9f3ac84772210798"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/features.py.before_bondorder_stage2b_20260920",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/features.py.before_bondorder_stage2b_20260920",
       "bytes": 78102,
       "sha256": "9930512818e2ac57811bf7aebc8f486c7f33f04eec1bc942af4eb4b68c18501b"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/merging_features.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/merging_features.py",
       "bytes": 3302,
       "sha256": "97986ba0c7fe118dabaebb7e92ab78ec079c81d404b0e0b92db1f3ab663a392c"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/mkdssp_pybind.cc",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/mkdssp_pybind.cc",
       "bytes": 2264,
       "sha256": "052b494c91eb949655a6cc950cfaa7082449b0daecc5b91c91f40c88ffe5faee"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/mkdssp_pybind.h",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/mkdssp_pybind.h",
       "bytes": 825,
       "sha256": "7e11ac77b74145dc9c72e1e8747be9d8dcedf31fa850d28bc92247f541812054"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/mmcif_metadata.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/mmcif_metadata.py",
       "bytes": 9006,
       "sha256": "eea69927709c4d4ce1cee65086e4be528c70b451d4864c3827c043251d877ab2"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/model.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/model.py",
       "bytes": 18280,
       "sha256": "164a2d6550c5eaaab2a0c44e7060d550d4b9b9f0943cc47a149d1668895bcc87"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/model_config.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/model_config.py",
       "bytes": 1266,
       "sha256": "8a9462750f9ac664b12d4fdccb84409c067069d2da14e563b9ef59a373e3aa0f"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/msa_pairing.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/msa_pairing.py",
       "bytes": 12496,
       "sha256": "35b334d4bffe6d0463c3d5569bd6727eb5d8b5738c526f4b8dc78e9ff091ac47"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/network/atom_cross_attention.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/network/atom_cross_attention.py",
       "bytes": 14992,
       "sha256": "0d0330e00d7f11c6e15adb785a7807c992860447d59d281efcf2bb12b0661fbb"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/network/confidence_head.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/network/confidence_head.py",
       "bytes": 10964,
       "sha256": "1368027986f851b67717df0bc842f107d28ed09503eda49f6df6bbff403492ae"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/network/diffusion_head.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/network/diffusion_head.py",
       "bytes": 21935,
       "sha256": "ad85f3e31b1775661828dfd51ae12c6e3f047b00371638b66abe9cdeb45490e6"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/network/diffusion_transformer.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/network/diffusion_transformer.py",
       "bytes": 13170,
       "sha256": "bb700a0c79bbdca1d8059124c6cd908f7109f436d1c64cfb33ebcaa8f4bb92c3"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/network/distogram_head.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/network/distogram_head.py",
       "bytes": 2575,
       "sha256": "e58bc3fe3ed4df5b209ff59155960c9036f03da9f7f3dc7f65127c3c97ad4b2c"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/network/evoformer.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/network/evoformer.py",
       "bytes": 11539,
       "sha256": "960874bbc40a373743776a883cbbbfdcf8a51300bcd22a5548014279d23ba223"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/network/featurization.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/network/featurization.py",
       "bytes": 8486,
       "sha256": "689a3df9d2b8e43f4a33f2e12f6fadf18895883e71a60a1b48ca53dd3d715dee"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/network/modules.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/network/modules.py",
       "bytes": 18711,
       "sha256": "716a7db62dae80104bce98a7aeaccf8bfd8b8b2a456e84091f02d4e1c5462b38"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/network/noise_level_embeddings.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/network/noise_level_embeddings.py",
       "bytes": 8372,
       "sha256": "9723823f40ce567d4fce4f9699fc194588eb15540655177bf753b685a5d5a158"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/network/template_modules.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/network/template_modules.py",
       "bytes": 11624,
       "sha256": "8d88b4b4acd2729f32b73a28f026d7e44a09488729ceabb3cc6b0d7cce5ba0e0"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/params.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/params.py",
       "bytes": 6786,
       "sha256": "d82d0a6ec5173960301e3f1dc73cd7a35f21bf12fb3b4eb68126143854a3c1f4"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/pipeline/inter_chain_bonds.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/pipeline/inter_chain_bonds.py",
       "bytes": 12254,
       "sha256": "76cdae38c87dd666ad4cd08d6e84fdb1d194f0090656123fb8facab5a4414dca"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/pipeline/pipeline.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/pipeline/pipeline.py",
       "bytes": 22858,
       "sha256": "800585b8d7d44cbb2026490c5e4427543c20b07b58740394b7696b1b7c1d4aae"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/pipeline/pipeline.py.before_bondorder_stage2_20260920",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/pipeline/pipeline.py.before_bondorder_stage2_20260920",
       "bytes": 20602,
       "sha256": "1b3d00818e6b5926862085a50f02c85bd595d78c6097341d110a482b772d017f"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/pipeline/structure_cleaning.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/pipeline/structure_cleaning.py",
       "bytes": 13382,
       "sha256": "3c69d766bc2e22b873c38f759251d9e2c8ec1ef6e52c8299e9924292678051ec"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/post_processing.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/post_processing.py",
       "bytes": 4424,
       "sha256": "aff8b433dfd648d243e0bd128ba2e543c4afa92c0059636998d76cba6d2a98c4"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/protein_data_processing.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/protein_data_processing.py",
       "bytes": 4672,
       "sha256": "9baca3aded769f48d71437ef799a6aa10c5aed1b005eb713e4e6324e0abb8417"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/scoring/alignment.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/scoring/alignment.py",
       "bytes": 4743,
       "sha256": "f11b9a557b9a226973d80f6c7282c01de05e1e0d9746558b09735a27fc2ccd46"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/scoring/chirality.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/scoring/chirality.py",
       "bytes": 6720,
       "sha256": "582cc842d42f3dfefa5c43dd0e8ddda744e41e6fdcba99c6bfc049740f5d7027"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/scoring/covalent_bond_cleaning.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/scoring/covalent_bond_cleaning.py",
       "bytes": 9570,
       "sha256": "88689dfa1b0ff55f37f7ce03f345a3075ac302d4cf406f6468b48ece02938728"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/model/scoring/scoring.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/model/scoring/scoring.py",
       "bytes": 2120,
       "sha256": "ae9d517fcae1853a7d3958cae94520fbf465b43b1c3ce47e84d9641d2112fe5b"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/parsers/cpp/cif_dict.pyi",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/parsers/cpp/cif_dict.pyi",
       "bytes": 4715,
       "sha256": "f2a6470680a9f7f13ea8d1b966c7983db9de188c4a0644e580e5bcf995fdbb98"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/parsers/cpp/cif_dict_lib.cc",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/parsers/cpp/cif_dict_lib.cc",
       "bytes": 26214,
       "sha256": "b86dd07bbe358c98691a98d33b50fd9f0f3308c27d4403a0a7d92e1346a078dd"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/parsers/cpp/cif_dict_lib.h",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/parsers/cpp/cif_dict_lib.h",
       "bytes": 5493,
       "sha256": "a13929268c20250638a381ca1414c019d02a71917ea616c194c8bf0e54ccd508"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/parsers/cpp/cif_dict_pybind.cc",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/parsers/cpp/cif_dict_pybind.cc",
       "bytes": 23797,
       "sha256": "180293ba6dced726ea55e6c3199bec78b7a8de453af79bfbcfa23013e44b09ee"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/parsers/cpp/cif_dict_pybind.h",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/parsers/cpp/cif_dict_pybind.h",
       "bytes": 857,
       "sha256": "42a60c95559d730008c7dc705709ca70b494358783ec69c82be6d0f2403cb983"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/parsers/cpp/fasta_iterator.pyi",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/parsers/cpp/fasta_iterator.pyi",
       "bytes": 1047,
       "sha256": "48bbecc8cccf5d3429cd395421ccd6cf1d714281acfd3460c4313e963466fb45"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/parsers/cpp/fasta_iterator_lib.cc",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/parsers/cpp/fasta_iterator_lib.cc",
       "bytes": 4253,
       "sha256": "10f1c4301125045d01cab447f2da5ae925143552ad240aa7977b9437c8374bbf"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/parsers/cpp/fasta_iterator_lib.h",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/parsers/cpp/fasta_iterator_lib.h",
       "bytes": 3622,
       "sha256": "9e3fbd384bcb00262b222f282403879f3a303217026829cff9dd3de4cc5ebdfe"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/parsers/cpp/fasta_iterator_pybind.cc",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/parsers/cpp/fasta_iterator_pybind.cc",
       "bytes": 4262,
       "sha256": "0ae50230914610e1545da9f3251a7b8aae3bcddd2b71e55f179d13fe4bdf2211"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/parsers/cpp/fasta_iterator_pybind.h",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/parsers/cpp/fasta_iterator_pybind.h",
       "bytes": 881,
       "sha256": "a1efd214974e9f24bd9007a943df5a55b36c26cbd82d38b11964f4e6d633e05c"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/parsers/cpp/msa_conversion.pyi",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/parsers/cpp/msa_conversion.pyi",
       "bytes": 919,
       "sha256": "8ff98a531fa3e6659db97ac10041a9076e07eb81dcb3bd0d4c66f3ff5585163d"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/parsers/cpp/msa_conversion_pybind.cc",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/parsers/cpp/msa_conversion_pybind.cc",
       "bytes": 5452,
       "sha256": "11b9dd623468844f32af1dff1dd8131d1303069edd6fffd12183771949d7728d"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/parsers/cpp/msa_conversion_pybind.h",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/parsers/cpp/msa_conversion_pybind.h",
       "bytes": 881,
       "sha256": "7a7f6698bd744eb91d1f588ff93d2ef37630641945acac1819e87cec333a2852"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/scripts/copy_to_ssd.sh",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/scripts/copy_to_ssd.sh",
       "bytes": 1837,
       "sha256": "e1c043176542e161c453d90abfe240a6c2dae32e0dfd8ed83073f1802006e786"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/scripts/gcp_mount_ssd.sh",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/scripts/gcp_mount_ssd.sh",
       "bytes": 1535,
       "sha256": "10594edcd1cca9e31b934021a07fc9f5aee7b9d90f63551843ca7cb74d620b64"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/__init__.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/__init__.py",
       "bytes": 2578,
       "sha256": "a6ac3c51ae2994775cdd19ed89f7bd11cb50b26a4fc376860710d651823564b3"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/bioassemblies.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/bioassemblies.py",
       "bytes": 13208,
       "sha256": "68758e15d1dd3eedac70db52394fe89abbc987cec369705e5ad5b07179cd5a4e"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/bonds.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/bonds.py",
       "bytes": 9715,
       "sha256": "e2ebb1da38c71a48fac7acac85cf367dc0e5983112bc66fd44d4c88c2255cb1d"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/chemical_components.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/chemical_components.py",
       "bytes": 10003,
       "sha256": "04c4f9a35594b993c6fb79f290eb84f04dd44bbe415e93571b1a426b02bd0c4e"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/aggregation.pyi",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/aggregation.pyi",
       "bytes": 644,
       "sha256": "b520ceb030c92603847b914da047c54b28887009d70c0ad415ea406afdc9d0e1"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/aggregation_pybind.cc",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/aggregation_pybind.cc",
       "bytes": 1677,
       "sha256": "c51f18d34b3b5c1e4ba94c76b7ac954233304ec1dc429c738b521ffa3156fb7f"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/aggregation_pybind.h",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/aggregation_pybind.h",
       "bytes": 876,
       "sha256": "30a05b501d735e25b082b6e30d050fd83bf4e17d0c3e62560601dd2cec57e286"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/membership.pyi",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/membership.pyi",
       "bytes": 672,
       "sha256": "7dd6f82403437ad7c507ab7d9ecc5f39c337349d4f7e9aee5a22c03ae259837c"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/membership_pybind.cc",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/membership_pybind.cc",
       "bytes": 2720,
       "sha256": "2d1d6dae1fb0b6e1dcfbd8775590408a6a6bfdaae7be96afebdd5731a4f44d13"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/membership_pybind.h",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/membership_pybind.h",
       "bytes": 872,
       "sha256": "b2fdc5079258f8d7f7dcc40831e42e11915f0482a3d81e873ca7a683921bc3bf"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_altlocs.cc",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_altlocs.cc",
       "bytes": 9832,
       "sha256": "2a053fda7a8fdab90d6899cd205384544fded7988621d601680531e710d03762"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_altlocs.h",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_altlocs.h",
       "bytes": 2080,
       "sha256": "24475dc7ae1b2872b59f18b1a378c1659d93dbc339f41f3692fd4115bbba1e86"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_atom_site.pyi",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_atom_site.pyi",
       "bytes": 829,
       "sha256": "6a8ee07f83f82af577b8a4faa52393dd1ec37eb5619ff9196f30b00f865b28b5"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_atom_site_pybind.cc",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_atom_site_pybind.cc",
       "bytes": 3224,
       "sha256": "b3e655e8fabcee324fc6acfffdd9bba5985d13046334adc88a57e5d76f214f3b"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_atom_site_pybind.h",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_atom_site_pybind.h",
       "bytes": 890,
       "sha256": "27eee21132c204ced41d01159425ff019bef7fba7493b5a3ee067acec2381762"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_layout.h",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_layout.h",
       "bytes": 5821,
       "sha256": "67b5c06c794018996fc927ce239afa95a92085abdc2bad18e757cd629999dfe2"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_layout.pyi",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_layout.pyi",
       "bytes": 1140,
       "sha256": "314c5858f8278e2462aebc1fb471d7bf04e9cb4e756c489b3d20542a844aa105"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_layout_lib.cc",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_layout_lib.cc",
       "bytes": 8646,
       "sha256": "62f5f83efcb6d8b3d76a316c5ceb6fcaeb9f69d751308e98160e57d15a31bad5"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_layout_pybind.cc",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_layout_pybind.cc",
       "bytes": 2149,
       "sha256": "d6c666aa2fe34300c555eddeeec6477a8155ca01188180108392f9f4a74fb051"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_layout_pybind.h",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_layout_pybind.h",
       "bytes": 879,
       "sha256": "ed86755c7d0fcfdea7e177eef143e96da737c98a19f83c4011054b8ba7cd96c0"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_struct_conn.h",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_struct_conn.h",
       "bytes": 1404,
       "sha256": "03fa652dbc5ae457fd7d35339f00e1b703574dceee4abc1eb8df9c8a3727b110"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_struct_conn.pyi",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_struct_conn.pyi",
       "bytes": 668,
       "sha256": "12dbf1e2eab2325e2501e25ac64fe4510b58a0de2069bfdb20f60a599b4e2698"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_struct_conn_lib.cc",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_struct_conn_lib.cc",
       "bytes": 15104,
       "sha256": "b811f2b54bf2357c88fcb8cf06ed0e116c8955ebb8e4de24befb489b619d7edb"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_struct_conn_pybind.cc",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_struct_conn_pybind.cc",
       "bytes": 2819,
       "sha256": "1f5c517dc1a36270e880ce31fd7a1c3fdb9ed54bd2eea216a8fa33ef04d30f02"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_struct_conn_pybind.h",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_struct_conn_pybind.h",
       "bytes": 898,
       "sha256": "e801d20a2b6d2763f1548d22d1aa0a6f71b31fb8184f55897ff2f6524662f7ff"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_utils.pyi",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_utils.pyi",
       "bytes": 2183,
       "sha256": "3890be8427873049bfaf9a3515155f058af27208b2c14f87f738a7975be116f4"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_utils_pybind.cc",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_utils_pybind.cc",
       "bytes": 30110,
       "sha256": "a0c031f0fdd1367dd7a5c77fe9799b3841236210894eaa318086e038e00554a7"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_utils_pybind.h",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/mmcif_utils_pybind.h",
       "bytes": 875,
       "sha256": "668f1d3167ff28ca60116a495276b61ba23acf4f5619bf27d72834068065ea94"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/string_array.pyi",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/string_array.pyi",
       "bytes": 1276,
       "sha256": "38bb1539d7ebb8ec36d2ec3689aaf73fcc41c27c639a69443075922dfa37d88f"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/string_array_pybind.cc",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/string_array_pybind.cc",
       "bytes": 11240,
       "sha256": "d8c372ff8ba08c2db985f9c861eae9c87ab2e3b184eac98bcce9468ba6840ab3"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/string_array_pybind.h",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/cpp/string_array_pybind.h",
       "bytes": 879,
       "sha256": "8470036a03cb9db3012a160eea5c6938812ee50a6c26a9e859925fab11445cdf"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/mmcif.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/mmcif.py",
       "bytes": 11012,
       "sha256": "199ec90343af59ba2585f30eb32c57bdf9e2020cce380acca98b1dec412edf55"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/parsing.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/parsing.py",
       "bytes": 73148,
       "sha256": "85b288423f81aba5830ff4e37b6a42bf7750e89a559f104f4155ec703e7ce773"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/sterics.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/sterics.py",
       "bytes": 5047,
       "sha256": "389b0849375ed11e10cf729757853226d21283e310d69feead26b0b07cc06a05"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/structure.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/structure.py",
       "bytes": 124319,
       "sha256": "2eccd2b9d1e99077eda8e125312ab920e9944343b0437c14494eee9ebcbe4f5d"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/structure_tables.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/structure_tables.py",
       "bytes": 31953,
       "sha256": "ff38c2fdbd8af371c84aa79c7efac762efdabf91a0445635dc916c45a6d5c3cb"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/table.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/table.py",
       "bytes": 19861,
       "sha256": "92b0df054e854abbf4068939f891eed805dbacc8629a535c0bed22a31252843b"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/structure/test_utils.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/structure/test_utils.py",
       "bytes": 6885,
       "sha256": "92d0874c2617890b54d44564c93601028bec032872e7c090b71249b3b70911d0"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/test_data/featurised_example.json",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/test_data/featurised_example.json",
       "bytes": 5987,
       "sha256": "0f5c5db911b12bfa40e88ed515668134d3320f3beb25a904006d7c91d68c9513"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/test_data/miniature_databases/bfd-first_non_consensus_sequences__subsampled_1000.fasta",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/test_data/miniature_databases/bfd-first_non_consensus_sequences__subsampled_1000.fasta",
       "bytes": 276767,
       "sha256": "8c3bb1c414787520084ef057df7a078ce3d69f7b32463d4d518c8ff7f2f2fab4"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/test_data/miniature_databases/mgy_clusters__subsampled_1000.fa",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/test_data/miniature_databases/mgy_clusters__subsampled_1000.fa",
       "bytes": 203524,
       "sha256": "1abee67e8a37eec8e9e13e1bd1f0c31dd4269c7f76828223c9a7da2b1e89e1cc"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/test_data/miniature_databases/nt_rna_2023_02_23_clust_seq_id_90_cov_80_rep_seq__subsampled_1000.fasta",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/test_data/miniature_databases/nt_rna_2023_02_23_clust_seq_id_90_cov_80_rep_seq__subsampled_1000.fasta",
       "bytes": 2257928,
       "sha256": "4a73155bf445016a1131e86fff9fd85641f4db37901862bad59ff8a7b04db9a9"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/test_data/miniature_databases/pdb_mmcif/5y2e.cif",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/test_data/miniature_databases/pdb_mmcif/5y2e.cif",
       "bytes": 31773,
       "sha256": "afe9c35e4ffed6440905a20c6def4a85442e628963c28cf8897544c1a01d810c"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/test_data/miniature_databases/pdb_mmcif/6s61.cif",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/test_data/miniature_databases/pdb_mmcif/6s61.cif",
       "bytes": 234071,
       "sha256": "2f830ea4f52fab483a2e322354ce03e8a3ee7a1b92479a6cb56156fcde2a75b8"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/test_data/miniature_databases/pdb_mmcif/6ydw.cif",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/test_data/miniature_databases/pdb_mmcif/6ydw.cif",
       "bytes": 159762,
       "sha256": "f9f85be422cf69ad049c576c0ffd3f7c43c2b3e34599db62ce13c5b0e1d9ae3f"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/test_data/miniature_databases/pdb_mmcif/7rye.cif",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/test_data/miniature_databases/pdb_mmcif/7rye.cif",
       "bytes": 51839,
       "sha256": "73cba79b3b25f10ece6dc6e2675683fbba5c2190790466e36cd5e4b7739f75c8"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/test_data/miniature_databases/pdb_seqres_2022_09_28__subsampled_1000.fasta",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/test_data/miniature_databases/pdb_seqres_2022_09_28__subsampled_1000.fasta",
       "bytes": 330183,
       "sha256": "3281733de09e385e4d6babb559faedce69eb336e0b40d6c46841bff44487de12"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/test_data/miniature_databases/rfam_14_4_clustered_rep_seq__subsampled_1000.fasta",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/test_data/miniature_databases/rfam_14_4_clustered_rep_seq__subsampled_1000.fasta",
       "bytes": 490761,
       "sha256": "67908b2a3253dfe063405f47a653c9d08e88898506b574228ea4f9b36ebe82f1"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/test_data/miniature_databases/rnacentral_active_seq_id_90_cov_80_linclust__subsampled_1000.fasta",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/test_data/miniature_databases/rnacentral_active_seq_id_90_cov_80_linclust__subsampled_1000.fasta",
       "bytes": 1050750,
       "sha256": "5b04b1ded6c81f5c63d91b40f4a7b2678979544ce02aa232bbb444bf67b461ba"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/test_data/miniature_databases/uniprot_all__subsampled_1000.fasta",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/test_data/miniature_databases/uniprot_all__subsampled_1000.fasta",
       "bytes": 468204,
       "sha256": "d1591fdb56975a55d07f348ed23d572b2dca0dff5679451764394ce6765f02c4"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/test_data/miniature_databases/uniref90__subsampled_1000.fasta",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/test_data/miniature_databases/uniref90__subsampled_1000.fasta",
       "bytes": 462158,
       "sha256": "70c1b3aae8e783765f0121bd6ea1c73d07409ea9e8ee92489e400edf2d4121dc"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/test_data/model_config.json",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/test_data/model_config.json",
       "bytes": 5426,
       "sha256": "23dec8d4d301067a157b59d0ba7ad371cee61f65de873db41720c2cd2aa379da"
     },
     {
-      "path": "upstream/StapledFold-v0.1.0/src/alphafold3/src/alphafold3/version.py",
+      "path": "upstream/StapleFold-v0.1.0/src/alphafold3/src/alphafold3/version.py",
       "bytes": 604,
       "sha256": "f2885ac26b7c86d1d43a7d7b45d55bef0642369216cfa574f494eaad2e523118"
     },
@@ -2077,6 +2092,11 @@
       "path": "validation/publication_checks_dev1.json",
       "bytes": 4103,
       "sha256": "2c4c4bb7bc0e8f96ab89c8cd1ab6262a5f60447b720a3dd75e616c95cadb27b4"
+    },
+    {
+      "path": "validation/publication_checks_dev2.json",
+      "bytes": 4478,
+      "sha256": "4944cc509d32dbdc4ec0707f42b8cf2d91cb694bc7032ea0663a35c3caa1f30c"
     }
   ]
 }

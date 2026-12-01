@@ -22,6 +22,6 @@ tar -czf "$RECHECK/evidence.tar.gz" \
     -C "$RUN" runtime.json pip_freeze.txt nvidia_smi.txt \
     work/input.json work/reference.json work/guidance.npz work/feature_summary.json \
     -C "$RECHECK" output_validation.json checker_commit.txt validate_outputs.py
-echo 'STAPLEDFOLD_RECOVERY_VALIDATION_PASS' | tee "$RECHECK/COMPLETE.txt"
+echo 'STAPLEFOLD_RECOVERY_VALIDATION_PASS' | tee "$RECHECK/COMPLETE.txt"
 echo "EVIDENCE_ARCHIVE=$RECHECK/evidence.tar.gz"
 sha256sum "$RECHECK/evidence.tar.gz"

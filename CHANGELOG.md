@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.2.0.dev2 — 2026-12-01
+
+Use the correct StapleFold name in current source paths and deployment interfaces.
+
+- Rename the historical implementation directory to `upstream/StapleFold-v0.1.0`
+  and its `scripts/run_staplefold_inference.sh` launcher; update current references.
+- Use `STAPLEFOLD_PYTHON` in legacy launchers, with the previous environment
+  variable as a fallback. The unified entry point still uses `runtime.af3_python`.
+- Write `STAPLEFOLD_*` success markers in newly generated reports and logs;
+  preserve the original spelling and bytes of historical evidence.
+- Correct nested software names and citation links, and direct installation
+  readers to the current root guide rather than the historical repository.
+- Document external path updates, source-hash resume behavior and historical
+  provenance in `docs/NAMING_MIGRATION.md` and `NAMING_MIGRATION.json`.
+
+This is a naming and interface migration, with no new GPU/MD experiment or
+predictive-accuracy claim. Old directory/script names are not retained as aliases;
+existing external commands and runtime paths must be updated for new runs.
+
 ## 0.2.0.dev1 — 2026-12-01
 
 Runtime compatibility and explicit template controls for the unified workflow.
@@ -49,5 +68,7 @@ the combined package on an entirely clean server has not been validated. The
 and integrity success do not mean full chemical validity. Automatic receptor
 database searches and universal noncanonical chemistry are not validated here.
 
-The frozen `upstream/StapledFold-v0.1.0/` tree is historical modified AF3 code,
-not the unified workflow's current version or a new joint-training checkpoint.
+The historical modified AF3 tree, now located at `upstream/StapleFold-v0.1.0/`,
+is not the unified workflow's current version or a new joint-training checkpoint.
+The `0.2.0.dev2` naming migration is recorded separately from this historical
+release; the original source inventory and validation reports are retained.

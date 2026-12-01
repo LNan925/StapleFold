@@ -15,4 +15,4 @@
 
 原始坐标没有修复或替换。逐结构值见 [9GF9_summary.csv](9GF9_summary.csv)，逐键粗筛见 [9GF9_RAW_CHEMISTRY_AUDIT.json](9GF9_RAW_CHEMISTRY_AUDIT.json)，归档核验见 [9GF9_FINAL_VERIFICATION.json](9GF9_FINAL_VERIFICATION.json)。附件中 126 个文件哈希已核对。
 
-预测输出适用 [AlphaFold 3 输出使用条款](../upstream/StapledFold-v0.1.0/src/alphafold3/OUTPUT_TERMS_OF_USE.md)及相应模型参数条款。不得把这些结果描述为已完成广泛准确性、能量或活性验证。
+预测输出适用 [AlphaFold 3 输出使用条款](../upstream/StapleFold-v0.1.0/src/alphafold3/OUTPUT_TERMS_OF_USE.md)及相应模型参数条款。不得把这些结果描述为已完成广泛准确性、能量或活性验证。
