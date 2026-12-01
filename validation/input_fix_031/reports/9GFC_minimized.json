@@ -1,0 +1,102 @@
+{
+  "status": "PASS",
+  "prmtop": "/workspace/staplefold_protocol_v1_regression_20261201/runs/9GFC/template/attempt_001/build/pep_vac.prmtop",
+  "prmtop_sha256": "abc275f1f30ecafb01516e5589b7466709d085dfea865b9a5c8d93945c5657dd",
+  "coordinates": "/workspace/staplefold_protocol_v1_regression_20261201/runs/9GFC/template/attempt_001/minimized_coordinates.npy",
+  "coordinates_sha256": "a8d2b7c358e42f54f080e82d8eb83b9ca88026e019beca1f7f136ef5ddf842f4",
+  "checks": {
+    "heavy_atoms": {
+      "expected": 112,
+      "actual": 112,
+      "missing": [],
+      "extra": [],
+      "duplicate": []
+    },
+    "heavy_graph": {
+      "expected_bonds": 117,
+      "actual_bonds": 117,
+      "missing": [],
+      "extra": [],
+      "unmapped": [],
+      "bond_order_note": "Amber prmtop does not preserve chemical bond order; expected order comes from registered graph and must be reconciled with preparation provenance"
+    },
+    "elements_mismatched": [],
+    "charge": {
+      "expected": 0,
+      "actual": -2.004357297691328e-06,
+      "residual": -2.004357297691328e-06
+    },
+    "physical_parameters": {
+      "bonds": 226,
+      "angles": 406,
+      "dihedrals": 974,
+      "bad_bonds": [],
+      "bad_angles": [],
+      "bad_dihedrals": [],
+      "bad_atoms": [],
+      "zero_torsion_note": "Zero Fourier terms may be legitimate ff14SB terms; missing and nonfinite terms are rejected"
+    },
+    "hydrogen_protonation_mismatches": [],
+    "chirality_mismatches": [],
+    "staple": {
+      "endpoints": [
+        [
+          5,
+          "CE"
+        ],
+        [
+          9,
+          "NH1"
+        ]
+      ],
+      "expected_order": 1,
+      "distance_A": 1.477968712243886,
+      "force_constant": 337.0,
+      "equilibrium_A": 1.463,
+      "central_proper_torsions": 6,
+      "nonzero_central_terms": 0
+    },
+    "geometry": {
+      "heavy_bond_max_deviation_A": 0.032394770045339305,
+      "coordinates_finite": true
+    },
+    "ff14SB_standard_residue_preservation": {
+      "expected_standard_residues": 12,
+      "standard_residues": 12,
+      "library_names": {
+        "1": "ACE",
+        "2": "THR",
+        "3": "SER",
+        "4": "PHE",
+        "6": "GLU",
+        "7": "TYR",
+        "8": "TRP",
+        "10": "LEU",
+        "11": "LEU",
+        "12": "SER",
+        "13": "PRO",
+        "14": "NHE"
+      },
+      "tested": {
+        "library_atoms": 177,
+        "atom_LJ": 177,
+        "bonds": 179,
+        "angles": 314,
+        "proper_dihedral_groups": 459,
+        "improper_dihedrals": 40
+      },
+      "changes": []
+    }
+  },
+  "errors": [],
+  "warnings": [],
+  "stereo_reference_sha256": "807cde2132d884dd101e05176ce642498d78cef2beb8dab0c2fd9d43b079e856",
+  "validator_source_files": {
+    "/workspace/StapleFold/releases/0.3.0-dev1-20261201/src/staplefold/backends/strict_validation.py": "3a69195db8146af1adfcf4ae9c4fc372b40bcf71be3415803ef60796bb640935",
+    "/workspace/StapleFold/releases/0.3.0-dev1-20261201/src/staplefold/template_protocol.py": "8a6f37b72d0bbc0aba2643ca3d51aad7d137dd226b5eb66157ab138d91e7ae19",
+    "/workspace/StapleFold/releases/0.3.0-dev1-20261201/src/staplefold/chemistry.py": "ccd2b0c9524b255ffe618f5b94ee03f93f3b2f2b2d1541d6f20971c698cdf428",
+    "/workspace/StapleFold/releases/0.3.0-dev1-20261201/src/staplefold/residue_contract.py": "43e4f7eee76e7ef08b8b434c54c458e167a1222915a26a38f37ef4500c86324b",
+    "/workspace/StapleFold/releases/0.3.0-dev1-20261201/src/staplefold/stereo_contract.py": "25e697c5b463dbfbad92acf9c752bdd6746fd52f4b1fc25e2029ae7d66cad4eb",
+    "/workspace/StapleFold/releases/0.3.0-dev1-20261201/src/staplefold/stereo_geometry.py": "1830884a37eb49a6185a1c1f01999edb49e517c6223184fedbd141dd5a30002e"
+  }
+}

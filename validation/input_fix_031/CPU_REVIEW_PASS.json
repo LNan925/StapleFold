@@ -1,0 +1,248 @@
+{
+  "status": "PASS",
+  "captured_utc": "2026-12-01T15:17:05.438029+00:00",
+  "candidate_release": "/workspace/StapleFold/releases/0.3.0-dev1-20261201",
+  "candidate_manifest_sha256": "976864a547d52a2bc38a36852b3221580eadf7b73f257145f034bcc48b11e6f7",
+  "original_artifacts_unchanged": true,
+  "original_artifact_sha256": {
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/2LDA_cis_Z/template/attempt_001/build/pep_vac.prmtop": "9bc54a237fd6b026981b3ef39a04fd81fb58808a771915de0ed11c385e61bbb7",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/2LDA_cis_Z/template/attempt_001/build/pep_vac.inpcrd": "1a1bd79f131645f7fa90f6800991d720025841e73d7eaaf056f0a922e250cd0b",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/2LDA_cis_Z/template/attempt_001/minimized_coordinates.npy": "515cfce7847c1146313e9943f20a3eefeb5724cd998dc82e504cc3de909dd233",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/2LDA_cis_Z/template/attempt_001/selected_coordinates.npy": "2f8f8cfad054ae96ab0f002034b1b30f312a025006ac0c71b8b0247cfb63ccbd",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/2LDA_cis_Z/template/attempt_001/last_coordinates.npy": "40c5776a7bf6e526b2526c183cb3483f75fe8c1334c2c48505b02516dab965eb",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/2LDA_cis_Z/template/attempt_001/strict_manifest.json": "659ce1ff409f5541667732ece90ecca4dada3b329cd4c99b890ecf752f4df8f9",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/2MYL_cis_Z/template/attempt_001/build/pep_vac.prmtop": "86a60d24ddcbd09f5bbe6d99cc3a29db7d88ed3c304cbeaab1f20d5fd6447f50",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/2MYL_cis_Z/template/attempt_001/build/pep_vac.inpcrd": "46d7d9fc608b57b56d1c14bffd7ad8b04e01ffabdc9b663c984d89912a5f32c2",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/2MYL_cis_Z/template/attempt_001/minimized_coordinates.npy": "429f9e380c9cf29c76b26ba64e19b292edf7f756a3e35e3f81a237fc9b1f6e95",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/2MYL_cis_Z/template/attempt_001/selected_coordinates.npy": "3381a4ce55f77c6021634ee99772fe226a792591147647d576aca1b9db36da08",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/2MYL_cis_Z/template/attempt_001/last_coordinates.npy": "5f005f1d706e77da558b3e3333f89bba28ca98cfca3f5a9a2ae4ccff59160e8f",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/2MYL_cis_Z/template/attempt_001/strict_manifest.json": "94a0dc948e06555d2d6ceaf97eff730e3ab1d428cf1e246bd62f5031df3a02da",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/9FL8/template/attempt_001/build/pep_vac.prmtop": "438d6417e8dd69bd83c8e17be61f787ae8ca487f50d4b63c45a5623c984e1130",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/9FL8/template/attempt_001/build/pep_vac.inpcrd": "3d468808e7b00de30974b84cbf2d18501f7541d58b31b7e697085beeedbf4a61",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/9FL8/template/attempt_001/minimized_coordinates.npy": "4e0ed6b27f3fc38e6682997b964d48302980f37db6b74d66271b6740275e5de9",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/9FL8/template/attempt_001/selected_coordinates.npy": "651c529db686322ec2cb436681ff600ff6224041e7501d71cd7fd295b1cfcbac",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/9FL8/template/attempt_001/last_coordinates.npy": "f38f645c4a069d44e8600c79fb2f8637c07e13bfa0b20b6bef44ba64a23a2a23",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/9FL8/template/attempt_001/strict_manifest.json": "d07cdc191566317479ce8ebd5df146b99ab4f61b2e7366fd29bb365795823453",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/9GF9/template/attempt_001/build/pep_vac.prmtop": "f9f27e75874fdae74ca4fb10a90b5d884f04af5318081570157cc04f49145ce1",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/9GF9/template/attempt_001/build/pep_vac.inpcrd": "d7458b8bb02b98b50d326ede18b181dd8820c91a61fca4c5480c33ca27cfa18a",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/9GF9/template/attempt_001/minimized_coordinates.npy": "f9f26504e6aecf6cfcc1ad0e0154103701146e7106cf42f43be787fd0c771686",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/9GF9/template/attempt_001/selected_coordinates.npy": "a705393d82e80307fd96081d2bf9a57d4a2ceb0eca8692c56f5e1ebd6d3fc027",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/9GF9/template/attempt_001/last_coordinates.npy": "235a24cf3a083173adabb0b4e101c08139514f6d50eae9b366d2c2880b58e8da",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/9GF9/template/attempt_001/strict_manifest.json": "f17484f0b8bd4b2167f8b14d4bb374db29ec4faa424dd4b11320d7a497bc5ee8",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/9GFC/template/attempt_001/build/pep_vac.prmtop": "abc275f1f30ecafb01516e5589b7466709d085dfea865b9a5c8d93945c5657dd",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/9GFC/template/attempt_001/build/pep_vac.inpcrd": "6c5822767c4ef8ef30afa24dcbde6a29aa76004fe22255373db5763c73c3eed4",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/9GFC/template/attempt_001/minimized_coordinates.npy": "a8d2b7c358e42f54f080e82d8eb83b9ca88026e019beca1f7f136ef5ddf842f4",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/9GFC/template/attempt_001/selected_coordinates.npy": "0b42e410d01140e12e4bb34a9ea4de8571b757ae8a0ec76a429042d93cac613d",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/9GFC/template/attempt_001/last_coordinates.npy": "16f76992ebd2be1be2215db9cce02ad8c69dad97f62d2a16d02586bab974fde4",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/9GFC/template/attempt_001/strict_manifest.json": "6881a3c64a19cfc65c25a2113fd10e9bbe9ef48b8b0d00e2c7507d679a944ace"
+  },
+  "no_gpu_or_md_run": true,
+  "audits": [
+    {
+      "case": "2LDA_cis_Z",
+      "stage": "minimized",
+      "status": "PASS",
+      "report_path": "/workspace/StapleFold/input_fix_cpu_review_20261201T151256Z_attempt2/reports/2LDA_cis_Z_minimized.json",
+      "report_sha256": "a0a1e799e37cc68561ef80c152d9d4a5c4185a25d0cef9c3de6c4df41b0d4977",
+      "prior_report_sha256": "428234f45489fb3111ae4a545c77ac6bbf6c19e786229d43510589f4c61746e6",
+      "baseline_checks_unchanged": true,
+      "ff14SB_selection_and_parameters_unchanged": true
+    },
+    {
+      "case": "2LDA_cis_Z",
+      "stage": "last",
+      "status": "PASS",
+      "report_path": "/workspace/StapleFold/input_fix_cpu_review_20261201T151256Z_attempt2/reports/2LDA_cis_Z_last.json",
+      "report_sha256": "b9d4305892a3f4a28faacc106774cc4bb4adf01874e2f56176b5cb06bfec538f",
+      "prior_report_sha256": "e1a654dc99c0c0ab2df79f0852398907dd795800f89ec65afb154e5572f3e3d1",
+      "baseline_checks_unchanged": true,
+      "ff14SB_selection_and_parameters_unchanged": true
+    },
+    {
+      "case": "2LDA_cis_Z",
+      "stage": "selected",
+      "status": "PASS",
+      "report_path": "/workspace/StapleFold/input_fix_cpu_review_20261201T151256Z_attempt2/reports/2LDA_cis_Z_selected.json",
+      "report_sha256": "13823e85460c391821874c9bc5851977a35bc5cc74495f5113788190b810f875",
+      "prior_report_sha256": "4d308ab2498f756eb7366c375aefd3eb1ac87dec7347ba3ef559dde73897a8af",
+      "baseline_checks_unchanged": true,
+      "ff14SB_selection_and_parameters_unchanged": true
+    },
+    {
+      "case": "2MYL_cis_Z",
+      "stage": "minimized",
+      "status": "PASS",
+      "report_path": "/workspace/StapleFold/input_fix_cpu_review_20261201T151256Z_attempt2/reports/2MYL_cis_Z_minimized.json",
+      "report_sha256": "6e9753b20e39d2d89acf877f7277e2532f6b4656af40fd81a0aed3e669bfd66b",
+      "prior_report_sha256": "9fc033e277319f4dd5f254f0bf0de249e1f4940c80c0bd41939d0e3c59967bc5",
+      "baseline_checks_unchanged": true,
+      "ff14SB_selection_and_parameters_unchanged": true
+    },
+    {
+      "case": "2MYL_cis_Z",
+      "stage": "last",
+      "status": "PASS",
+      "report_path": "/workspace/StapleFold/input_fix_cpu_review_20261201T151256Z_attempt2/reports/2MYL_cis_Z_last.json",
+      "report_sha256": "9b3726a42cb198e743ce9367a6b0333bed1a2af62510faeffa9dec633a922ffb",
+      "prior_report_sha256": "66be0c3ea73813aca19b9ac0574bec4f7a89bdd975e47469b1d1a91943ee4405",
+      "baseline_checks_unchanged": true,
+      "ff14SB_selection_and_parameters_unchanged": true
+    },
+    {
+      "case": "2MYL_cis_Z",
+      "stage": "selected",
+      "status": "PASS",
+      "report_path": "/workspace/StapleFold/input_fix_cpu_review_20261201T151256Z_attempt2/reports/2MYL_cis_Z_selected.json",
+      "report_sha256": "66b50ff9b41f1d526bcafd45a96345d25f1425457682615e6ee3d6e0b62df4e1",
+      "prior_report_sha256": "aad1f8167814137424171a9f01eac85043d510535d2c35fe365bb62a7435b40a",
+      "baseline_checks_unchanged": true,
+      "ff14SB_selection_and_parameters_unchanged": true
+    },
+    {
+      "case": "9FL8",
+      "stage": "minimized",
+      "status": "PASS",
+      "report_path": "/workspace/StapleFold/input_fix_cpu_review_20261201T151256Z_attempt2/reports/9FL8_minimized.json",
+      "report_sha256": "ec7577a38240be1914feb16298bc93d18ad2dd0b755f26bcca2e945bd74cd153",
+      "prior_report_sha256": "6048ae3b4f18f58a8663f207f41235b0eb55f715981c1aa7db71ccafb785cfdf",
+      "baseline_checks_unchanged": true,
+      "ff14SB_selection_and_parameters_unchanged": true
+    },
+    {
+      "case": "9FL8",
+      "stage": "last",
+      "status": "PASS",
+      "report_path": "/workspace/StapleFold/input_fix_cpu_review_20261201T151256Z_attempt2/reports/9FL8_last.json",
+      "report_sha256": "d8b35d99aa3366ea9000ec5cd83670d58b9a184d99f5f7888ced9628c64f2e6f",
+      "prior_report_sha256": "fa5775d1c7fdcd4b91140977694ad8bd3d22c45b1241b28918beb9fcaa3c40c2",
+      "baseline_checks_unchanged": true,
+      "ff14SB_selection_and_parameters_unchanged": true
+    },
+    {
+      "case": "9FL8",
+      "stage": "selected",
+      "status": "PASS",
+      "report_path": "/workspace/StapleFold/input_fix_cpu_review_20261201T151256Z_attempt2/reports/9FL8_selected.json",
+      "report_sha256": "b466ef8c08f770d2209398c7c7ddedd9eb122868562c31028904570366462ce8",
+      "prior_report_sha256": "bee03ea0e89480fed5ce133cc3b5c089debb71cba9bf43405f532bca251b822c",
+      "baseline_checks_unchanged": true,
+      "ff14SB_selection_and_parameters_unchanged": true
+    },
+    {
+      "case": "9GF9",
+      "stage": "minimized",
+      "status": "PASS",
+      "report_path": "/workspace/StapleFold/input_fix_cpu_review_20261201T151256Z_attempt2/reports/9GF9_minimized.json",
+      "report_sha256": "ace84f7dbedb513e3167cea6d154b80bad4725c3491a71cbe69cb956cfe9764c",
+      "prior_report_sha256": "64b63d27dbb812105fca6db47670f5f1999e4d60c750c25b4af452ecb32eb06a",
+      "baseline_checks_unchanged": true,
+      "ff14SB_selection_and_parameters_unchanged": true
+    },
+    {
+      "case": "9GF9",
+      "stage": "last",
+      "status": "PASS",
+      "report_path": "/workspace/StapleFold/input_fix_cpu_review_20261201T151256Z_attempt2/reports/9GF9_last.json",
+      "report_sha256": "d8821b820110828e74415865db39c809b499a0235b32de2066194dd159ff73e0",
+      "prior_report_sha256": "5ca6ed5b8e2c6ace89da5f9f91c4a4889ad41da37915a6b5adf1e6cdf7d5906b",
+      "baseline_checks_unchanged": true,
+      "ff14SB_selection_and_parameters_unchanged": true
+    },
+    {
+      "case": "9GF9",
+      "stage": "selected",
+      "status": "PASS",
+      "report_path": "/workspace/StapleFold/input_fix_cpu_review_20261201T151256Z_attempt2/reports/9GF9_selected.json",
+      "report_sha256": "fd5c1913ee07d2d464d40b4d76671d4aef30d14e1eea3cb03efd8a019f9792ea",
+      "prior_report_sha256": "01e49d38786b6f0ac1b1a8e45458c5cb9ef13ef3cbfb87f1cc75dda41131f7b4",
+      "baseline_checks_unchanged": true,
+      "ff14SB_selection_and_parameters_unchanged": true
+    },
+    {
+      "case": "9GFC",
+      "stage": "minimized",
+      "status": "PASS",
+      "report_path": "/workspace/StapleFold/input_fix_cpu_review_20261201T151256Z_attempt2/reports/9GFC_minimized.json",
+      "report_sha256": "8cafedd77abc6b82d4ff8f4ba18a6aca949a034321536395a8cc5498c5a3a33a",
+      "prior_report_sha256": "898b59878909944bc5879b1b8551fd806fa72bb71d9418bdc9078a62c5740e15",
+      "baseline_checks_unchanged": true,
+      "ff14SB_selection_and_parameters_unchanged": true
+    },
+    {
+      "case": "9GFC",
+      "stage": "last",
+      "status": "PASS",
+      "report_path": "/workspace/StapleFold/input_fix_cpu_review_20261201T151256Z_attempt2/reports/9GFC_last.json",
+      "report_sha256": "a55cb61383f4a1c5ced1416bb4708b8bd0d59755278c91a02c55548d0cf2b6fe",
+      "prior_report_sha256": "b5789c9860513e90cffadbd9dab06cef4255ffaf2b15ec6aeb955560dd7456bc",
+      "baseline_checks_unchanged": true,
+      "ff14SB_selection_and_parameters_unchanged": true
+    },
+    {
+      "case": "9GFC",
+      "stage": "selected",
+      "status": "PASS",
+      "report_path": "/workspace/StapleFold/input_fix_cpu_review_20261201T151256Z_attempt2/reports/9GFC_selected.json",
+      "report_sha256": "ce9b7167f6393b900a096b84d9e9dee986d179c8a9ef16780fb12a6c3bdc7b02",
+      "prior_report_sha256": "998b7d1e8c7db8d1445d703dd04679392534bb3361044a002b90153f1cb79c65",
+      "baseline_checks_unchanged": true,
+      "ff14SB_selection_and_parameters_unchanged": true
+    }
+  ],
+  "malformed_input_rejections": [
+    {
+      "case": "invalid_stereo_neighbors",
+      "status": "REJECTED",
+      "error": "Double staple stereo reference needs four distinct atoms"
+    },
+    {
+      "case": "standard_residue_alias_collision",
+      "status": "REJECTED",
+      "error": "additional_residues cannot redefine reserved standard/cap name ALA"
+    }
+  ],
+  "cli_checks": [
+    {
+      "name": "version",
+      "exit_code": 0,
+      "stdout_sha256": "fe2bd4a861cebd1401c9af8f95e99894549a2a62aafd4265fbac560e94d5b88a"
+    },
+    {
+      "name": "2LDA_cis_Z",
+      "exit_code": 0,
+      "stdout_sha256": "56ee55a150c635eea8b24b537e01cac5c15e526df636de88eb9255600faac1db"
+    },
+    {
+      "name": "2MYL_cis_Z",
+      "exit_code": 0,
+      "stdout_sha256": "d1e5b6d11fb5754e639597b480f4807a351454df2424d9ed43e5fc024fdabb0d"
+    },
+    {
+      "name": "9FL8",
+      "exit_code": 0,
+      "stdout_sha256": "22350baba9e0f44cb917d7f912f5d76b9d8830ef12f1270169efe1aba2cedb42"
+    },
+    {
+      "name": "9GF9",
+      "exit_code": 0,
+      "stdout_sha256": "dec5e56e41bada18cc796de199cdfeb12f356f133349b81dadf7a4669eeb2723"
+    },
+    {
+      "name": "9GFC",
+      "exit_code": 0,
+      "stdout_sha256": "16c8aecbb6d02344e5b5bdfb0ca9af77ea1509c327b281539647b934293e7a28"
+    }
+  ],
+  "current_unchanged": true,
+  "python": "/workspace/LN_projects/stapep/envs/stapep/bin/python3.10",
+  "amberhome": "/workspace/LN_projects/stapep/envs/stapep",
+  "review_harness": {
+    "path": "/workspace/StapleFold/input_fix_overlay_20261201T151256Z/tools/review_saved_structures_remote_v2.py",
+    "sha256": "1b5b8000236ef668a36b7195ae46c58aeb365430923712e135932d60409a1e67"
+  },
+  "comparison_policy": {
+    "representation": "persisted JSON for both reports",
+    "abs_tol": 1e-10,
+    "rel_tol": 1e-10
+  }
+}

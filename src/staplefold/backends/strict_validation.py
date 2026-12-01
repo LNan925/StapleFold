@@ -5,6 +5,10 @@ from pathlib import Path
 import numpy as np
 import parmed as pmd
 from rdkit import Chem
+from staplefold.stereo_geometry import checked_dihedral
+from staplefold.template_protocol import validate_manifest_semantics
+from staplefold.residue_contract import standard_ff14sb_candidates
+from staplefold import chemistry, residue_contract, stereo_contract, stereo_geometry
 
 def read(p):return json.loads(Path(p).read_text())
 def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
@@ -42,20 +46,29 @@ def graph_molecule(spec):
     m=rw.GetMol();Chem.SanitizeMol(m)
     return m
 def dihedral(coords,indices):
-    p=np.asarray(coords)[indices];b0=-(p[1]-p[0]);b1=p[2]-p[1];b2=p[3]-p[2];b1/=np.linalg.norm(b1)
-    v=b0-np.dot(b0,b1)*b1;w=b2-np.dot(b2,b1)*b1
-    return float(np.degrees(np.arctan2(np.dot(np.cross(b1,v),w),np.dot(v,w))))
+    return checked_dihedral(coords,indices)
 
 def audit(config,prmtop,coordinates,manifest=None,amberhome=None,check_geometry=True):
     config=read(config) if isinstance(config,(str,Path)) else config
     spec=config.get('chemistry',config)
     manifest=read(manifest) if isinstance(manifest,(str,Path)) else manifest or {}
+    audit_config=config
+    if 'chemistry' not in config:
+        staple=spec.get('staple',{})
+        audit_config={'chemistry':spec,'peptide':{'crosslink':{
+            'positions':staple.get('positions'),'atoms':staple.get('atoms'),
+            'bond_order':staple.get('order'),'stereo':staple.get('stereo')}}}
+    validate_manifest_semantics(audit_config,manifest)
     mapping=manifest.get('atom_name_map',{})
     if Path(coordinates).suffix=='.npy':
         top=pmd.load_file(str(prmtop));top.coordinates=np.load(coordinates)
     else:
         top=pmd.load_file(str(prmtop),xyz=str(coordinates))
     report=dict(status='PENDING',prmtop=str(prmtop),prmtop_sha256=sha(prmtop),coordinates=str(coordinates),coordinates_sha256=sha(coordinates),checks={},errors=[],warnings=[])
+    report['stereo_reference_sha256']=stereo_contract.stereo_reference_sha256(spec)
+    report['validator_source_files']={str(Path(p).resolve()):sha(p) for p in
+        [__file__,Path(validate_manifest_semantics.__code__.co_filename),
+         chemistry.__file__,residue_contract.__file__,stereo_contract.__file__,stereo_geometry.__file__]}
     checks=report['checks'];errors=report['errors'];warnings=report['warnings']
     expected={(a['residue'],a['name']):a for a in spec['atoms']}
     actual={};duplicate=[]
@@ -125,9 +138,14 @@ def audit(config,prmtop,coordinates,manifest=None,amberhome=None,check_geometry=
         info['nonzero_central_terms']=sum(t.phi_k>0 for d in proper for t in terms(d.type))
         if not cross:errors.append('STAPLE_BOND_ABSENT')
         if staple['order']==2:
-            n1,n2=staple['stereo_neighbors'];angle=dihedral(original,[n1,i,j,n2]);actual_ez='E' if abs(angle)>90 else 'Z'
-            info.update(torsion_deg=angle,expected_EZ=staple['stereo'],actual_EZ=actual_ez)
-            if actual_ez!=staple['stereo'] and check_geometry:errors.append('STAPLE_EZ_DIFFERS')
+            n1,n2=staple['stereo_neighbors']
+            try:
+                angle=dihedral(original,[n1,i,j,n2]);actual_ez='E' if abs(angle)>90 else 'Z'
+                info.update(torsion_deg=angle,expected_EZ=staple['stereo'],actual_EZ=actual_ez)
+                if actual_ez!=staple['stereo'] and check_geometry:errors.append('STAPLE_EZ_DIFFERS')
+            except ValueError as exc:
+                info.update(torsion_deg=None,expected_EZ=staple['stereo'],actual_EZ=None,geometry_error=str(exc))
+                errors.append('STAPLE_EZ_GEOMETRY_UNDEFINED')
             if not info['nonzero_central_terms']:errors.append('DOUBLE_BRIDGE_HAS_NO_TORSION_BARRIER')
         checks['staple']=info
         bond_deviations=[]
@@ -140,27 +158,26 @@ def audit(config,prmtop,coordinates,manifest=None,amberhome=None,check_geometry=
     ah=Path(amberhome or os.environ.get('AMBERHOME',''))
     pmd.amber.AMBERHOME=str(ah)
     baseline=pmd.amber.AmberParameterSet.from_leaprc(str(ah/'dat/leap/cmd/leaprc.protein.ff14SB'))
-    custom=set(manifest.get('additional_residues',{}))
+    candidates=standard_ff14sb_candidates(spec,manifest,[r.name for r in top.residues])
     # LEaP keeps PDB residue names such as ALA/SER for uncapped terminal
     # residues although it applies NALA/CSER library parameters. Select that
     # actual terminal library only when its complete atom set matches; never
     # add a cap or change protonation to make a comparison pass.
     library_names={}
-    for r in top.residues:
-        if r.name not in baseline.residues or r.name in custom:continue
-        name=r.name;have={a.name for a in r.atoms}
-        alternatives=[]
-        if r.idx==0:alternatives.append('N'+r.name)
-        if r.idx==len(top.residues)-1:alternatives.append('C'+r.name)
-        if have!={a.name for a in baseline.residues[name].atoms}:
-            for candidate in alternatives:
-                if candidate in baseline.residues and have=={a.name for a in baseline.residues[candidate].atoms}:
-                    name=candidate;break
-        library_names[r.idx]=name
-    standard=set(library_names)
     changes=[];tested=collections.Counter()
     for r in top.residues:
-        if r.idx not in standard:continue
+        if r.idx not in candidates:continue
+        have={a.name for a in r.atoms}
+        name=next((n for n in candidates[r.idx] if n in baseline.residues
+                   and have=={a.name for a in baseline.residues[n].atoms}),None)
+        if name is None:
+            changes.append(dict(kind='standard_library_identity_or_atoms_missing',residue=r.idx+1,
+                                resname=r.name,expected_libraries=list(candidates[r.idx])))
+            continue
+        library_names[r.idx]=name
+    standard=set(candidates)
+    for r in top.residues:
+        if r.idx not in library_names:continue
         lib={a.name:a for a in baseline.residues[library_names[r.idx]].atoms}
         for a in r.atoms:
             if a.name not in lib:
@@ -205,7 +222,7 @@ def audit(config,prmtop,coordinates,manifest=None,amberhome=None,check_geometry=
                 tested['improper_dihedrals']+=1
                 have=sorted(termtuple(t)[:3] for t in terms(d.type));want=sorted(termtuple(t)[:3] for t in terms(ref))
                 if len(have)!=len(want) or not np.allclose(have,want,atol=1e-4,rtol=0):changes.append(dict(kind='improper_dihedral_override',atoms=[a.idx for a in ats],types=key,actual=have,expected=want))
-    checks['ff14SB_standard_residue_preservation']=dict(standard_residues=len(standard),library_names={str(i+1):n for i,n in library_names.items()},tested=dict(tested),changes=changes)
+    checks['ff14SB_standard_residue_preservation']=dict(expected_standard_residues=len(candidates),standard_residues=len(library_names),library_names={str(i+1):n for i,n in library_names.items()},tested=dict(tested),changes=changes)
     if changes:errors.append('STANDARD_FF14SB_PARAMETERS_CHANGED')
     report['status']='PASS' if not errors else 'FAIL'
     return report

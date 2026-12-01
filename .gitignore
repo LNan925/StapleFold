@@ -53,6 +53,8 @@ kubeconfig*
 !/validation/strict_protocol_20261201/
 !/validation/publication_checks_030.json
 !/validation/repository_cluster_sync_030.json
+!/validation/publication_checks_031.json
+!/validation/input_fix_031/
 !/validation/legacy_template.pdb
 !/validation/legacy_example/
 !/validation/IMPLEMENTATION_REPORT.json

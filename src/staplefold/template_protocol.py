@@ -11,6 +11,8 @@ from pathlib import Path, PurePosixPath
 
 from .chemistry import graph_hash
 from .io import absolute, read_json, require, sha256
+from .stereo_contract import validate_stereo_manifest
+from .residue_contract import validate_residue_contract
 
 BACKEND = "stapep_notebook"
 PROTOCOL = "stapep_ff14sb_esmfold_1ns_v1"
@@ -91,13 +93,14 @@ def validate_manifest_semantics(config, manifest):
     """
     graph = config.get("chemistry")
     require(isinstance(graph, dict), "Strict manifest needs a registered complete chemistry graph")
-    require(type(manifest.get("schema_version")) is int and manifest["schema_version"] == 1, "Unsupported strict_manifest schema_version")
+    require(type(manifest.get("schema_version")) is int and manifest["schema_version"] in (1, 2), "Unsupported strict_manifest schema_version")
     require(manifest.get("protocol") == PROTOCOL, "Strict manifest protocol differs from the fixed template protocol")
     require(manifest.get("chemical_graph_sha256") == graph_hash(graph), "Strict manifest chemical_graph_sha256 does not match the requested chemistry")
     crosslink = config["peptide"]["crosslink"]
     require(manifest.get("crosslink") == crosslink, "Strict manifest crosslink, including E/Z stereo, differs from the requested chemistry")
     registered_staple = graph.get("staple", {})
     require(registered_staple.get("positions") == crosslink["positions"] and registered_staple.get("atoms") == crosslink["atoms"] and registered_staple.get("order") == crosslink["bond_order"] and registered_staple.get("stereo") == crosslink["stereo"], "Registered graph staple and requested E/Z stereo differ")
+    validate_stereo_manifest(graph, manifest, crosslink)
     require(manifest.get("forcefield") == "ff14SB" and manifest.get("parameterization") == "split_residue", "Strict template requires ff14SB with split_residue parameterization; whole-peptide GAFF is not accepted")
     require(manifest.get("cap_leap_lines", []) == [], "Arbitrary cap_leap_lines are not allowed in the fixed protocol")
     require(type(manifest.get("expected_net_charge")) is int and manifest["expected_net_charge"] == graph["net_charge"], "Strict manifest net charge differs from the registered graph")
@@ -109,6 +112,7 @@ def validate_manifest_semantics(config, manifest):
     require(len(tokens) == len(residues) and all(tokens), "Strict manifest sequence must use one hyphen-separated token per registered residue, including caps")
     additional = manifest.get("additional_residues")
     require(isinstance(additional, dict), "strict_manifest.additional_residues must be an object")
+    validate_residue_contract(graph, manifest)
     for alias, pair in additional.items():
         require(isinstance(alias, str) and _ALIAS.fullmatch(alias) and "X" not in alias and alias not in {"ACE", "NHE", "NME", "NH2"}, f"Unsafe or ambiguous additional-residue alias: {alias!r}; avoid X and cap names")
         require(isinstance(pair, list) and len(pair) == 2 and all(isinstance(p, str) and p for p in pair), f"Additional residue {alias} requires [prepin, frcmod]")

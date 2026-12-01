@@ -1,0 +1,45 @@
+{
+  "status": "ACTIVE",
+  "version": "0.3.0.dev1",
+  "protocol": "stapep_ff14sb_esmfold_1ns_v1",
+  "entrypoint": "/workspace/StapleFold/staplefold",
+  "current": "/workspace/StapleFold/releases/0.3.0-dev1-20261201",
+  "source_manifest_sha256": "976864a547d52a2bc38a36852b3221580eadf7b73f257145f034bcc48b11e6f7",
+  "parent_release": "/workspace/StapleFold/releases/0.3.0-dev0-20261201",
+  "cpu_existing_artifact_verification": "/workspace/StapleFold/input_fix_cpu_review_20261201T151256Z_attempt2/CPU_REVIEW_PASS.json",
+  "cpu_report_sha256": "726cd3fe8d64c6f02f17e351dac4bdace055a5e4021b0ff58e56e351c071d07c",
+  "new_GPU_or_MD_run": false,
+  "live_safety_report_sha256": "65e40e15b7e67d0e781fccbdd9d998780c764fca86bf027c657b69a458dac771",
+  "legacy_campaign_release_unchanged": "/workspace/StapleFold/releases/0.3.0-dev0-20261201",
+  "running_campaign_releases_unchanged": [
+    {
+      "release": "/workspace/StapleFold/releases/0.3.0-dev0-20261201",
+      "manifest_sha256": "e40c74b82052cdcfb54b9fb3d83395d1c6c917cfc457e4a2ca7116ac03442d9c",
+      "manifest_files": 126,
+      "all_manifest_files_verified": true
+    },
+    {
+      "release": "/workspace/StapleFold/releases/0.3.1-dev0-repair-20261201",
+      "manifest_sha256": "71b06408a7bd138c4fce9c8cb51dd7d1ab4ec62f2226b33643c0d0f7ae48f1b3",
+      "manifest_files": 124,
+      "all_manifest_files_verified": true
+    },
+    {
+      "release": "/workspace/StapleFold/releases/0.3.2-dev0-repair-20261201",
+      "manifest_sha256": "ad5da32d95593ab409e0a5f24ddd4946a2c4e65fb5a698bfe0fb6b05785df1d7",
+      "manifest_files": 125,
+      "all_manifest_files_verified": true
+    }
+  ],
+  "campaign_dispatch_scripts_sha256": {
+    "common.py": "cc09bdffa3601e0217a210459634ef4bb0170cf958f12f30f6752b9752493040",
+    "unified_worker.py": "e442ca2f0ef8019dd6c2a2028771da597f7884c14af715bf4bdb57d607e1bf18",
+    "unified_entry.sh": "2e2eadc11e83a46d7659048bbc54cea008e9b7c7b18bf10e29f4b365cff9ac68",
+    "controller.py": "93d2ffd48eb0bf974de67d2593ea49aa528f019ec1f3ee64b3fde39a8610cd05",
+    "repair_worker.py": "eb75a61030b888acf2a51e622d888667cc28a8b204874275b41b8934410be860",
+    "repair_entry.sh": "720dbcf49c4a6dbf3e24aaa6a2a5b113c078add16004fd983777f71d7ab8ee34",
+    "repair_support.py": "a83712fea799b79e6f358de784e29bb35b911a1f67e0cf85b7545427a4316ef4"
+  },
+  "queue_additions_do_not_change_fixed_release_binding": true,
+  "utc": "2026-12-01T15:25:22.109801+00:00"
+}

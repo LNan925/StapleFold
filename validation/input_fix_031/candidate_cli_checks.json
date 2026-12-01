@@ -1,0 +1,32 @@
+[
+  {
+    "name": "version",
+    "exit_code": 0,
+    "stdout_sha256": "fe2bd4a861cebd1401c9af8f95e99894549a2a62aafd4265fbac560e94d5b88a"
+  },
+  {
+    "name": "2LDA_cis_Z",
+    "exit_code": 0,
+    "stdout_sha256": "56ee55a150c635eea8b24b537e01cac5c15e526df636de88eb9255600faac1db"
+  },
+  {
+    "name": "2MYL_cis_Z",
+    "exit_code": 0,
+    "stdout_sha256": "d1e5b6d11fb5754e639597b480f4807a351454df2424d9ed43e5fc024fdabb0d"
+  },
+  {
+    "name": "9FL8",
+    "exit_code": 0,
+    "stdout_sha256": "22350baba9e0f44cb917d7f912f5d76b9d8830ef12f1270169efe1aba2cedb42"
+  },
+  {
+    "name": "9GF9",
+    "exit_code": 0,
+    "stdout_sha256": "dec5e56e41bada18cc796de199cdfeb12f356f133349b81dadf7a4669eeb2723"
+  },
+  {
+    "name": "9GFC",
+    "exit_code": 0,
+    "stdout_sha256": "16c8aecbb6d02344e5b5bdfb0ca9af77ea1509c327b281539647b934293e7a28"
+  }
+]

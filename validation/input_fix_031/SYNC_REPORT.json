@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "version": "0.3.0.dev1",
+  "repaired_source_sha256": {
+    "src/staplefold/__init__.py": "0bf2835b1abc056e22fdd7f61db70ff04e54292f74f7c414ab89416803b3ce77",
+    "src/staplefold/chemistry.py": "ccd2b0c9524b255ffe618f5b94ee03f93f3b2f2b2d1541d6f20971c698cdf428",
+    "src/staplefold/template_protocol.py": "8a6f37b72d0bbc0aba2643ca3d51aad7d137dd226b5eb66157ab138d91e7ae19",
+    "src/staplefold/stereo_contract.py": "25e697c5b463dbfbad92acf9c752bdd6746fd52f4b1fc25e2029ae7d66cad4eb",
+    "src/staplefold/residue_contract.py": "43e4f7eee76e7ef08b8b434c54c458e167a1222915a26a38f37ef4500c86324b",
+    "src/staplefold/stereo_geometry.py": "1830884a37eb49a6185a1c1f01999edb49e517c6223184fedbd141dd5a30002e",
+    "src/staplefold/backends/strict_template.py": "7e26c4ee44520c0d7b2e31be722378adba1d44b742e919f04af7bc67326638e6",
+    "src/staplefold/backends/strict_validation.py": "3a69195db8146af1adfcf4ae9c4fc372b40bcf71be3415803ef60796bb640935"
+  },
+  "local_and_cluster_source_resource_files_identical": 43,
+  "publication_source_resource_files_identical": 39,
+  "publication_source_differences_retained_from_previous_release": [
+    {
+      "path": "src/staplefold/backends/features.py",
+      "deployed_sha256": "7f76d8e8b62fd5deb7a3c7f643355430595e5e775e22c81ea33869d0f96a51fe",
+      "published_sha256": "e8dc7c9284e0220852c97fa79004338e3111e4644845e48a12bc7cf7d1fb2d9b"
+    },
+    {
+      "path": "src/staplefold/backends/graph_template.py",
+      "deployed_sha256": "712cc3a64375b9281438cbbbec4063aa38d321e532d7054d7b8ef4c5af66d980",
+      "published_sha256": "132cbf6948ab00f518a96a8a693ce224b92da6cbb36ca14e863d57892c3fc8cc"
+    },
+    {
+      "path": "src/staplefold/backends/outputs.py",
+      "deployed_sha256": "714ed2ba8bb99fe5cf595eddbab2f112041f66477710a04fde705cad158bb9a9",
+      "published_sha256": "7940c0a5235a8e2b73dab293d8dd93168fef20c2b13973a2168c3581c38f317e"
+    },
+    {
+      "path": "src/staplefold/backends/template.py",
+      "deployed_sha256": "dfd32459a7adecb53c4f9051a419c2026249f8bd1d5c0bc6dc0187325d6c48d4",
+      "published_sha256": "406a89edbb4b95dd663eaef6bf97997c61ba8c2755bbb523e8b934da10bfdf35"
+    }
+  ],
+  "candidate_release": "/workspace/StapleFold/releases/0.3.0-dev1-20261201",
+  "candidate_manifest_sha256": "976864a547d52a2bc38a36852b3221580eadf7b73f257145f034bcc48b11e6f7",
+  "local_previous_tests_passed": 37,
+  "local_after_fix_tests_passed": 72,
+  "publication_tests_passed": 103,
+  "deployment_tests_passed": 11,
+  "deployment_tests_skipped": 3,
+  "existing_saved_structure_cpu_audits_passed": 15,
+  "prior_GPU_and_MD_evidence_rewritten": false,
+  "new_GPU_or_MD_run": false,
+  "running_campaign_releases_unchanged": [
+    {
+      "release": "/workspace/StapleFold/releases/0.3.0-dev0-20261201",
+      "manifest_sha256": "e40c74b82052cdcfb54b9fb3d83395d1c6c917cfc457e4a2ca7116ac03442d9c",
+      "manifest_files": 126,
+      "all_manifest_files_verified": true
+    },
+    {
+      "release": "/workspace/StapleFold/releases/0.3.1-dev0-repair-20261201",
+      "manifest_sha256": "71b06408a7bd138c4fce9c8cb51dd7d1ab4ec62f2226b33643c0d0f7ae48f1b3",
+      "manifest_files": 124,
+      "all_manifest_files_verified": true
+    },
+    {
+      "release": "/workspace/StapleFold/releases/0.3.2-dev0-repair-20261201",
+      "manifest_sha256": "ad5da32d95593ab409e0a5f24ddd4946a2c4e65fb5a698bfe0fb6b05785df1d7",
+      "manifest_files": 125,
+      "all_manifest_files_verified": true
+    }
+  ]
+}

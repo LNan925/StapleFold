@@ -1,0 +1,12 @@
+[
+  {
+    "case": "invalid_stereo_neighbors",
+    "status": "REJECTED",
+    "error": "Double staple stereo reference needs four distinct atoms"
+  },
+  {
+    "case": "standard_residue_alias_collision",
+    "status": "REJECTED",
+    "error": "additional_residues cannot redefine reserved standard/cap name ALA"
+  }
+]

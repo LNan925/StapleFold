@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.3.0.dev1 — 2026-12-01
+
+- Reject malformed E/Z reference indices and ambiguous substituent definitions before starting the physical backend; require a versioned reference hash in new schema-2 manifests.
+- Preserve the historical graph hash and exact five-case schema-1 identity bindings without rewriting their original parameter or regression records.
+- Reject repeated atoms, collapsed bonds, collinear projections and nonfinite geometry instead of classifying an undefined torsion as Z.
+- Reject standard/protonation/cap residue alias collisions and derive required ff14SB audit positions from registered chemical identities rather than the custom-residue dictionary.
+- Include validation helper hashes in new provenance. The fixed simulation and representative-frame methods are unchanged; running jobs must keep their original release directories and resume fingerprints.
+
+See [input validation repair and migration](docs/STRICT_INPUT_AUDIT.md).
+
 ## 0.3.0.dev0 — 2026-12-01
 
 - Make `stapep_ff14sb_esmfold_1ns_v1` the required protocol for newly generated templates.

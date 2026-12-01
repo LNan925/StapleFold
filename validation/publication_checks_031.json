@@ -1,0 +1,127 @@
+{
+  "version": "0.3.0.dev1",
+  "checked_at_utc": "2026-12-01T15:10:03.530733+00:00",
+  "status": "PASS",
+  "scope": "CPU tests, Bash launcher compatibility, wheel build/install, five strict cases and relocated parameter bundles, installed CLI prepare/resume, license/resource integrity",
+  "not_run": [
+    "GPU inference",
+    "MD simulation",
+    "new accuracy evaluation",
+    "clean-server heavy backend installation"
+  ],
+  "python": "3.11.3 | packaged by Anaconda, Inc. | (main, Apr 19 2023, 23:46:34) [MSC v.1916 64 bit (AMD64)]",
+  "numpy": "2.4.6",
+  "tests_passed": 103,
+  "deployment_tests": {
+    "passed": 11,
+    "skipped": 3,
+    "skip_reason": "Compiled AF3 parser not installed"
+  },
+  "checks": [
+    {
+      "name": "unit_tests",
+      "exit_code": 0,
+      "log_sha256": "07a8ca50295bb9e8295c9bd53429a090131e4eaf18561ff6a4f47a5a787b654e"
+    },
+    {
+      "name": "deployment_tests",
+      "exit_code": 0,
+      "log_sha256": "fddbd3be671f6a71561dac3e71320e649b3aa01e1174b6780beea723562d4463"
+    },
+    {
+      "name": "build_wheel",
+      "exit_code": 0,
+      "log_sha256": "c366c11f2301cb78018623a45041b9ab2b488187329db44011b18baea8d48226"
+    },
+    {
+      "name": "install_wheel",
+      "exit_code": 0,
+      "log_sha256": "1db82e022aa122b39286d9a5daa46f581d3254cb540ea7d1650bc6faa33a9f24"
+    },
+    {
+      "name": "installed_version",
+      "exit_code": 0,
+      "log_sha256": "040e37c9277b40c963c0347c3b5dc4e03ca902fff3dbc8d598c5d6474b0e01a1"
+    },
+    {
+      "name": "installed_import",
+      "exit_code": 0,
+      "log_sha256": "32d4d53ba237a8afd908710ed58ad19dee4ade31c318cbd573a81f6864173672"
+    },
+    {
+      "name": "inspect_2LDA_cis_Z",
+      "exit_code": 0,
+      "log_sha256": "f92b93b08f3432d555ffce6afb55ac1457e7ddb9a1c42944f820d9925a1867e1"
+    },
+    {
+      "name": "inspect_2MYL_cis_Z",
+      "exit_code": 0,
+      "log_sha256": "172b3e93424a3b7a460a28d8853a23ba825676050ce4b81f63986dda161123b0"
+    },
+    {
+      "name": "inspect_9FL8",
+      "exit_code": 0,
+      "log_sha256": "9ce6e0ed970f34617275de04bfea4ffec57eed09cc232f54ab3aeb9fdcaeb02c"
+    },
+    {
+      "name": "inspect_9GF9",
+      "exit_code": 0,
+      "log_sha256": "5f3d867593ce8db7644b0a5b75a116328eb0423018964f33aa13d43f3ded6b23"
+    },
+    {
+      "name": "inspect_9GFC",
+      "exit_code": 0,
+      "log_sha256": "5f7781584e2c102ebff0dbb1a643695cb002bde21f2d636907c5e9b4406fcf55"
+    },
+    {
+      "name": "installed_parameter_relocation",
+      "exit_code": 0,
+      "log_sha256": "6cac546010398982b4c4d87244e49870ebc052d5008499f19d5de8311f0b17a5"
+    },
+    {
+      "name": "installed_prepare",
+      "exit_code": 0,
+      "log_sha256": "fe656cd19abeca729cf47abd1070c4e37dd60da73efaed432f0dbbff818d94de"
+    },
+    {
+      "name": "installed_resume",
+      "exit_code": 0,
+      "log_sha256": "3c99843c50d827e03bcd7fcc4e599d520619a54d899ca6436d380fe11e507819"
+    }
+  ],
+  "wheel": {
+    "name": "staplefold-0.3.0.dev1-py3-none-any.whl",
+    "bytes": 150163,
+    "sha256": "b5922ef710bb4ca34746261b9600a553c6c8cd980cad179b3fe6dfec14778247",
+    "matched_source_and_asset_files": 43,
+    "matched_license_files": 6
+  },
+  "original_evidence_and_pinned_source_files_identical": 169,
+  "resolved_input_audit": "docs/STRICT_INPUT_AUDIT.md",
+  "source_sha256": {
+    "src/staplefold/__init__.py": "0bf2835b1abc056e22fdd7f61db70ff04e54292f74f7c414ab89416803b3ce77",
+    "src/staplefold/__main__.py": "3129adff95e0f38b87ab34cddfc27082c7892bcaec267ff5d40f160fdf55b44a",
+    "src/staplefold/backends/__init__.py": "bdccdeff51287bed154e66b2db2249fd70a5d04b3e96f9761e43b4cd3665bde4",
+    "src/staplefold/backends/features.py": "e8dc7c9284e0220852c97fa79004338e3111e4644845e48a12bc7cf7d1fb2d9b",
+    "src/staplefold/backends/graph_template.py": "132cbf6948ab00f518a96a8a693ce224b92da6cbb36ca14e863d57892c3fc8cc",
+    "src/staplefold/backends/outputs.py": "7940c0a5235a8e2b73dab293d8dd93168fef20c2b13973a2168c3581c38f317e",
+    "src/staplefold/backends/reference.py": "bc482ceaa3e6a7aaf91005ea5797ffc0361d9af5f201e048b8a54d984c623aed",
+    "src/staplefold/backends/strict_stereo.py": "9612ce45c561dcf1b94274320183cd4a508060390b2886c06e6e7fd15b88a76e",
+    "src/staplefold/backends/strict_template.py": "7e26c4ee44520c0d7b2e31be722378adba1d44b742e919f04af7bc67326638e6",
+    "src/staplefold/backends/strict_validation.py": "3a69195db8146af1adfcf4ae9c4fc372b40bcf71be3415803ef60796bb640935",
+    "src/staplefold/backends/template.py": "406a89edbb4b95dd663eaef6bf97997c61ba8c2755bbb523e8b934da10bfdf35",
+    "src/staplefold/backends/token_mapping.py": "8a6f57d2539d98cd8343786dbace938ca96e27f0cb1121b6bf5742d643f7cd2f",
+    "src/staplefold/chemistry.py": "ccd2b0c9524b255ffe618f5b94ee03f93f3b2f2b2d1541d6f20971c698cdf428",
+    "src/staplefold/cli.py": "ab6077d5267ecf1becaadc7ff26059bb877a44f8ff4fc3568524f812f9cf599e",
+    "src/staplefold/config.py": "a9f11060e2828db49c06217ec9833192c8919f49e4b90c723ea4a22ff492b687",
+    "src/staplefold/inference.py": "8f5b17e089329b8e8a24c915be23a1984bc3babfb9685affada7df24c9e31928",
+    "src/staplefold/inputs.py": "1de2dcc1fde4ed7edd9c9dc47b324974f5a8de83ea00ccf8d775a5f43b798b2f",
+    "src/staplefold/io.py": "d5d541b7f01267b458870efa0839e35edeb85313c4762c4ddeb7609615675063",
+    "src/staplefold/pipeline.py": "07815939df2e12e5a8b8b393d7693b8a4e381f1f3a06c8fe11d583fd3bab28be",
+    "src/staplefold/residue_contract.py": "43e4f7eee76e7ef08b8b434c54c458e167a1222915a26a38f37ef4500c86324b",
+    "src/staplefold/stereo_contract.py": "25e697c5b463dbfbad92acf9c752bdd6746fd52f4b1fc25e2029ae7d66cad4eb",
+    "src/staplefold/stereo_geometry.py": "1830884a37eb49a6185a1c1f01999edb49e517c6223184fedbd141dd5a30002e",
+    "src/staplefold/template_protocol.py": "8a6f37b72d0bbc0aba2643ca3d51aad7d137dd226b5eb66157ab138d91e7ae19",
+    "src/staplefold/worker.py": "74bee9456d02210cf779f2dd95944ef2d1315ba54baa78df626771dcc0d6384f"
+  }
+}

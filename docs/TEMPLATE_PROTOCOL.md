@@ -2,7 +2,7 @@
 
 新模板默认且仅采用 `stapep_ff14sb_esmfold_1ns_v1`，后端名为 `stapep_notebook`。这是用户确认的五例流程固化后的协议。`staplefold run` 仍统一调度模板、AF3 输入、引导特征和预测；不需要先手工运行 StaPep 再拼接 AF3。
 
-本次发布同步既有部署方法，保留其严格协议实现及五例原始证据，没有重新执行五例 GPU 任务或 AF3 预测。已发现的两个异常输入检查缺口尚未修复，见[输入审查记录](STRICT_INPUT_AUDIT.md)；已审计五例不受这两个缺口影响，但不能据此宣称对任意新化学输入都具有完备保护。
+`0.3.0.dev1` 修补 E/Z 参考邻居和标准残基别名两处输入校验缺口，保持上述计算方法和五例原始证据不变。修复范围、manifest 迁移和当前支持的双键类型见[输入审查记录](STRICT_INPUT_AUDIT.md)。输入检查与已有结构复查不等于重新运行 GPU/MD 或 AF3 预测。
 
 ## 固定的计算方法
 
@@ -59,7 +59,7 @@ staplefold run --config cases/strict_protocol/9GF9/case.json \
 
 每个模板 attempt 保留 ESMFold 输入及原始结构、LEaP 构建结构、最小化结构、MD 末帧、最终代表帧、轨迹、参数/源码哈希和核验报告。实际输出以该 attempt 的 provenance 和 receipt 为准。
 
-生成成功前会执行重原子、成键、氢数、净电荷、标准残基 ff14SB 参数是否被覆盖、手性、交联构型、几何、实际 MD 步数和输出帧来源等已实现检查。这一清单不是对所有异常输入的覆盖保证，具体缺口见 [STRICT_INPUT_AUDIT.md](STRICT_INPUT_AUDIT.md)。失败 attempt 保留，不会触发旧方法兜底。
+生成成功前会执行重原子、成键、氢数、净电荷、标准残基 ff14SB 参数是否被覆盖、手性、交联构型、几何、实际 MD 步数和输出帧来源等检查。E/Z 原子身份会在输入阶段校验，退化二面角直接拒绝；标准 ff14SB 审查位置由登记化学图确定，不能通过自定义别名关闭。修复边界见 [STRICT_INPUT_AUDIT.md](STRICT_INPUT_AUDIT.md)。失败 attempt 保留，不会触发旧方法兜底。
 
 面向 AF3 的 `template.pdb` 仅含重原子；NH₂ 的两个氢因此不在这个文件中，端基氮仍保留。完整含氢代表帧可在 `upstream_mean_representative.pdb` 检查。`NH2CAP` 的三字符 PDB 别名可能是 `Q00`，此名称变化不代表酰胺端基被删除。
 

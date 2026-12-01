@@ -17,6 +17,7 @@ import time
 from staplefold.chemistry import graph_hash
 from staplefold.template_protocol import load_strict_manifest, PROTOCOL_ID, verify_upstream_source, amber_parameter_files
 from staplefold.io import require, read_json, write_json, sha256
+from staplefold import chemistry, residue_contract, stereo_contract, stereo_geometry
 
 
 def _file_manifest(paths):
@@ -507,6 +508,8 @@ def generate(config, settings, output):
     write_json(output/"OUTPUT_SELECTION.json", selection)
     source_files = upstream_sources + [Path(__file__), Path(__file__).with_name("strict_validation.py"), Path(__file__).with_name("strict_stereo.py")]
     source_files.append(Path(inspect.getfile(load_strict_manifest)))
+    source_files.extend(Path(module.__file__) for module in
+                        (chemistry, residue_contract, stereo_contract, stereo_geometry))
     parameter_files = [params/"strict_manifest.json"]
     parameter_files.extend(Path(p) for pair in additional.values() for p in pair)
     parameter_files.extend(Path(row["Frcmod"]) for row in manifest.get("covalent_info", []))
@@ -515,6 +518,7 @@ def generate(config, settings, output):
         "protocol": PROTOCOL_ID,
         "explicit_stereochemistry_construction": zbuild_report,
         "backend": "stapep PrepareProt + Simulation", "chemical_graph_sha256": graph_hash(spec),
+        "stereo_reference_sha256": stereo_contract.stereo_reference_sha256(spec),
         "force_field": "ff14SB standard residues plus explicit nonstandard residue/link assets",
         "parameter_manifest_sha256": sha256(params/"strict_manifest.json"),
         "parameter_files": _file_manifest(sorted(set(parameter_files))),

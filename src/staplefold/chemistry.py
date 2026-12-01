@@ -30,6 +30,9 @@ def validate_graph(spec, names, crosslink):
     expected = set(lookup[k] for k in endpoints)
     staples = [b for b in bonds if b["kind"] == "staple"]
     require(len(staples) == 1 and set(staples[0]["atoms"]) == expected and staples[0]["order"] == crosslink["bond_order"], "Chemical-graph staple differs from requested connection")
+    if "staple" in spec or crosslink["bond_order"] == 2:
+        from .stereo_contract import validate_staple_reference
+        validate_staple_reference(spec, crosslink)
     require(bool(spec.get("user_ccd_text")), "Registered graph chemistry needs complete matching userCCD definitions")
 
 

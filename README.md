@@ -1,6 +1,6 @@
 # StapleFold
 
-StaPep 模板构建与改造 AlphaFold 3 的统一入口，开发版本 `0.3.0.dev0`。
+StaPep 模板构建与改造 AlphaFold 3 的统一入口，开发版本 `0.3.0.dev1`。
 
 项目正式名称为 **StapleFold**，Python 包和命令为 `staplefold`；引用请使用根目录 [CITATION.cff](CITATION.cff)。本版本保留 `0.2.0.dev2` 的正确目录、启动器名称与兼容接口；已有部署的名称和路径迁移见[命名迁移说明](docs/NAMING_MIGRATION.md)。
 
@@ -21,7 +21,7 @@ StaPep 模板构建与改造 AlphaFold 3 的统一入口，开发版本 `0.3.0.d
 
 这是集成预测工作流，沿用已有 AF3 权重和推理期几何引导，不进行联合训练。
 
-新生成模板固定使用 `stapep_ff14sb_esmfold_1ns_v1`：ESMFold、分残基 ff14SB 拓扑、普通最小化及 1 ns MD；不会静默退回整肽 GAFF2、RDKit/sequence 初态或旧模板后端。完整协议、必要适配与支持边界见[固定模板协议](docs/TEMPLATE_PROTOCOL.md)。当前输入审查还发现两个未修复的异常输入检查缺口，详见[输入审查记录](docs/STRICT_INPUT_AUDIT.md)；已审计的五例不受这两个缺口影响，新化学输入仍需独立审计。
+新生成模板固定使用 `stapep_ff14sb_esmfold_1ns_v1`：ESMFold、分残基 ff14SB 拓扑、普通最小化及 1 ns MD；不会静默退回整肽 GAFF2、RDKit/sequence 初态或旧模板后端。完整协议、必要适配与支持边界见[固定模板协议](docs/TEMPLATE_PROTOCOL.md)。`0.3.0.dev1` 修补 E/Z 参考原子及标准残基别名校验，详见[修复与迁移记录](docs/STRICT_INPUT_AUDIT.md)。五例原参数与历史结果保持原样，新化学仍需独立审计。
 
 ## 运行
 
