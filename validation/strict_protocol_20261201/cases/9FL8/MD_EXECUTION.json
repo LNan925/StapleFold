@@ -1,0 +1,43 @@
+{
+  "implementation": "upstream Simulation.setup -> minimize -> run",
+  "nsteps_requested": 500000,
+  "current_step": 500000,
+  "timestep_fs": 2.0,
+  "simulated_time_ns": 1.0,
+  "report_interval_steps": 100,
+  "integrator": "LangevinIntegrator",
+  "random_number_seed": 0,
+  "explicit_velocity_initialization": false,
+  "temperature_K": 300,
+  "friction_per_ps": 1,
+  "solvent_model": "OBC2",
+  "solute_dielectric": 1.0,
+  "solvent_dielectric": 78.5,
+  "platform": "CUDA",
+  "platform_properties": {
+    "DeviceIndex": "0",
+    "DeviceName": "NVIDIA A800 80GB PCIe",
+    "UseBlockingSync": "false",
+    "Precision": "mixed",
+    "UseCpuPme": "false",
+    "CudaCompiler": "",
+    "TempDirectory": "/tmp",
+    "CudaHostCompiler": "",
+    "DisablePmeStream": "false",
+    "DeterministicForces": "false"
+  },
+  "constraints": 0,
+  "forces": [
+    "HarmonicBondForce",
+    "HarmonicAngleForce",
+    "PeriodicTorsionForce",
+    "NonbondedForce",
+    "CustomGBForce",
+    "CMMotionRemover"
+  ],
+  "minimized_potential_energy_kJ_mol": -1979.3375628936678,
+  "last_potential_energy_kJ_mol": -920.4128353071656,
+  "MD_wall_seconds": 64.87197971343994,
+  "extra_restraints": false,
+  "post_MD_minimization": false
+}

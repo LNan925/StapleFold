@@ -1,0 +1,3064 @@
+{
+  "schema_version": 1,
+  "name": "9GFC_strict_protocol",
+  "chemistry": {
+    "schema_version": 1,
+    "id": "9GFC_registered_graph",
+    "residues": [
+      {
+        "position": 1,
+        "ccd": "ACE",
+        "pdb_name": "ACE",
+        "atoms": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "position": 2,
+        "ccd": "THR",
+        "pdb_name": "THR",
+        "atoms": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "position": 3,
+        "ccd": "SER",
+        "pdb_name": "SER",
+        "atoms": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "position": 4,
+        "ccd": "PHE",
+        "pdb_name": "PHE",
+        "atoms": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ]
+      },
+      {
+        "position": 5,
+        "ccd": "NLE",
+        "pdb_name": "NLE",
+        "atoms": [
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      },
+      {
+        "position": 6,
+        "ccd": "GLU",
+        "pdb_name": "GLU",
+        "atoms": [
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43
+        ]
+      },
+      {
+        "position": 7,
+        "ccd": "TYR",
+        "pdb_name": "TYR",
+        "atoms": [
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55
+        ]
+      },
+      {
+        "position": 8,
+        "ccd": "TRP",
+        "pdb_name": "TRP",
+        "atoms": [
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69
+        ]
+      },
+      {
+        "position": 9,
+        "ccd": "HRG",
+        "pdb_name": "HRG",
+        "atoms": [
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81
+        ]
+      },
+      {
+        "position": 10,
+        "ccd": "LEU",
+        "pdb_name": "LEU",
+        "atoms": [
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89
+        ]
+      },
+      {
+        "position": 11,
+        "ccd": "LEU",
+        "pdb_name": "LEU",
+        "atoms": [
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97
+        ]
+      },
+      {
+        "position": 12,
+        "ccd": "SER",
+        "pdb_name": "SER",
+        "atoms": [
+          98,
+          99,
+          100,
+          101,
+          102,
+          103
+        ]
+      },
+      {
+        "position": 13,
+        "ccd": "PRO",
+        "pdb_name": "PRO",
+        "atoms": [
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110
+        ]
+      },
+      {
+        "position": 14,
+        "ccd": "NH2CAP",
+        "pdb_name": "Q00",
+        "atoms": [
+          111
+        ]
+      }
+    ],
+    "atoms": [
+      {
+        "index": 0,
+        "unique_name": "C001",
+        "residue": 1,
+        "resname": "ACE",
+        "pdb_resname": "ACE",
+        "name": "C",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -0.133,
+          0.453,
+          0.0
+        ]
+      },
+      {
+        "index": 1,
+        "unique_name": "O002",
+        "residue": 1,
+        "resname": "ACE",
+        "pdb_resname": "ACE",
+        "name": "O",
+        "element": "O",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -1.113,
+          -0.252,
+          0.0
+        ]
+      },
+      {
+        "index": 2,
+        "unique_name": "C003",
+        "residue": 1,
+        "resname": "ACE",
+        "pdb_resname": "ACE",
+        "name": "CH3",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          1.241,
+          -0.167,
+          0.0
+        ]
+      },
+      {
+        "index": 3,
+        "unique_name": "N004",
+        "residue": 2,
+        "resname": "THR",
+        "pdb_resname": "THR",
+        "name": "N",
+        "element": "N",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          1.543,
+          -0.702,
+          0.43
+        ]
+      },
+      {
+        "index": 4,
+        "unique_name": "C005",
+        "residue": 2,
+        "resname": "THR",
+        "pdb_resname": "THR",
+        "name": "CA",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "S",
+        "ideal": [
+          0.122,
+          -0.706,
+          0.056
+        ]
+      },
+      {
+        "index": 5,
+        "unique_name": "C006",
+        "residue": 2,
+        "resname": "THR",
+        "pdb_resname": "THR",
+        "name": "C",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -0.038,
+          -0.09,
+          -1.309
+        ]
+      },
+      {
+        "index": 6,
+        "unique_name": "O007",
+        "residue": 2,
+        "resname": "THR",
+        "pdb_resname": "THR",
+        "name": "O",
+        "element": "O",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          0.732,
+          0.761,
+          -1.683
+        ]
+      },
+      {
+        "index": 7,
+        "unique_name": "C008",
+        "residue": 2,
+        "resname": "THR",
+        "pdb_resname": "THR",
+        "name": "CB",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "R",
+        "ideal": [
+          -0.675,
+          0.104,
+          1.079
+        ]
+      },
+      {
+        "index": 8,
+        "unique_name": "O009",
+        "residue": 2,
+        "resname": "THR",
+        "pdb_resname": "THR",
+        "name": "OG1",
+        "element": "O",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -0.193,
+          1.448,
+          1.103
+        ]
+      },
+      {
+        "index": 9,
+        "unique_name": "C00A",
+        "residue": 2,
+        "resname": "THR",
+        "pdb_resname": "THR",
+        "name": "CG2",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -0.511,
+          -0.521,
+          2.466
+        ]
+      },
+      {
+        "index": 10,
+        "unique_name": "N00B",
+        "residue": 3,
+        "resname": "SER",
+        "pdb_resname": "SER",
+        "name": "N",
+        "element": "N",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          1.525,
+          0.493,
+          -0.608
+        ]
+      },
+      {
+        "index": 11,
+        "unique_name": "C00C",
+        "residue": 3,
+        "resname": "SER",
+        "pdb_resname": "SER",
+        "name": "CA",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "S",
+        "ideal": [
+          0.1,
+          0.469,
+          -0.252
+        ]
+      },
+      {
+        "index": 12,
+        "unique_name": "C00D",
+        "residue": 3,
+        "resname": "SER",
+        "pdb_resname": "SER",
+        "name": "C",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -0.053,
+          0.004,
+          1.173
+        ]
+      },
+      {
+        "index": 13,
+        "unique_name": "O00E",
+        "residue": 3,
+        "resname": "SER",
+        "pdb_resname": "SER",
+        "name": "O",
+        "element": "O",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          0.751,
+          -0.76,
+          1.649
+        ]
+      },
+      {
+        "index": 14,
+        "unique_name": "C00F",
+        "residue": 3,
+        "resname": "SER",
+        "pdb_resname": "SER",
+        "name": "CB",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -0.642,
+          -0.489,
+          -1.184
+        ]
+      },
+      {
+        "index": 15,
+        "unique_name": "O010",
+        "residue": 3,
+        "resname": "SER",
+        "pdb_resname": "SER",
+        "name": "OG",
+        "element": "O",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -0.496,
+          -0.049,
+          -2.535
+        ]
+      },
+      {
+        "index": 16,
+        "unique_name": "N011",
+        "residue": 4,
+        "resname": "PHE",
+        "pdb_resname": "PHE",
+        "name": "N",
+        "element": "N",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          1.317,
+          0.962,
+          1.014
+        ]
+      },
+      {
+        "index": 17,
+        "unique_name": "C012",
+        "residue": 4,
+        "resname": "PHE",
+        "pdb_resname": "PHE",
+        "name": "CA",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "S",
+        "ideal": [
+          -0.02,
+          0.426,
+          1.3
+        ]
+      },
+      {
+        "index": 18,
+        "unique_name": "C013",
+        "residue": 4,
+        "resname": "PHE",
+        "pdb_resname": "PHE",
+        "name": "C",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -0.109,
+          0.047,
+          2.756
+        ]
+      },
+      {
+        "index": 19,
+        "unique_name": "O014",
+        "residue": 4,
+        "resname": "PHE",
+        "pdb_resname": "PHE",
+        "name": "O",
+        "element": "O",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          0.879,
+          -0.317,
+          3.346
+        ]
+      },
+      {
+        "index": 20,
+        "unique_name": "C015",
+        "residue": 4,
+        "resname": "PHE",
+        "pdb_resname": "PHE",
+        "name": "CB",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -0.27,
+          -0.809,
+          0.434
+        ]
+      },
+      {
+        "index": 21,
+        "unique_name": "C016",
+        "residue": 4,
+        "resname": "PHE",
+        "pdb_resname": "PHE",
+        "name": "CG",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -0.181,
+          -0.43,
+          -1.02
+        ]
+      },
+      {
+        "index": 22,
+        "unique_name": "C017",
+        "residue": 4,
+        "resname": "PHE",
+        "pdb_resname": "PHE",
+        "name": "CD1",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          1.031,
+          -0.498,
+          -1.68
+        ]
+      },
+      {
+        "index": 23,
+        "unique_name": "C018",
+        "residue": 4,
+        "resname": "PHE",
+        "pdb_resname": "PHE",
+        "name": "CD2",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -1.314,
+          -0.018,
+          -1.698
+        ]
+      },
+      {
+        "index": 24,
+        "unique_name": "C019",
+        "residue": 4,
+        "resname": "PHE",
+        "pdb_resname": "PHE",
+        "name": "CE1",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          1.112,
+          -0.15,
+          -3.015
+        ]
+      },
+      {
+        "index": 25,
+        "unique_name": "C01A",
+        "residue": 4,
+        "resname": "PHE",
+        "pdb_resname": "PHE",
+        "name": "CE2",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -1.231,
+          0.333,
+          -3.032
+        ]
+      },
+      {
+        "index": 26,
+        "unique_name": "C01B",
+        "residue": 4,
+        "resname": "PHE",
+        "pdb_resname": "PHE",
+        "name": "CZ",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -0.018,
+          0.265,
+          -3.691
+        ]
+      },
+      {
+        "index": 27,
+        "unique_name": "N01C",
+        "residue": 5,
+        "resname": "NLE",
+        "pdb_resname": "NLE",
+        "name": "N",
+        "element": "N",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          0.72,
+          1.773,
+          0.288
+        ]
+      },
+      {
+        "index": 28,
+        "unique_name": "C01D",
+        "residue": 5,
+        "resname": "NLE",
+        "pdb_resname": "NLE",
+        "name": "CA",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "S",
+        "ideal": [
+          0.763,
+          0.319,
+          0.492
+        ]
+      },
+      {
+        "index": 29,
+        "unique_name": "C01E",
+        "residue": 5,
+        "resname": "NLE",
+        "pdb_resname": "NLE",
+        "name": "C",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          2.084,
+          -0.218,
+          0.003
+        ]
+      },
+      {
+        "index": 30,
+        "unique_name": "O01F",
+        "residue": 5,
+        "resname": "NLE",
+        "pdb_resname": "NLE",
+        "name": "O",
+        "element": "O",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          2.747,
+          0.426,
+          -0.776
+        ]
+      },
+      {
+        "index": 31,
+        "unique_name": "C020",
+        "residue": 5,
+        "resname": "NLE",
+        "pdb_resname": "NLE",
+        "name": "CB",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -0.375,
+          -0.34,
+          -0.289
+        ]
+      },
+      {
+        "index": 32,
+        "unique_name": "C021",
+        "residue": 5,
+        "resname": "NLE",
+        "pdb_resname": "NLE",
+        "name": "CG",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -1.718,
+          0.11,
+          0.29
+        ]
+      },
+      {
+        "index": 33,
+        "unique_name": "C022",
+        "residue": 5,
+        "resname": "NLE",
+        "pdb_resname": "NLE",
+        "name": "CD",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -2.857,
+          -0.549,
+          -0.491
+        ]
+      },
+      {
+        "index": 34,
+        "unique_name": "C023",
+        "residue": 5,
+        "resname": "NLE",
+        "pdb_resname": "NLE",
+        "name": "CE",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -4.2,
+          -0.099,
+          0.087
+        ]
+      },
+      {
+        "index": 35,
+        "unique_name": "N024",
+        "residue": 6,
+        "resname": "GLU",
+        "pdb_resname": "GLU",
+        "name": "N",
+        "element": "N",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          1.199,
+          1.867,
+          -0.117
+        ]
+      },
+      {
+        "index": 36,
+        "unique_name": "C025",
+        "residue": 6,
+        "resname": "GLU",
+        "pdb_resname": "GLU",
+        "name": "CA",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "S",
+        "ideal": [
+          1.138,
+          0.515,
+          0.453
+        ]
+      },
+      {
+        "index": 37,
+        "unique_name": "C026",
+        "residue": 6,
+        "resname": "GLU",
+        "pdb_resname": "GLU",
+        "name": "C",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          2.364,
+          -0.26,
+          0.041
+        ]
+      },
+      {
+        "index": 38,
+        "unique_name": "O027",
+        "residue": 6,
+        "resname": "GLU",
+        "pdb_resname": "GLU",
+        "name": "O",
+        "element": "O",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          3.01,
+          0.096,
+          -0.916
+        ]
+      },
+      {
+        "index": 39,
+        "unique_name": "C028",
+        "residue": 6,
+        "resname": "GLU",
+        "pdb_resname": "GLU",
+        "name": "CB",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -0.113,
+          -0.2,
+          -0.062
+        ]
+      },
+      {
+        "index": 40,
+        "unique_name": "C029",
+        "residue": 6,
+        "resname": "GLU",
+        "pdb_resname": "GLU",
+        "name": "CG",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -1.36,
+          0.517,
+          0.461
+        ]
+      },
+      {
+        "index": 41,
+        "unique_name": "C02A",
+        "residue": 6,
+        "resname": "GLU",
+        "pdb_resname": "GLU",
+        "name": "CD",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -2.593,
+          -0.187,
+          -0.046
+        ]
+      },
+      {
+        "index": 42,
+        "unique_name": "O02B",
+        "residue": 6,
+        "resname": "GLU",
+        "pdb_resname": "GLU",
+        "name": "OE1",
+        "element": "O",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -2.485,
+          -1.161,
+          -0.753
+        ]
+      },
+      {
+        "index": 43,
+        "unique_name": "O02C",
+        "residue": 6,
+        "resname": "GLU",
+        "pdb_resname": "GLU",
+        "name": "OE2",
+        "element": "O",
+        "formal_charge": -1,
+        "stereo": "N",
+        "ideal": [
+          -3.811,
+          0.269,
+          0.287
+        ]
+      },
+      {
+        "index": 44,
+        "unique_name": "N02D",
+        "residue": 7,
+        "resname": "TYR",
+        "pdb_resname": "TYR",
+        "name": "N",
+        "element": "N",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          1.32,
+          0.952,
+          1.428
+        ]
+      },
+      {
+        "index": 45,
+        "unique_name": "C02E",
+        "residue": 7,
+        "resname": "TYR",
+        "pdb_resname": "TYR",
+        "name": "CA",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "S",
+        "ideal": [
+          -0.018,
+          0.429,
+          1.734
+        ]
+      },
+      {
+        "index": 46,
+        "unique_name": "C02F",
+        "residue": 7,
+        "resname": "TYR",
+        "pdb_resname": "TYR",
+        "name": "C",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -0.103,
+          0.094,
+          3.201
+        ]
+      },
+      {
+        "index": 47,
+        "unique_name": "O030",
+        "residue": 7,
+        "resname": "TYR",
+        "pdb_resname": "TYR",
+        "name": "O",
+        "element": "O",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          0.886,
+          -0.254,
+          3.799
+        ]
+      },
+      {
+        "index": 48,
+        "unique_name": "C031",
+        "residue": 7,
+        "resname": "TYR",
+        "pdb_resname": "TYR",
+        "name": "CB",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -0.274,
+          -0.831,
+          0.907
+        ]
+      },
+      {
+        "index": 49,
+        "unique_name": "C032",
+        "residue": 7,
+        "resname": "TYR",
+        "pdb_resname": "TYR",
+        "name": "CG",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -0.189,
+          -0.496,
+          -0.559
+        ]
+      },
+      {
+        "index": 50,
+        "unique_name": "C033",
+        "residue": 7,
+        "resname": "TYR",
+        "pdb_resname": "TYR",
+        "name": "CD1",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          1.022,
+          -0.589,
+          -1.219
+        ]
+      },
+      {
+        "index": 51,
+        "unique_name": "C034",
+        "residue": 7,
+        "resname": "TYR",
+        "pdb_resname": "TYR",
+        "name": "CD2",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -1.324,
+          -0.102,
+          -1.244
+        ]
+      },
+      {
+        "index": 52,
+        "unique_name": "C035",
+        "residue": 7,
+        "resname": "TYR",
+        "pdb_resname": "TYR",
+        "name": "CE1",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          1.103,
+          -0.282,
+          -2.563
+        ]
+      },
+      {
+        "index": 53,
+        "unique_name": "C036",
+        "residue": 7,
+        "resname": "TYR",
+        "pdb_resname": "TYR",
+        "name": "CE2",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -1.247,
+          0.21,
+          -2.587
+        ]
+      },
+      {
+        "index": 54,
+        "unique_name": "C037",
+        "residue": 7,
+        "resname": "TYR",
+        "pdb_resname": "TYR",
+        "name": "CZ",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -0.032,
+          0.118,
+          -3.252
+        ]
+      },
+      {
+        "index": 55,
+        "unique_name": "O038",
+        "residue": 7,
+        "resname": "TYR",
+        "pdb_resname": "TYR",
+        "name": "OH",
+        "element": "O",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          0.044,
+          0.42,
+          -4.574
+        ]
+      },
+      {
+        "index": 56,
+        "unique_name": "N039",
+        "residue": 8,
+        "resname": "TRP",
+        "pdb_resname": "TRP",
+        "name": "N",
+        "element": "N",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          1.278,
+          1.121,
+          2.059
+        ]
+      },
+      {
+        "index": 57,
+        "unique_name": "C03A",
+        "residue": 8,
+        "resname": "TRP",
+        "pdb_resname": "TRP",
+        "name": "CA",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "S",
+        "ideal": [
+          -0.008,
+          0.417,
+          1.97
+        ]
+      },
+      {
+        "index": 58,
+        "unique_name": "C03B",
+        "residue": 8,
+        "resname": "TRP",
+        "pdb_resname": "TRP",
+        "name": "C",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -0.49,
+          0.076,
+          3.357
+        ]
+      },
+      {
+        "index": 59,
+        "unique_name": "O03C",
+        "residue": 8,
+        "resname": "TRP",
+        "pdb_resname": "TRP",
+        "name": "O",
+        "element": "O",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          0.308,
+          -0.13,
+          4.24
+        ]
+      },
+      {
+        "index": 60,
+        "unique_name": "C03D",
+        "residue": 8,
+        "resname": "TRP",
+        "pdb_resname": "TRP",
+        "name": "CB",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          0.168,
+          -0.868,
+          1.161
+        ]
+      },
+      {
+        "index": 61,
+        "unique_name": "C03E",
+        "residue": 8,
+        "resname": "TRP",
+        "pdb_resname": "TRP",
+        "name": "CG",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          0.65,
+          -0.526,
+          -0.225
+        ]
+      },
+      {
+        "index": 62,
+        "unique_name": "C03F",
+        "residue": 8,
+        "resname": "TRP",
+        "pdb_resname": "TRP",
+        "name": "CD1",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          1.928,
+          -0.418,
+          -0.622
+        ]
+      },
+      {
+        "index": 63,
+        "unique_name": "C040",
+        "residue": 8,
+        "resname": "TRP",
+        "pdb_resname": "TRP",
+        "name": "CD2",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -0.186,
+          -0.256,
+          -1.396
+        ]
+      },
+      {
+        "index": 64,
+        "unique_name": "N041",
+        "residue": 8,
+        "resname": "TRP",
+        "pdb_resname": "TRP",
+        "name": "NE1",
+        "element": "N",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          1.978,
+          -0.095,
+          -1.951
+        ]
+      },
+      {
+        "index": 65,
+        "unique_name": "C042",
+        "residue": 8,
+        "resname": "TRP",
+        "pdb_resname": "TRP",
+        "name": "CE2",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          0.701,
+          0.014,
+          -2.454
+        ]
+      },
+      {
+        "index": 66,
+        "unique_name": "C043",
+        "residue": 8,
+        "resname": "TRP",
+        "pdb_resname": "TRP",
+        "name": "CE3",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -1.564,
+          -0.21,
+          -1.615
+        ]
+      },
+      {
+        "index": 67,
+        "unique_name": "C044",
+        "residue": 8,
+        "resname": "TRP",
+        "pdb_resname": "TRP",
+        "name": "CZ2",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          0.19,
+          0.314,
+          -3.712
+        ]
+      },
+      {
+        "index": 68,
+        "unique_name": "C045",
+        "residue": 8,
+        "resname": "TRP",
+        "pdb_resname": "TRP",
+        "name": "CZ3",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -2.044,
+          0.086,
+          -2.859
+        ]
+      },
+      {
+        "index": 69,
+        "unique_name": "C046",
+        "residue": 8,
+        "resname": "TRP",
+        "pdb_resname": "TRP",
+        "name": "CH2",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -1.173,
+          0.348,
+          -3.907
+        ]
+      },
+      {
+        "index": 70,
+        "unique_name": "N047",
+        "residue": 9,
+        "resname": "HRG",
+        "pdb_resname": "HRG",
+        "name": "N",
+        "element": "N",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          2.823,
+          1.769,
+          -0.298
+        ]
+      },
+      {
+        "index": 71,
+        "unique_name": "C048",
+        "residue": 9,
+        "resname": "HRG",
+        "pdb_resname": "HRG",
+        "name": "CA",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "S",
+        "ideal": [
+          2.8,
+          0.458,
+          0.365
+        ]
+      },
+      {
+        "index": 72,
+        "unique_name": "C049",
+        "residue": 9,
+        "resname": "HRG",
+        "pdb_resname": "HRG",
+        "name": "CB",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          1.607,
+          -0.351,
+          -0.147
+        ]
+      },
+      {
+        "index": 73,
+        "unique_name": "C04A",
+        "residue": 9,
+        "resname": "HRG",
+        "pdb_resname": "HRG",
+        "name": "CG",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -0.887,
+          -0.473,
+          -0.24
+        ]
+      },
+      {
+        "index": 74,
+        "unique_name": "C04B",
+        "residue": 9,
+        "resname": "HRG",
+        "pdb_resname": "HRG",
+        "name": "CG'",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          0.307,
+          0.337,
+          0.272
+        ]
+      },
+      {
+        "index": 75,
+        "unique_name": "C04C",
+        "residue": 9,
+        "resname": "HRG",
+        "pdb_resname": "HRG",
+        "name": "CD",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -2.187,
+          0.216,
+          0.179
+        ]
+      },
+      {
+        "index": 76,
+        "unique_name": "N04D",
+        "residue": 9,
+        "resname": "HRG",
+        "pdb_resname": "HRG",
+        "name": "NE",
+        "element": "N",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -3.33,
+          -0.56,
+          -0.31
+        ]
+      },
+      {
+        "index": 77,
+        "unique_name": "C04E",
+        "residue": 9,
+        "resname": "HRG",
+        "pdb_resname": "HRG",
+        "name": "CZ",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -4.611,
+          -0.133,
+          -0.054
+        ]
+      },
+      {
+        "index": 78,
+        "unique_name": "N04F",
+        "residue": 9,
+        "resname": "HRG",
+        "pdb_resname": "HRG",
+        "name": "NH1",
+        "element": "N",
+        "formal_charge": 1,
+        "stereo": "N",
+        "ideal": [
+          -5.628,
+          -0.822,
+          -0.49
+        ]
+      },
+      {
+        "index": 79,
+        "unique_name": "N050",
+        "residue": 9,
+        "resname": "HRG",
+        "pdb_resname": "HRG",
+        "name": "NH2",
+        "element": "N",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -4.82,
+          1.022,
+          0.663
+        ]
+      },
+      {
+        "index": 80,
+        "unique_name": "C051",
+        "residue": 9,
+        "resname": "HRG",
+        "pdb_resname": "HRG",
+        "name": "C",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          4.077,
+          -0.281,
+          0.059
+        ]
+      },
+      {
+        "index": 81,
+        "unique_name": "O052",
+        "residue": 9,
+        "resname": "HRG",
+        "pdb_resname": "HRG",
+        "name": "O",
+        "element": "O",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          4.747,
+          0.038,
+          -0.894
+        ]
+      },
+      {
+        "index": 82,
+        "unique_name": "N053",
+        "residue": 10,
+        "resname": "LEU",
+        "pdb_resname": "LEU",
+        "name": "N",
+        "element": "N",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -1.661,
+          0.627,
+          -0.406
+        ]
+      },
+      {
+        "index": 83,
+        "unique_name": "C054",
+        "residue": 10,
+        "resname": "LEU",
+        "pdb_resname": "LEU",
+        "name": "CA",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "S",
+        "ideal": [
+          -0.205,
+          0.441,
+          -0.467
+        ]
+      },
+      {
+        "index": 84,
+        "unique_name": "C055",
+        "residue": 10,
+        "resname": "LEU",
+        "pdb_resname": "LEU",
+        "name": "C",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          0.18,
+          -0.055,
+          -1.836
+        ]
+      },
+      {
+        "index": 85,
+        "unique_name": "O056",
+        "residue": 10,
+        "resname": "LEU",
+        "pdb_resname": "LEU",
+        "name": "O",
+        "element": "O",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -0.591,
+          -0.731,
+          -2.474
+        ]
+      },
+      {
+        "index": 86,
+        "unique_name": "C057",
+        "residue": 10,
+        "resname": "LEU",
+        "pdb_resname": "LEU",
+        "name": "CB",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          0.221,
+          -0.583,
+          0.585
+        ]
+      },
+      {
+        "index": 87,
+        "unique_name": "C058",
+        "residue": 10,
+        "resname": "LEU",
+        "pdb_resname": "LEU",
+        "name": "CG",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -0.17,
+          -0.079,
+          1.976
+        ]
+      },
+      {
+        "index": 88,
+        "unique_name": "C059",
+        "residue": 10,
+        "resname": "LEU",
+        "pdb_resname": "LEU",
+        "name": "CD1",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          0.256,
+          -1.104,
+          3.029
+        ]
+      },
+      {
+        "index": 89,
+        "unique_name": "C05A",
+        "residue": 10,
+        "resname": "LEU",
+        "pdb_resname": "LEU",
+        "name": "CD2",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          0.526,
+          1.254,
+          2.25
+        ]
+      },
+      {
+        "index": 90,
+        "unique_name": "N05B",
+        "residue": 11,
+        "resname": "LEU",
+        "pdb_resname": "LEU",
+        "name": "N",
+        "element": "N",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -1.661,
+          0.627,
+          -0.406
+        ]
+      },
+      {
+        "index": 91,
+        "unique_name": "C05C",
+        "residue": 11,
+        "resname": "LEU",
+        "pdb_resname": "LEU",
+        "name": "CA",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "S",
+        "ideal": [
+          -0.205,
+          0.441,
+          -0.467
+        ]
+      },
+      {
+        "index": 92,
+        "unique_name": "C05D",
+        "residue": 11,
+        "resname": "LEU",
+        "pdb_resname": "LEU",
+        "name": "C",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          0.18,
+          -0.055,
+          -1.836
+        ]
+      },
+      {
+        "index": 93,
+        "unique_name": "O05E",
+        "residue": 11,
+        "resname": "LEU",
+        "pdb_resname": "LEU",
+        "name": "O",
+        "element": "O",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -0.591,
+          -0.731,
+          -2.474
+        ]
+      },
+      {
+        "index": 94,
+        "unique_name": "C05F",
+        "residue": 11,
+        "resname": "LEU",
+        "pdb_resname": "LEU",
+        "name": "CB",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          0.221,
+          -0.583,
+          0.585
+        ]
+      },
+      {
+        "index": 95,
+        "unique_name": "C060",
+        "residue": 11,
+        "resname": "LEU",
+        "pdb_resname": "LEU",
+        "name": "CG",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -0.17,
+          -0.079,
+          1.976
+        ]
+      },
+      {
+        "index": 96,
+        "unique_name": "C061",
+        "residue": 11,
+        "resname": "LEU",
+        "pdb_resname": "LEU",
+        "name": "CD1",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          0.256,
+          -1.104,
+          3.029
+        ]
+      },
+      {
+        "index": 97,
+        "unique_name": "C062",
+        "residue": 11,
+        "resname": "LEU",
+        "pdb_resname": "LEU",
+        "name": "CD2",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          0.526,
+          1.254,
+          2.25
+        ]
+      },
+      {
+        "index": 98,
+        "unique_name": "N063",
+        "residue": 12,
+        "resname": "SER",
+        "pdb_resname": "SER",
+        "name": "N",
+        "element": "N",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          1.525,
+          0.493,
+          -0.608
+        ]
+      },
+      {
+        "index": 99,
+        "unique_name": "C064",
+        "residue": 12,
+        "resname": "SER",
+        "pdb_resname": "SER",
+        "name": "CA",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "S",
+        "ideal": [
+          0.1,
+          0.469,
+          -0.252
+        ]
+      },
+      {
+        "index": 100,
+        "unique_name": "C065",
+        "residue": 12,
+        "resname": "SER",
+        "pdb_resname": "SER",
+        "name": "C",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -0.053,
+          0.004,
+          1.173
+        ]
+      },
+      {
+        "index": 101,
+        "unique_name": "O066",
+        "residue": 12,
+        "resname": "SER",
+        "pdb_resname": "SER",
+        "name": "O",
+        "element": "O",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          0.751,
+          -0.76,
+          1.649
+        ]
+      },
+      {
+        "index": 102,
+        "unique_name": "C067",
+        "residue": 12,
+        "resname": "SER",
+        "pdb_resname": "SER",
+        "name": "CB",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -0.642,
+          -0.489,
+          -1.184
+        ]
+      },
+      {
+        "index": 103,
+        "unique_name": "O068",
+        "residue": 12,
+        "resname": "SER",
+        "pdb_resname": "SER",
+        "name": "OG",
+        "element": "O",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -0.496,
+          -0.049,
+          -2.535
+        ]
+      },
+      {
+        "index": 104,
+        "unique_name": "N069",
+        "residue": 13,
+        "resname": "PRO",
+        "pdb_resname": "PRO",
+        "name": "N",
+        "element": "N",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -0.816,
+          1.108,
+          0.254
+        ]
+      },
+      {
+        "index": 105,
+        "unique_name": "C06A",
+        "residue": 13,
+        "resname": "PRO",
+        "pdb_resname": "PRO",
+        "name": "CA",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "S",
+        "ideal": [
+          0.001,
+          -0.107,
+          0.509
+        ]
+      },
+      {
+        "index": 106,
+        "unique_name": "C06B",
+        "residue": 13,
+        "resname": "PRO",
+        "pdb_resname": "PRO",
+        "name": "C",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          1.408,
+          0.091,
+          0.005
+        ]
+      },
+      {
+        "index": 107,
+        "unique_name": "O06C",
+        "residue": 13,
+        "resname": "PRO",
+        "pdb_resname": "PRO",
+        "name": "O",
+        "element": "O",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          1.65,
+          0.98,
+          -0.777
+        ]
+      },
+      {
+        "index": 108,
+        "unique_name": "C06D",
+        "residue": 13,
+        "resname": "PRO",
+        "pdb_resname": "PRO",
+        "name": "CB",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -0.703,
+          -1.227,
+          -0.286
+        ]
+      },
+      {
+        "index": 109,
+        "unique_name": "C06E",
+        "residue": 13,
+        "resname": "PRO",
+        "pdb_resname": "PRO",
+        "name": "CG",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -2.163,
+          -0.753,
+          -0.439
+        ]
+      },
+      {
+        "index": 110,
+        "unique_name": "C06F",
+        "residue": 13,
+        "resname": "PRO",
+        "pdb_resname": "PRO",
+        "name": "CD",
+        "element": "C",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          -2.218,
+          0.614,
+          0.276
+        ]
+      },
+      {
+        "index": 111,
+        "unique_name": "N070",
+        "residue": 14,
+        "resname": "NH2CAP",
+        "pdb_resname": "Q00",
+        "name": "N",
+        "element": "N",
+        "formal_charge": 0,
+        "stereo": "N",
+        "ideal": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "bonds": [
+      {
+        "atoms": [
+          0,
+          1
+        ],
+        "order": 2,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          0,
+          2
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          3,
+          4
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          4,
+          5
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          4,
+          7
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          5,
+          6
+        ],
+        "order": 2,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          7,
+          8
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          7,
+          9
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          10,
+          11
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          11,
+          12
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          11,
+          14
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          12,
+          13
+        ],
+        "order": 2,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          14,
+          15
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          16,
+          17
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          17,
+          18
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          17,
+          20
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          18,
+          19
+        ],
+        "order": 2,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          20,
+          21
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          21,
+          22
+        ],
+        "order": 2,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          21,
+          23
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          22,
+          24
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          23,
+          25
+        ],
+        "order": 2,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          24,
+          26
+        ],
+        "order": 2,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          25,
+          26
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          27,
+          28
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          28,
+          29
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          28,
+          31
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          29,
+          30
+        ],
+        "order": 2,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          31,
+          32
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          32,
+          33
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          33,
+          34
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          35,
+          36
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          36,
+          37
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          36,
+          39
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          37,
+          38
+        ],
+        "order": 2,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          39,
+          40
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          40,
+          41
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          41,
+          42
+        ],
+        "order": 2,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          41,
+          43
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          44,
+          45
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          45,
+          46
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          45,
+          48
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          46,
+          47
+        ],
+        "order": 2,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          48,
+          49
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          49,
+          50
+        ],
+        "order": 2,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          49,
+          51
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          50,
+          52
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          51,
+          53
+        ],
+        "order": 2,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          52,
+          54
+        ],
+        "order": 2,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          53,
+          54
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          54,
+          55
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          56,
+          57
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          57,
+          58
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          57,
+          60
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          58,
+          59
+        ],
+        "order": 2,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          60,
+          61
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          61,
+          62
+        ],
+        "order": 2,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          61,
+          63
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          62,
+          64
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          63,
+          65
+        ],
+        "order": 2,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          63,
+          66
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          64,
+          65
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          65,
+          67
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          66,
+          68
+        ],
+        "order": 2,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          67,
+          69
+        ],
+        "order": 2,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          68,
+          69
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          70,
+          71
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          71,
+          72
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          71,
+          80
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          72,
+          74
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          73,
+          74
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          73,
+          75
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          75,
+          76
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          76,
+          77
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          77,
+          78
+        ],
+        "order": 2,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          77,
+          79
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          80,
+          81
+        ],
+        "order": 2,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          82,
+          83
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          83,
+          84
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          83,
+          86
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          84,
+          85
+        ],
+        "order": 2,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          86,
+          87
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          87,
+          88
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          87,
+          89
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          90,
+          91
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          91,
+          92
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          91,
+          94
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          92,
+          93
+        ],
+        "order": 2,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          94,
+          95
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          95,
+          96
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          95,
+          97
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          98,
+          99
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          99,
+          100
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          99,
+          102
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          100,
+          101
+        ],
+        "order": 2,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          102,
+          103
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          104,
+          105
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          104,
+          110
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          105,
+          106
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          105,
+          108
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          106,
+          107
+        ],
+        "order": 2,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          108,
+          109
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          109,
+          110
+        ],
+        "order": 1,
+        "kind": "intra"
+      },
+      {
+        "atoms": [
+          0,
+          3
+        ],
+        "order": 1,
+        "kind": "polymer"
+      },
+      {
+        "atoms": [
+          5,
+          10
+        ],
+        "order": 1,
+        "kind": "polymer"
+      },
+      {
+        "atoms": [
+          12,
+          16
+        ],
+        "order": 1,
+        "kind": "polymer"
+      },
+      {
+        "atoms": [
+          18,
+          27
+        ],
+        "order": 1,
+        "kind": "polymer"
+      },
+      {
+        "atoms": [
+          29,
+          35
+        ],
+        "order": 1,
+        "kind": "polymer"
+      },
+      {
+        "atoms": [
+          37,
+          44
+        ],
+        "order": 1,
+        "kind": "polymer"
+      },
+      {
+        "atoms": [
+          46,
+          56
+        ],
+        "order": 1,
+        "kind": "polymer"
+      },
+      {
+        "atoms": [
+          58,
+          70
+        ],
+        "order": 1,
+        "kind": "polymer"
+      },
+      {
+        "atoms": [
+          80,
+          82
+        ],
+        "order": 1,
+        "kind": "polymer"
+      },
+      {
+        "atoms": [
+          84,
+          90
+        ],
+        "order": 1,
+        "kind": "polymer"
+      },
+      {
+        "atoms": [
+          92,
+          98
+        ],
+        "order": 1,
+        "kind": "polymer"
+      },
+      {
+        "atoms": [
+          100,
+          104
+        ],
+        "order": 1,
+        "kind": "polymer"
+      },
+      {
+        "atoms": [
+          106,
+          111
+        ],
+        "order": 1,
+        "kind": "polymer"
+      },
+      {
+        "atoms": [
+          34,
+          78
+        ],
+        "order": 1,
+        "kind": "staple"
+      }
+    ],
+    "net_charge": 0,
+    "cap_names": [
+      "ACE",
+      "NH2CAP"
+    ],
+    "pdb_aliases": {
+      "Q00": "NH2CAP"
+    },
+    "one_letter_codes": {
+      "THR": "T",
+      "TRP": "W",
+      "SER": "S",
+      "NH2CAP": "X",
+      "LEU": "L",
+      "GLU": "E",
+      "HRG": "R",
+      "PRO": "P",
+      "TYR": "Y",
+      "NLE": "L",
+      "ACE": "X",
+      "PHE": "F"
+    },
+    "user_ccd_text": "data_ACE\nloop_\n_chem_comp.pdbx_type\n_chem_comp.pdbx_modified_date\n_chem_comp.pdbx_release_status\n_chem_comp.pdbx_model_coordinates_missing_flag\n_chem_comp.pdbx_initial_date\n_chem_comp.pdbx_model_coordinates_db_code\n_chem_comp.pdbx_pcm\n_chem_comp.pdbx_subcomponent_list\n_chem_comp.type\n_chem_comp.formula\n_chem_comp.pdbx_synonyms\n_chem_comp.pdbx_replaced_by\n_chem_comp.pdbx_ideal_coordinates_details\n_chem_comp.id\n_chem_comp.pdbx_processing_site\n_chem_comp.one_letter_code\n_chem_comp.pdbx_ambiguous_flag\n_chem_comp.formula_weight\n_chem_comp.pdbx_model_coordinates_details\n_chem_comp.three_letter_code\n_chem_comp.pdbx_formal_charge\n_chem_comp.pdbx_ideal_coordinates_missing_flag\n_chem_comp.pdbx_replaces\n_chem_comp.name\n_chem_comp.mon_nstd_parent_comp_id\nHETAIN 2025-12-15 REL N 1999-07-08 '?' Y '?' NON-POLYMER 'C2 H3 O' '?' '?' '?' ACE EBI '?' N 43.045000 '?' ACE 0 N ACU 'ACE bound fragment for 9GFE' '?'\n#\nloop_\n_chem_comp_atom.pdbx_model_Cartn_z_ideal\n_chem_comp_atom.alt_atom_id\n_chem_comp_atom.pdbx_n_terminal_atom_flag\n_chem_comp_atom.charge\n_chem_comp_atom.model_Cartn_x\n_chem_comp_atom.pdbx_c_terminal_atom_flag\n_chem_comp_atom.pdbx_ordinal\n_chem_comp_atom.pdbx_model_Cartn_y_ideal\n_chem_comp_atom.pdbx_backbone_atom_flag\n_chem_comp_atom.pdbx_component_comp_id\n_chem_comp_atom.pdbx_stereo_config\n_chem_comp_atom.model_Cartn_z\n_chem_comp_atom.pdbx_aromatic_flag\n_chem_comp_atom.pdbx_leaving_atom_flag\n_chem_comp_atom.type_symbol\n_chem_comp_atom.model_Cartn_y\n_chem_comp_atom.pdbx_align\n_chem_comp_atom.pdbx_component_atom_id\n_chem_comp_atom.comp_id\n_chem_comp_atom.pdbx_model_Cartn_x_ideal\n_chem_comp_atom.atom_id\n0.000 C N 0 0.772 Y 1 0.453 Y ACE N 6.578 N N C -10.072 1 C ACE -0.133 C\n0.000 O N 0 1.973 Y 2 -0.252 Y ACE N 6.862 N N O -10.223 1 O ACE -1.113 O\n0.000 CH3 N 0 -0.322 N 3 -0.167 N ACE N 7.405 N N C -10.677 1 CH3 ACE 1.241 CH3\n#\nloop_\n_chem_comp_bond.value_order\n_chem_comp_bond.atom_id_1\n_chem_comp_bond.pdbx_stereo_config\n_chem_comp_bond.pdbx_ordinal\n_chem_comp_bond.comp_id\n_chem_comp_bond.atom_id_2\n_chem_comp_bond.pdbx_aromatic_flag\nDOUB C N 1 ACE O N\nSING C N 2 ACE CH3 N\n#\n\ndata_NLE\nloop_\n_chem_comp.pdbx_model_coordinates_details\n_chem_comp.pdbx_initial_date\n_chem_comp.pdbx_model_coordinates_db_code\n_chem_comp.pdbx_pcm\n_chem_comp.pdbx_subcomponent_list\n_chem_comp.type\n_chem_comp.formula\n_chem_comp.pdbx_synonyms\n_chem_comp.pdbx_type\n_chem_comp.pdbx_modified_date\n_chem_comp.pdbx_release_status\n_chem_comp.pdbx_model_coordinates_missing_flag\n_chem_comp.three_letter_code\n_chem_comp.pdbx_formal_charge\n_chem_comp.pdbx_ideal_coordinates_missing_flag\n_chem_comp.pdbx_replaces\n_chem_comp.name\n_chem_comp.mon_nstd_parent_comp_id\n_chem_comp.pdbx_replaced_by\n_chem_comp.id\n_chem_comp.pdbx_ideal_coordinates_details\n_chem_comp.pdbx_processing_site\n_chem_comp.one_letter_code\n_chem_comp.pdbx_ambiguous_flag\n_chem_comp.formula_weight\n'?' 1999-07-08 '?' Y '?' 'L-PEPTIDE LINKING' 'C6 H12 N O2' '?' ATOMP 2024-09-27 REL N NLE 0 N '?' 'NLE bound fragment for 9GFE' LEU '?' NLE Corina EBI L N 130.167000\n#\nloop_\n_chem_comp_atom.model_Cartn_x\n_chem_comp_atom.pdbx_c_terminal_atom_flag\n_chem_comp_atom.pdbx_ordinal\n_chem_comp_atom.pdbx_model_Cartn_y_ideal\n_chem_comp_atom.pdbx_model_Cartn_z_ideal\n_chem_comp_atom.alt_atom_id\n_chem_comp_atom.pdbx_n_terminal_atom_flag\n_chem_comp_atom.charge\n_chem_comp_atom.pdbx_aromatic_flag\n_chem_comp_atom.pdbx_leaving_atom_flag\n_chem_comp_atom.type_symbol\n_chem_comp_atom.model_Cartn_y\n_chem_comp_atom.pdbx_component_atom_id\n_chem_comp_atom.pdbx_align\n_chem_comp_atom.comp_id\n_chem_comp_atom.pdbx_model_Cartn_x_ideal\n_chem_comp_atom.atom_id\n_chem_comp_atom.pdbx_backbone_atom_flag\n_chem_comp_atom.pdbx_component_comp_id\n_chem_comp_atom.pdbx_stereo_config\n_chem_comp_atom.model_Cartn_z\n16.557 N 1 1.773 0.288 N Y 0 N N N 39.518 N 1 NLE 0.720 N Y NLE N 17.898\n15.812 N 2 0.319 0.492 CA N 0 N N C 40.611 CA 1 NLE 0.763 CA Y NLE S 17.285\n16.773 Y 3 -0.218 0.003 C N 0 N N C 41.690 C 1 NLE 2.084 C Y NLE N 16.789\n16.479 Y 4 0.426 -0.776 O N 0 N N O 42.322 O 1 NLE 2.747 O Y NLE N 15.753\n14.816 N 6 -0.340 -0.289 CB N 0 N N C 41.205 CB 1 NLE -0.375 CB N NLE N 18.283\n13.697 N 7 0.110 0.290 CG N 0 N N C 40.254 CG 1 NLE -1.718 CG N NLE N 18.678\n12.730 N 8 -0.549 -0.491 CD N 0 N N C 40.911 CD 1 NLE -2.857 CD N NLE N 19.645\n11.636 N 9 -0.099 0.087 CE N 0 N N C 39.956 CE 1 NLE -4.200 CE N NLE N 20.071\n#\nloop_\n_chem_comp_bond.pdbx_stereo_config\n_chem_comp_bond.pdbx_ordinal\n_chem_comp_bond.comp_id\n_chem_comp_bond.value_order\n_chem_comp_bond.atom_id_1\n_chem_comp_bond.pdbx_aromatic_flag\n_chem_comp_bond.atom_id_2\nN 1 NLE SING N N CA\nN 4 NLE SING CA N C\nN 5 NLE SING CA N CB\nN 7 NLE DOUB C N O\nN 10 NLE SING CB N CG\nN 13 NLE SING CG N CD\nN 16 NLE SING CD N CE\n#\n\ndata_HRG\nloop_\n_chem_comp_bond.atom_id_2\n_chem_comp_bond.pdbx_aromatic_flag\n_chem_comp_bond.atom_id_1\n_chem_comp_bond.value_order\n_chem_comp_bond.pdbx_stereo_config\n_chem_comp_bond.pdbx_ordinal\n_chem_comp_bond.comp_id\nCA N N SING N 1 HRG\nCB N CA SING N 4 HRG\nC N CA SING N 5 HRG\n\"CG'\" N CB SING N 7 HRG\n\"CG'\" N CG SING N 10 HRG\nCD N CG SING N 11 HRG\nNE N CD SING N 16 HRG\nCZ N NE SING N 19 HRG\nNH1 N CZ DOUB N 21 HRG\nNH2 N CZ SING N 22 HRG\nO N C DOUB N 26 HRG\n#\nloop_\n_chem_comp.pdbx_ambiguous_flag\n_chem_comp.formula_weight\n_chem_comp.pdbx_model_coordinates_details\n_chem_comp.id\n_chem_comp.pdbx_ideal_coordinates_details\n_chem_comp.pdbx_replaced_by\n_chem_comp.pdbx_processing_site\n_chem_comp.one_letter_code\n_chem_comp.pdbx_replaces\n_chem_comp.name\n_chem_comp.mon_nstd_parent_comp_id\n_chem_comp.pdbx_ideal_coordinates_missing_flag\n_chem_comp.pdbx_formal_charge\n_chem_comp.three_letter_code\n_chem_comp.pdbx_model_coordinates_missing_flag\n_chem_comp.pdbx_modified_date\n_chem_comp.pdbx_type\n_chem_comp.pdbx_release_status\n_chem_comp.type\n_chem_comp.formula\n_chem_comp.pdbx_synonyms\n_chem_comp.pdbx_model_coordinates_db_code\n_chem_comp.pdbx_initial_date\n_chem_comp.pdbx_pcm\n_chem_comp.pdbx_subcomponent_list\nN 188.231000 '?' HRG '?' '?' RCSB R '?' 'HRG bound fragment for 9GFE' ARG N 0 HRG N 2024-09-27 ATOMP REL 'L-PEPTIDE LINKING' 'C7 H16 N4 O2' '?' 1DM7 1999-12-16 Y '?'\n#\nloop_\n_chem_comp_atom.model_Cartn_z\n_chem_comp_atom.pdbx_stereo_config\n_chem_comp_atom.pdbx_backbone_atom_flag\n_chem_comp_atom.pdbx_component_comp_id\n_chem_comp_atom.comp_id\n_chem_comp_atom.pdbx_model_Cartn_x_ideal\n_chem_comp_atom.atom_id\n_chem_comp_atom.pdbx_aromatic_flag\n_chem_comp_atom.type_symbol\n_chem_comp_atom.pdbx_leaving_atom_flag\n_chem_comp_atom.model_Cartn_y\n_chem_comp_atom.pdbx_component_atom_id\n_chem_comp_atom.pdbx_align\n_chem_comp_atom.charge\n_chem_comp_atom.pdbx_model_Cartn_z_ideal\n_chem_comp_atom.pdbx_n_terminal_atom_flag\n_chem_comp_atom.alt_atom_id\n_chem_comp_atom.pdbx_ordinal\n_chem_comp_atom.pdbx_model_Cartn_y_ideal\n_chem_comp_atom.model_Cartn_x\n_chem_comp_atom.pdbx_c_terminal_atom_flag\n63.091 N Y HRG HRG 2.823 N N N N 6.383 N 1 0 -0.298 Y N 1 1.769 -2.019 N\n64.182 S Y HRG HRG 2.800 CA N C N 5.919 CA 1 0 0.365 N CA 2 0.458 -2.626 N\n65.434 N N HRG HRG 1.607 CB N C N 6.506 CB 1 0 -0.147 N CB 3 -0.351 -1.978 N\n65.491 N N HRG HRG -0.887 CG N C N 6.537 CG 1 0 -0.240 N CG 4 -0.473 0.535 N\n65.806 N N HRG HRG 0.307 \"CG'\" N C N 5.759 \"CG'\" 1 0 0.272 N \"CG'\" 5 0.337 -0.714 N\n66.399 N N HRG HRG -2.187 CD N C N 7.671 CD 1 0 0.179 N CD 6 0.216 0.995 N\n66.114 N N HRG HRG -3.330 NE N N N 8.807 NE 1 0 -0.310 N NE 7 -0.560 0.323 N\n66.918 N N HRG HRG -4.611 CZ N C N 9.876 CZ 1 0 -0.054 N CZ 8 -0.133 0.194 N\n68.130 N N HRG HRG -5.628 NH1 N N N 9.909 NH1 1 0 -0.490 N NH1 9 -0.822 0.752 N\n66.490 N N HRG HRG -4.820 NH2 N N N 10.920 NH2 1 0 0.663 N NH2 10 1.022 -0.499 N\n64.137 N Y HRG HRG 4.077 C N C N 6.250 C 1 0 0.059 N C 11 -0.281 -4.136 Y\n65.082 N Y HRG HRG 4.747 O N O N 5.882 O 1 0 -0.894 N O 12 0.038 -4.878 Y\n#\n\ndata_NH2CAP\nloop_\n_chem_comp_bond.pdbx_stereo_config\n_chem_comp_bond.pdbx_ordinal\n_chem_comp_bond.atom_id_2\n_chem_comp_bond.pdbx_aromatic_flag\n_chem_comp_bond.value_order\n_chem_comp_bond.atom_id_1\n_chem_comp_bond.comp_id\nN 1 HN1 N SING N NH2CAP\nN 2 HN2 N SING N NH2CAP\n#\nloop_\n_chem_comp.one_letter_code\n_chem_comp.pdbx_processing_site\n_chem_comp.pdbx_ideal_coordinates_details\n_chem_comp.id\n_chem_comp.pdbx_replaced_by\n_chem_comp.pdbx_model_coordinates_details\n_chem_comp.pdbx_ambiguous_flag\n_chem_comp.formula_weight\n_chem_comp.pdbx_ideal_coordinates_missing_flag\n_chem_comp.three_letter_code\n_chem_comp.pdbx_formal_charge\n_chem_comp.mon_nstd_parent_comp_id\n_chem_comp.name\n_chem_comp.pdbx_replaces\n_chem_comp.pdbx_release_status\n_chem_comp.pdbx_modified_date\n_chem_comp.pdbx_type\n_chem_comp.pdbx_model_coordinates_missing_flag\n_chem_comp.pdbx_subcomponent_list\n_chem_comp.pdbx_pcm\n_chem_comp.pdbx_model_coordinates_db_code\n_chem_comp.pdbx_initial_date\n_chem_comp.pdbx_synonyms\n_chem_comp.formula\n_chem_comp.type\n'?' RCSB Corina NH2CAP '?' '?' Y 16.023000 N NH2 0 '?' 'NH2CAP explicit bound fragment' '?' REL 2024-09-27 HETAIN N '?' Y 2FLY 1999-07-08 '?' 'H2 N' 'L-peptide linking'\n#\nloop_\n_chem_comp_atom.pdbx_backbone_atom_flag\n_chem_comp_atom.pdbx_component_comp_id\n_chem_comp_atom.model_Cartn_z\n_chem_comp_atom.pdbx_stereo_config\n_chem_comp_atom.pdbx_align\n_chem_comp_atom.pdbx_component_atom_id\n_chem_comp_atom.model_Cartn_y\n_chem_comp_atom.type_symbol\n_chem_comp_atom.pdbx_aromatic_flag\n_chem_comp_atom.pdbx_leaving_atom_flag\n_chem_comp_atom.atom_id\n_chem_comp_atom.pdbx_model_Cartn_x_ideal\n_chem_comp_atom.comp_id\n_chem_comp_atom.pdbx_n_terminal_atom_flag\n_chem_comp_atom.alt_atom_id\n_chem_comp_atom.pdbx_model_Cartn_z_ideal\n_chem_comp_atom.charge\n_chem_comp_atom.pdbx_c_terminal_atom_flag\n_chem_comp_atom.model_Cartn_x\n_chem_comp_atom.pdbx_model_Cartn_y_ideal\n_chem_comp_atom.pdbx_ordinal\nY NH2 -7.810 N 1 N 8.978 N N N N 0.000 NH2CAP Y N 0.000 0 N 10.091 0.000 1\nY NH2 -7.810 N 1 HN1 8.978 H N N HN1 -0.385 NH2CAP Y 1HN -0.771 0 N 11.091 -0.545 2\nY NH2 -8.082 N 1 HN2 9.890 H N N HN2 1.020 NH2CAP Y 2HN 0.000 0 N 10.323 0.000 3\n#\n",
+    "protonation_policy": "explicit graph; free amino termini and Lys +1, carboxylates -1, guanidinium +1, histidine neutral; linked amide nitrogens neutral; phosphate single-bond terminal O -1",
+    "coordinate_policy": "No bound or prediction coordinates for template generation; ETKDGv3 starts from connectivity. Reference torsion may classify otherwise unlabeled E/Z only.",
+    "staple": {
+      "positions": [
+        5,
+        9
+      ],
+      "atoms": [
+        "CE",
+        "NH1"
+      ],
+      "order": 1,
+      "stereo": null,
+      "stereo_source": null,
+      "stereo_neighbors": []
+    },
+    "terminal_carboxylate_OXT_added": false
+  },
+  "peptide": {
+    "chain_id": "B",
+    "tokens": [
+      "ACE",
+      "T",
+      "S",
+      "F",
+      "NLE",
+      "E",
+      "Y",
+      "W",
+      "HRG",
+      "L",
+      "L",
+      "S",
+      "P",
+      "NH2CAP"
+    ],
+    "crosslink": {
+      "positions": [
+        5,
+        9
+      ],
+      "atoms": [
+        "CE",
+        "NH1"
+      ],
+      "bond_order": 1,
+      "stereo": null
+    },
+    "disulfides": [],
+    "residue_names": [
+      "ACE",
+      "THR",
+      "SER",
+      "PHE",
+      "NLE",
+      "GLU",
+      "TYR",
+      "TRP",
+      "HRG",
+      "LEU",
+      "LEU",
+      "SER",
+      "PRO",
+      "NH2CAP"
+    ]
+  },
+  "template": {
+    "source": "stapep"
+  },
+  "af3": {
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "num_samples": 5,
+    "num_recycles": 10
+  },
+  "guidance": {
+    "root_repeat": 6,
+    "middle_repeat": 1,
+    "endpoint_weight": 2.0,
+    "beta_max": 0.4,
+    "late_window_start": 0.4,
+    "max_step": 1.0,
+    "enabled": true
+  }
+}

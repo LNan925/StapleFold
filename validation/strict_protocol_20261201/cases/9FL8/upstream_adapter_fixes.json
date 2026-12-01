@@ -1,0 +1,30 @@
+{
+  "upstream_source_unchanged": true,
+  "residue_name_corrections": [
+    {
+      "residue": 12,
+      "from": "HIS",
+      "to": "HIP"
+    },
+    {
+      "residue": 19,
+      "from": "NME",
+      "to": "NHE"
+    }
+  ],
+  "residue_number_correction": "Normalize full capped PDB residues to registered 1..N for LEaP numeric selectors; coordinates unchanged.",
+  "terminal_amide_reason": "PrepareProt accepts NH2 but inserts NME; native Amber NHE preserves NH2 chemistry.",
+  "covalent_rows": [
+    {
+      "Res1": 4,
+      "Atom1": "C2",
+      "Res2": 8,
+      "Atom2": "C2",
+      "nBonds": 2,
+      "Frcmod": "/workspace/StapleFold/releases/0.3.0-dev0-20261201/cases/strict_protocol/9FL8/parameters/assets/builtin/frcmod.PS5_PS5"
+    }
+  ],
+  "covalent_fix_reason": "Upstream repeats row 0 and omits nBonds; use every supplied numeric row and bond order.",
+  "additional_parameter_loads": [],
+  "geometric_repairs_added": false
+}

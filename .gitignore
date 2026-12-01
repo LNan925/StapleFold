@@ -29,6 +29,7 @@ kubeconfig*
 
 # Keep the original experiments locally; publish the documented inputs only.
 /cases/*
+!/cases/strict_protocol/
 !/cases/9GF9/
 /cases/9GF9/*
 !/cases/9GF9/README.md
@@ -49,6 +50,9 @@ kubeconfig*
 !/results/9GF9_summary.csv
 
 /validation/*
+!/validation/strict_protocol_20261201/
+!/validation/publication_checks_030.json
+!/validation/repository_cluster_sync_030.json
 !/validation/legacy_template.pdb
 !/validation/legacy_example/
 !/validation/IMPLEMENTATION_REPORT.json
@@ -65,3 +69,4 @@ kubeconfig*
 # Unrelated StaPep permeability models, notebooks and datasets are not required.
 /upstream/stapep-0.3.0/models/
 /upstream/stapep-0.3.0/example/
+/upstream/stapep-notebook-20261201/stapep/models/

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "staplefold"
-version = "0.2.0.dev2"
+version = "0.3.0.dev0"
 description = "Unified StaPep and modified AlphaFold 3 inference workflow"
 readme = "README.md"
 requires-python = ">=3.11"

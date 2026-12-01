@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "version": "0.3.0.dev0",
+  "protocol": "stapep_ff14sb_esmfold_1ns_v1",
+  "local_tests_passed": 37,
+  "GPU_cases_passed": 5,
+  "independent_audits_passed": 5,
+  "installed_wheel_check": "PASS",
+  "entrypoint": "/workspace/StapleFold/staplefold",
+  "source_manifest_sha256": "e40c74b82052cdcfb54b9fb3d83395d1c6c917cfc457e4a2ca7116ac03442d9c",
+  "AF3_run": false,
+  "old_campaign_still_paused": true,
+  "active_regression_GPU_jobs": 0,
+  "utc": "2026-12-01T13:56:43.176176+00:00"
+}

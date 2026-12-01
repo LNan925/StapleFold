@@ -1,5 +1,28 @@
 # Changelog
 
+## 0.3.0.dev0 — 2026-12-01
+
+- Make `stapep_ff14sb_esmfold_1ns_v1` the required protocol for newly generated templates.
+- Require complete registered chemistry and a graph-bound split-residue parameter manifest; reject legacy whole-peptide and RDKit/sequence initialization paths.
+- Pin audited upstream PrepareProt/Simulation sources and preserve ESMFold, construction, minimization, trajectory and representative-frame provenance.
+- Preserve actual terminal caps/protonation; check topology, hydrogen counts, ff14SB parameters, chirality and E/Z before accepting templates.
+- Allow one audited sidechain-only reconstruction for a supported declared E/Z crosslink when plain minimization fails only that stereochemistry check.
+- Preserve upstream real-frame selection without extra restraints or post-MD minimization.
+- Add five portable template-only examples and regression validation. Historical outputs and paused campaigns are retained.
+
+The five template runs and 37-test record belong to the validated candidate
+snapshot identified by its 126-entry source manifest. This release integrates
+that protocol with the existing GitHub naming/compatibility fixes; it does not
+report a new AF3 experiment. Release CPU/package checks and the deployment/source
+comparison are recorded separately in `validation/publication_checks_030.json`
+and `validation/repository_cluster_sync_030.json`.
+
+Two malformed-input validation gaps remain documented in
+[STRICT_INPUT_AUDIT.md](docs/STRICT_INPUT_AUDIT.md). They do not affect the five
+audited manifests. The deployed protocol implementation is preserved for this
+sync; passing those cases does not establish protection against arbitrary new
+inputs or validate new chemistry.
+
 ## 0.2.0.dev2 — 2026-12-01
 
 Use the correct StapleFold name in current source paths and deployment interfaces.

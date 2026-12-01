@@ -1,4 +1,8 @@
-"""Geometry metadata checks without importing OpenMM, ParmEd or model weights."""
+"""Retained graph-helper checks, independent of the current generation route.
+
+Historical geometry utilities are tested directly without authorizing the old
+whole-peptide backend through configuration normalization or loading runtimes.
+"""
 import copy
 from pathlib import Path
 from types import SimpleNamespace
@@ -12,7 +16,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from staplefold.backends.graph_template import geometry_spec, staple_geometry
 from staplefold.backends.template import geometry
 from staplefold.chemistry import graph_hash
-from staplefold.config import load_config
+from staplefold.io import read_json
 
 
 def registered_graph(order=1):
@@ -41,9 +45,9 @@ def topology(spec):
 
 
 class RegisteredGraphGeometry(unittest.TestCase):
-    def test_existing_9gf9_single_bridge_needs_no_new_metadata(self):
-        config = load_config(ROOT / "cases/9GF9/case.json")
-        spec = config["chemistry"]
+    def test_archived_9gf9_single_bridge_needs_no_new_helper_metadata(self):
+        config = read_json(ROOT / "cases/9GF9/case.json")
+        spec = read_json(ROOT / "cases/9GF9" / config["chemistry"])
         self.assertNotIn("staple", spec)
         result = staple_geometry(spec, config["peptide"]["crosslink"])
         self.assertEqual(result["endpoint_indices"], [50, 79])

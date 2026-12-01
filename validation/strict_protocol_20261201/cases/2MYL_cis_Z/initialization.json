@@ -1,0 +1,9 @@
+{
+  "method": "ESMFold through original PrepareProt._seq_to_pdb",
+  "stapep_sequence": "Ac-N-S-G-L-S-F-E-PS5-L-Y-R-PS5-A-Y-T-M-V-L-H-K-NH2",
+  "esmfold_sequence": "NSGLSFEALYRAAYTMVLHK",
+  "nonstandard_replacement": "A",
+  "terminal_caps_removed_from_esmfold_input": true,
+  "bound_structure_coordinates_used": false,
+  "structure_construction": "PrepareProt PDB editing and LEaP sidechain completion"
+}

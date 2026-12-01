@@ -1,0 +1,73 @@
+{
+  "status": "STRICT_STAPEP_TEMPLATE_GENERATED",
+  "protocol": "stapep_ff14sb_esmfold_1ns_v1",
+  "explicit_stereochemistry_construction": {
+    "status": "NOT_REQUIRED",
+    "rebuild_attempts": 0
+  },
+  "backend": "stapep PrepareProt + Simulation",
+  "chemical_graph_sha256": "dcfb53bf8a4a13b3fa550029f95e52506205e5d87c60ae07d4359d92430e1f05",
+  "force_field": "ff14SB standard residues plus explicit nonstandard residue/link assets",
+  "parameter_manifest_sha256": "9607aaf602afec85936a242cf9eb38407fa3ab1c686e59e767becbbd582273dd",
+  "parameter_files": {
+    "/workspace/StapleFold/releases/0.3.0-dev0-20261201/cases/strict_protocol/9GFC/parameters/assets/NLX_HRX/HRC.prepin": "e9a4321b2a79c12bcaf3c520c37a294347533b0de27489785e53a1f394c7a590",
+    "/workspace/StapleFold/releases/0.3.0-dev0-20261201/cases/strict_protocol/9GFC/parameters/assets/NLX_HRX/NLC.prepin": "638d53f50a49011de3f1ea8f0e1975faf5f2f57ddfc64aef03773b2e78b9afc5",
+    "/workspace/StapleFold/releases/0.3.0-dev0-20261201/cases/strict_protocol/9GFC/parameters/assets/NLX_HRX/frcmod.HRC": "c60a09502da25f3dd7bc3449bddd6353f6199443f32f24602557747ce7a7f204",
+    "/workspace/StapleFold/releases/0.3.0-dev0-20261201/cases/strict_protocol/9GFC/parameters/assets/NLX_HRX/frcmod.NLC": "c60a09502da25f3dd7bc3449bddd6353f6199443f32f24602557747ce7a7f204",
+    "/workspace/StapleFold/releases/0.3.0-dev0-20261201/cases/strict_protocol/9GFC/parameters/assets/NLX_HRX/frcmod.NLC_HRC": "c60a09502da25f3dd7bc3449bddd6353f6199443f32f24602557747ce7a7f204",
+    "/workspace/StapleFold/releases/0.3.0-dev0-20261201/cases/strict_protocol/9GFC/parameters/strict_manifest.json": "9607aaf602afec85936a242cf9eb38407fa3ab1c686e59e767becbbd582273dd"
+  },
+  "amber_ff14sb_files": {
+    "/workspace/LN_projects/stapep/envs/stapep/dat/leap/cmd/leaprc.protein.ff14SB": "e96bd5b9d5fba9c027050e33efd3414e4d26ff616566b08730abedc554fac98c",
+    "/workspace/LN_projects/stapep/envs/stapep/dat/leap/parm/parm10.dat": "dc0c02d28fb7ee4f04d0a5edee3cd62968ba5e9bdb69e0f728bf01d242d7d062",
+    "/workspace/LN_projects/stapep/envs/stapep/dat/leap/parm/frcmod.ff14SB": "d7240947ca454e49fa2419343cff0090c1e9c02f39618e826d99fc5f1b29dc73",
+    "/workspace/LN_projects/stapep/envs/stapep/dat/leap/lib/amino12.lib": "dcd92afbb7ee4c8a737f1ad47eb714618b6c186759c902cd5c06c22a5378df77",
+    "/workspace/LN_projects/stapep/envs/stapep/dat/leap/lib/aminoct12.lib": "4f45d160211ae20450ee59632012cba3ada60a5129de410da1bfbfd7f9a9a5f7",
+    "/workspace/LN_projects/stapep/envs/stapep/dat/leap/lib/aminont12.lib": "a7a267adbe63c3559283204ffd135b37e14dac0f33a7eae76f94cba80a56b58c"
+  },
+  "source_files": {
+    "/workspace/StapleFold/releases/0.3.0-dev0-20261201/upstream/stapep-notebook-20261201/stapep/molecular_dynamics.py": "100b22ac6af17500bf5733e5f8d147ffa35b5b7a5fb52c7e0c915dbd5bb2bafc",
+    "/workspace/StapleFold/releases/0.3.0-dev0-20261201/upstream/stapep-notebook-20261201/stapep/structure.py": "e4a9a4357d493eb16d6f581b0f9d79a8cbf00ec702fd2b6552f15db63c9c75fe",
+    "/workspace/StapleFold/releases/0.3.0-dev0-20261201/upstream/stapep-notebook-20261201/stapep/utils.py": "98fb87d4bfd2ae7fc47e06a904d959dd079bb62e2d0b4e779e26e58fb5042fd4",
+    "/workspace/StapleFold/releases/0.3.0-dev0-20261201/upstream/stapep-notebook-20261201/stapep/esmfold.py": "979c755a5fb05505738980d34f856a2dc5653350650b139bc3109ff3ff9a16ec",
+    "/workspace/StapleFold/releases/0.3.0-dev0-20261201/upstream/stapep-notebook-20261201/stapep/generate_template.py": "b8022e44b4964b366845c0c9a29612227b5e805a74c0ca863966e1e151d2ed8d",
+    "/workspace/StapleFold/releases/0.3.0-dev0-20261201/upstream/stapep-notebook-20261201/stapep/generate_covalent_template.py": "7605fd9a1eae5234dc4d5081bb544d09b6bd9204dc63740908c8396bb6bfbd5f",
+    "/workspace/StapleFold/releases/0.3.0-dev0-20261201/upstream/stapep-notebook-20261201/stapep/params.py": "789a877a23110e8063cdce136acabda9332cf1900116dc0d071b93e0d20a826a",
+    "/workspace/StapleFold/releases/0.3.0-dev0-20261201/src/staplefold/backends/strict_template.py": "67d2bd5bbd4ec377a1fafa06732fbc588e9561da994b2538e0b9d5798b38d7f2",
+    "/workspace/StapleFold/releases/0.3.0-dev0-20261201/src/staplefold/backends/strict_validation.py": "a1c34316868a1badb60e393420cbc416c290d6f07716aa6ddd66b259c9ca08b6",
+    "/workspace/StapleFold/releases/0.3.0-dev0-20261201/src/staplefold/backends/strict_stereo.py": "9612ce45c561dcf1b94274320183cd4a508060390b2886c06e6e7fd15b88a76e",
+    "/workspace/StapleFold/releases/0.3.0-dev0-20261201/src/staplefold/template_protocol.py": "0ad66b9c062d1cfa55c4e33493c07ebc43d62527638b068d396703abe47a416f"
+  },
+  "sequence": "Ac-T-S-F-NLC-E-Y-W-HRC-L-L-S-P-NH2",
+  "ESMFold_input": "TSFAEYWALLSP",
+  "initialization": "esmfold",
+  "bound_structure_coordinates_used": false,
+  "MD_steps": 500000,
+  "timestep_fs": 2.0,
+  "MD_ns": 1.0,
+  "trajectory_frames": 5000,
+  "selected_frame_index_zero_based": 2615,
+  "selection": "real trajectory frame nearest aligned trajectory mean by C-alpha RMSD",
+  "post_MD_minimization": false,
+  "extra_restraints": false,
+  "AF3_prediction_run": false,
+  "total_wall_seconds": 64.00519919395447,
+  "independent_topology_stereochemistry_geometry_audit_passed": true,
+  "terminal_amide": {
+    "graph_position": 14,
+    "restored_according_to_registered_graph": true,
+    "full_hydrogen_representative": "upstream_mean_representative.pdb",
+    "template_pdb_contains_heavy_atoms_only": true
+  },
+  "output_files": {
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/9GFC/template/attempt_001/template.pdb": "819a0bf2ff88ef412852e85470418aaeac39fe4d6a8bfa183b90e7ce50a60b3c",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/9GFC/template/attempt_001/esmfold_raw.pdb": "5810842a7e8009cddcb4b062daca117bd7d741e0a3b96942a76cec5a94f2b5e9",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/9GFC/template/attempt_001/initial_structure.pdb": "315ea507b6e0a2f04243979d6c9db8df037deeb531efca3d0f946964ee96e3d6",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/9GFC/template/attempt_001/minimized.pdb": "159e44d80c297f69627865a4f8d2be77b3dad15fb1b1c1699aadf43880259a2b",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/9GFC/template/attempt_001/last_frame.pdb": "66885bcfe62978a5803e97315ec16e0b804c79a309d5431ea361f579b72d02e3",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/9GFC/template/attempt_001/upstream_mean_representative.pdb": "f2abfd0e3f9e47d5ce539b1e17f5e61f8ba72ee8f2bb116ed3508890a4f5c6dc",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/9GFC/template/attempt_001/MD_EXECUTION.json": "89f86bbcf26e85ffd9217c318f04a2f08508160e87b71fe635ef4ee78be4f326",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/9GFC/template/attempt_001/OUTPUT_SELECTION.json": "f2ae6b490a6ba9823e829c870e8027e226476eb2dec3570aea991acc1bfdffee",
+    "/workspace/staplefold_protocol_v1_regression_20261201/runs/9GFC/template/attempt_001/topology_identity.json": "77ccc3c7f7dfc173377948010aae41655751be3d4e9f4ed5e17d7aa94102fb2f"
+  }
+}

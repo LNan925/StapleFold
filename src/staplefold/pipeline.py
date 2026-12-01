@@ -33,17 +33,18 @@ def external_fingerprint(config, runtime):
         paths.append(config["template"]["pdb"])
     if runtime.get("af3_runner"):
         paths.append(runtime["af3_runner"])
-    if runtime.get("parameters_dir"):
-        paths.extend(str(p) for p in sorted(Path(runtime["parameters_dir"]).iterdir()) if p.is_file())
-    if runtime.get("graph_parameters_dir"):
-        paths.extend(str(Path(runtime["graph_parameters_dir"]) / name) for name in ("peptide.prmtop", "peptide.inpcrd", "atom_mapping.json", "sequence_built.sdf", "parameter_audit.json"))
-    return {str(p): sha256(p) for p in paths}
+    files = {str(p): sha256(p) for p in paths}
+    if config["template"]["source"] == "stapep":
+        from .template_protocol import strict_external_files
+        files.update(strict_external_files(config, runtime))
+    return files
 
 
 def validate_runtime(config, runtime, until):
     if config["template"]["source"] == "stapep":
-        if config["template"]["backend"] == "molecular_graph":
-            require(runtime.get("graph_parameters_dir") and (Path(runtime["graph_parameters_dir"]) / "parameter_audit.json").is_file(), "Registered graph parameters have not passed the parameter audit")
+        from .template_protocol import validate_template_settings, strict_external_files
+        validate_template_settings(config["template"])
+        strict_external_files(config, runtime)
         for key in ("stapep_python", "amberhome"):
             require(key in runtime and Path(runtime[key]).exists(), f"Missing runtime.{key}")
         require((Path(runtime["amberhome"]) / "bin/tleap").is_file(), "AmberTools tleap not found under runtime.amberhome")

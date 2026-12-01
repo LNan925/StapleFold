@@ -100,40 +100,20 @@ def normalize_config(raw, base):
         from .chemistry import validate_graph
         validate_graph(graph, names, c["peptide"]["crosslink"])
     template = c.setdefault("template", {})
-    allowed(template, ("source", "pdb", "pdb_chain", "provenance", "initialization", "steps", "report_interval", "platform", "esm_device", "random_seed", "use_af3_template", "expected_charge", "backend", "timestep_fs", "esmfold_parent_map", "temporal_bond_policy"), "template")
-    template.setdefault("backend", "molecular_graph" if graph else "legacy")
-    require(template["backend"] == ("molecular_graph" if graph else "legacy"), "Template backend must match the registered chemistry")
+    allowed(template, ("source", "pdb", "pdb_chain", "provenance", "initialization", "steps", "report_interval", "platform", "esm_device", "random_seed", "use_af3_template", "expected_charge", "backend", "protocol", "timestep_fs", "esmfold_parent_map"), "template")
     template.setdefault("source", "stapep")
     require(template["source"] in ("stapep", "existing"), "template.source must be stapep or existing")
     if template["source"] == "existing":
         require("pdb" in template, "Existing template requires template.pdb")
         template["pdb"] = absolute(template["pdb"], base)
         require(bool(template.get("provenance")), "Existing template requires an explicit provenance description")
-    parent_map = template.setdefault("esmfold_parent_map", {})
-    require(isinstance(parent_map, dict) and all(isinstance(k, str) and isinstance(v, str) and len(v) == 1 and v in AA for k, v in parent_map.items()), "Invalid template.esmfold_parent_map")
-    template.setdefault("initialization", "esmfold")
-    require(template["initialization"] in ("esmfold", "sequence"), "template.initialization must be esmfold or sequence")
-    if parent_map:
-        require(template["source"] == "stapep" and template["backend"] == "molecular_graph" and template["initialization"] == "esmfold", "Nonempty template.esmfold_parent_map requires a generated molecular_graph template with ESMFold initialization")
-        parent_residues = {r["ccd"] for r in graph["residues"] if r["ccd"] not in graph["cap_names"]}
-        require(set(parent_map) <= parent_residues, f"template.esmfold_parent_map contains absent or cap CCD keys: {sorted(set(parent_map) - parent_residues)}")
-    template.setdefault("timestep_fs", 2.0)
-    require(type(template["timestep_fs"]) in (int, float) and 0 < template["timestep_fs"] <= 2 and math.isfinite(template["timestep_fs"]), "template.timestep_fs must be finite and in (0,2]")
-    require(template["backend"] == "molecular_graph" or template["timestep_fs"] == 2, "Non-default timestep requires molecular_graph backend")
-    template.setdefault("temporal_bond_policy", "strict")
-    require(template["temporal_bond_policy"] in ("strict", "thermal"), "template.temporal_bond_policy must be strict or thermal")
-    template.setdefault("steps", 500000)
-    template.setdefault("report_interval", 100)
-    steps = positive_int(template["steps"], "template.steps")
-    interval = positive_int(template["report_interval"], "template.report_interval")
-    require(steps % interval == 0 and steps // interval >= 100, "MD steps must be divisible by report_interval and store at least 100 frames")
-    template.setdefault("platform", "CUDA")
-    require(template["platform"] in ("CUDA", "CPU", "Reference"), "Invalid OpenMM platform")
-    template.setdefault("esm_device", "cuda" if template["platform"] == "CUDA" else "cpu")
-    require(template["esm_device"] in ("cuda", "cpu"), "Invalid ESMFold device")
-    template.setdefault("random_seed", 20261123)
-    positive_int(template["random_seed"], "template.random_seed")
-    require(template["random_seed"] < 2**31-1, "template.random_seed must fit OpenMM's signed integer seed")
+        require(template.get("backend", "existing") in ("existing", "legacy", "molecular_graph", "stapep_notebook"), "Unknown existing-template metadata backend")
+        template["backend"] = "existing"
+    else:
+        from .template_protocol import normalize_template_settings
+        normalize_template_settings(template, bool(graph))
+        if "expected_charge" in template:
+            require(type(template["expected_charge"]) is int and template["expected_charge"] == graph["net_charge"], "template.expected_charge differs from the registered chemistry")
     template.setdefault("use_af3_template", True)
     require(type(template["use_af3_template"]) is bool, "use_af3_template must be boolean")
     af3 = c.setdefault("af3", {})

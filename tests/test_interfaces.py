@@ -52,9 +52,9 @@ class Interfaces(unittest.TestCase):
             raw["af3"]["seeds"] = bad
             with self.assertRaises(ValueError):
                 normalize_config(raw, ROOT)
-        raw = read_json(ROOT / "examples/h4.json")
+        raw = load_config(ROOT / "cases/strict_protocol/9FL8/case.json")
         raw["peptide"]["crosslink"]["stereo"] = None
-        with self.assertRaises(ValueError):
+        with self.assertRaisesRegex(ValueError, "Specify E/Z"):
             normalize_config(raw, ROOT)
 
     def test_resume_checks_config_and_artifact_hashes(self):
@@ -109,26 +109,24 @@ class Interfaces(unittest.TestCase):
         self.assertNotIn("AF3_HF3_STALE", env)
         self.assertEqual(env["AF3_HF3_V9_FRAGMENT_GUIDANCE_NPZ"], str(Path("fragment.npz").resolve()))
 
-    def test_legacy_rejects_ignored_graph_settings(self):
-        for settings, error in (({"timestep_fs": 1}, "Non-default timestep"),
-                                ({"esmfold_parent_map": {"ORA": "A"}}, "esmfold_parent_map")):
+    def test_legacy_generation_cannot_be_reenabled_with_old_settings(self):
+        for settings in ({}, {"timestep_fs": 1}, {"esmfold_parent_map": {"ORA": "A"}}):
             with self.subTest(settings=settings):
                 config = fixture_config()
                 config["template"]["source"] = "stapep"
                 config["template"].update(settings)
-                with self.assertRaisesRegex(ValueError, error):
+                with self.assertRaisesRegex(ValueError, "registered complete chemistry graph"):
                     normalize_config(config, ROOT)
 
-    def test_temporal_bond_policy_defaults_strict_and_requires_explicit_choice(self):
-        config = fixture_config()
-        self.assertEqual(config["template"]["temporal_bond_policy"], "strict")
-        config["template"]["temporal_bond_policy"] = "thermal"
-        self.assertEqual(normalize_config(config, ROOT)["template"]["temporal_bond_policy"], "thermal")
-        for invalid in (None, True, "relaxed", "STRICT", 1, []):
-            with self.subTest(invalid=invalid):
-                config["template"]["temporal_bond_policy"] = invalid
-                with self.assertRaisesRegex(ValueError, "temporal_bond_policy"):
-                    normalize_config(config, ROOT)
+    def test_legacy_temporal_policy_is_not_a_current_protocol_switch(self):
+        for original in (fixture_config(), load_config(ROOT / "cases/strict_protocol/9GF9/case.json")):
+            self.assertNotIn("temporal_bond_policy", original["template"])
+            for value in ("strict", "thermal", None, True):
+                with self.subTest(source=original["template"]["source"], value=value):
+                    config = copy.deepcopy(original)
+                    config["template"]["temporal_bond_policy"] = value
+                    with self.assertRaisesRegex(ValueError, "Unknown template fields.*temporal_bond_policy"):
+                        normalize_config(config, ROOT)
 
     def test_inference_uses_configurable_samples_and_recycles(self):
         with tempfile.TemporaryDirectory() as temp:

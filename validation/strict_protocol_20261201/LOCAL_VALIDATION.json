@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "installed_version": "0.3.0.dev0",
+  "package_source": "D:\\CodexWorkSpace\\staplefold_protocol_product_20261201\\installed_check\\staplefold\\__init__.py",
+  "cases": [
+    "2LDA_cis_Z",
+    "2MYL_cis_Z",
+    "9FL8",
+    "9GF9",
+    "9GFC"
+  ],
+  "tests_passed": 37,
+  "wheel_sha256": "d1df6fb1235299334458e8f4b65e407d783418f512957aca0be07f451278d473",
+  "heavy_backend_validation": "External StaPep environment; real GPU regression is separate"
+}

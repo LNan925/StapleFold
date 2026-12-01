@@ -1,0 +1,12 @@
+{
+  "status": "ACTIVE",
+  "version": "0.3.0.dev0",
+  "protocol": "stapep_ff14sb_esmfold_1ns_v1",
+  "entrypoint": "/workspace/StapleFold/staplefold",
+  "current": "/workspace/StapleFold/releases/0.3.0-dev0-20261201",
+  "source_manifest_sha256": "e40c74b82052cdcfb54b9fb3d83395d1c6c917cfc457e4a2ca7116ac03442d9c",
+  "regression_report": "/workspace/staplefold_protocol_v1_regression_20261201/REGRESSION_PASS.json",
+  "regression_sha256": "64bd79fd959442915fb5c4cf6966aa82e1ce0e5196cb612e896f19590dda0a86",
+  "utc": "2026-12-01T13:56:37.974712+00:00",
+  "old_campaign_resumed": false
+}

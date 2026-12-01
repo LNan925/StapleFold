@@ -1,0 +1,74 @@
+{
+  "protocol": "stapep_ff14sb_esmfold_1ns_v1",
+  "critical_files": {
+    "molecular_dynamics.py": "100b22ac6af17500bf5733e5f8d147ffa35b5b7a5fb52c7e0c915dbd5bb2bafc",
+    "structure.py": "e4a9a4357d493eb16d6f581b0f9d79a8cbf00ec702fd2b6552f15db63c9c75fe",
+    "utils.py": "98fb87d4bfd2ae7fc47e06a904d959dd079bb62e2d0b4e779e26e58fb5042fd4",
+    "esmfold.py": "979c755a5fb05505738980d34f856a2dc5653350650b139bc3109ff3ff9a16ec",
+    "generate_template.py": "b8022e44b4964b366845c0c9a29612227b5e805a74c0ca863966e1e151d2ed8d",
+    "generate_covalent_template.py": "7605fd9a1eae5234dc4d5081bb544d09b6bd9204dc63740908c8396bb6bfbd5f",
+    "params.py": "789a877a23110e8063cdce136acabda9332cf1900116dc0d071b93e0d20a826a"
+  },
+  "all_files": {
+    "stapep\\esmfold.py": "979c755a5fb05505738980d34f856a2dc5653350650b139bc3109ff3ff9a16ec",
+    "stapep\\filter.py": "007a2c58d7af5cbc3925ea2facc69fcbebcc5d1067677cdb06582374fadf6732",
+    "stapep\\generate_covalent_template.py": "7605fd9a1eae5234dc4d5081bb544d09b6bd9204dc63740908c8396bb6bfbd5f",
+    "stapep\\generate_template.py": "b8022e44b4964b366845c0c9a29612227b5e805a74c0ca863966e1e151d2ed8d",
+    "stapep\\molecular_dynamics.py": "100b22ac6af17500bf5733e5f8d147ffa35b5b7a5fb52c7e0c915dbd5bb2bafc",
+    "stapep\\params.py": "789a877a23110e8063cdce136acabda9332cf1900116dc0d071b93e0d20a826a",
+    "stapep\\run_pipeline.py": "cfef02890e844cff9d563177fd78bb9d2db77900d1bba214fb31ee3510b9d31f",
+    "stapep\\structure.py": "e4a9a4357d493eb16d6f581b0f9d79a8cbf00ec702fd2b6552f15db63c9c75fe",
+    "stapep\\utils.py": "98fb87d4bfd2ae7fc47e06a904d959dd079bb62e2d0b4e779e26e58fb5042fd4",
+    "stapep\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stapep\\models\\lgb_model.sav": "295c468b805468c19ea99af9ca3f0fc894077605a08158b7e6ff92384160932d",
+    "stapep\\models\\rf_cls_model.pkl": "46b572927dd64453a409ca334dd5c95c324282b5daf6bcca156457efeb54405b",
+    "stapep\\templates\\AIB\\aib.prepin": "5dbce6daa7f47a7d152de6dc120254ea7c8afe1d37c1a4472e77cfb5eb9e5d9d",
+    "stapep\\templates\\AIB\\frcmod.aib": "3883caa340764fecaecb68b0ffb7a8873ac448b981c04a64e2798e31786016cf",
+    "stapep\\templates\\NLE\\frcmod.nle": "f06725bb5220b8061532a246b3f282920db83cd1c41ea9daa902e46d93e01749",
+    "stapep\\templates\\NLE\\nle.prepin": "baad7f7ca74a63eabd22d9233b5569d141b99907dfaa0d21404079c17e4be948",
+    "stapep\\templates\\PR3\\frcmod.pr3": "2c8282aab7ae89f2a1889a9750f4f601d9116dc99383ea5bcbadccbfc8f7dbca",
+    "stapep\\templates\\PR3\\pr3.prepin": "60e075b144832e5cd0e8190ece64307f35f281a51deb7f354c8b4b970414579a",
+    "stapep\\templates\\PR5\\frcmod.pr5": "56d09e2ac80fc991815ddb1dd2c259ae55637b2c0ff6cddad700fcf28751e4aa",
+    "stapep\\templates\\PR5\\pr5.prepin": "6068822ea6c31c3fc60364842800068811e3104e3d1c56763501f0a929788b32",
+    "stapep\\templates\\PR8\\frcmod.pr8": "56d09e2ac80fc991815ddb1dd2c259ae55637b2c0ff6cddad700fcf28751e4aa",
+    "stapep\\templates\\PR8\\pr8.prepin": "e48e8dd13c14c1bb9d1b2817dcc85a7a9694d6aa0da326bf9721d44366c739a0",
+    "stapep\\templates\\PS3\\frcmod.ps3": "2c8282aab7ae89f2a1889a9750f4f601d9116dc99383ea5bcbadccbfc8f7dbca",
+    "stapep\\templates\\PS3\\ps3.prepin": "5b4e18e66a83b951b56b8c5cdbc0a91eec3596d2e7915ba8d2bbcce4cb2e4dd4",
+    "stapep\\templates\\PS5\\frcmod.ps5": "f06014c6ea0f7afc622979fb9f541f3348ff707237e3b23c81c6f945ecee904c",
+    "stapep\\templates\\PS5\\ps5.prepin": "787419756ed323694384a1cbcbe79cb720d72b3efd62485a018c4c279ba134e0",
+    "stapep\\templates\\PS8\\frcmod.ps8": "f06014c6ea0f7afc622979fb9f541f3348ff707237e3b23c81c6f945ecee904c",
+    "stapep\\templates\\PS8\\ps8.prepin": "5240fced9745059157ea326e1cd5ae60ec630168bfe62d3868fa2011a266929e"
+  },
+  "sources": [
+    {
+      "file": "molecular_dynamics.py",
+      "sha256": "100b22ac6af17500bf5733e5f8d147ffa35b5b7a5fb52c7e0c915dbd5bb2bafc",
+      "url": "https://raw.githubusercontent.com/dahuilangda/stapep_package/master/stapep/molecular_dynamics.py"
+    },
+    {
+      "file": "structure.py",
+      "sha256": "e4a9a4357d493eb16d6f581b0f9d79a8cbf00ec702fd2b6552f15db63c9c75fe",
+      "url": "https://raw.githubusercontent.com/dahuilangda/stapep_package/master/stapep/structure.py"
+    },
+    {
+      "file": "utils.py",
+      "sha256": "98fb87d4bfd2ae7fc47e06a904d959dd079bb62e2d0b4e779e26e58fb5042fd4",
+      "url": "https://raw.githubusercontent.com/dahuilangda/stapep_package/master/stapep/utils.py"
+    },
+    {
+      "file": "esmfold.py",
+      "sha256": "979c755a5fb05505738980d34f856a2dc5653350650b139bc3109ff3ff9a16ec",
+      "url": "https://raw.githubusercontent.com/dahuilangda/stapep_package/master/stapep/esmfold.py"
+    },
+    {
+      "file": "generate_template.py",
+      "sha256": "b8022e44b4964b366845c0c9a29612227b5e805a74c0ca863966e1e151d2ed8d",
+      "url": "https://raw.githubusercontent.com/dahuilangda/stapep_package/master/stapep/generate_template.py"
+    },
+    {
+      "file": "generate_covalent_template.py",
+      "sha256": "7605fd9a1eae5234dc4d5081bb544d09b6bd9204dc63740908c8396bb6bfbd5f",
+      "url": "https://raw.githubusercontent.com/dahuilangda/stapep_package/master/stapep/generate_covalent_template.py"
+    }
+  ]
+}

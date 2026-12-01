@@ -1,0 +1,405 @@
+{
+  "status": "PASS",
+  "case": "9FL8_registered_graph",
+  "source": "/workspace/staplefold_protocol_v1_regression_20261201/runs/9FL8/template/attempt_001",
+  "checks": {
+    "esmfold_input": {
+      "expected": "LDANFKAAEEHLALAVE",
+      "actual": "LDANFKAAEEHLALAVE"
+    },
+    "esmfold_raw_pdb_sequence": "LDANFKAAEEHLALAVE",
+    "esmfold_backbone_propagation": {
+      "atoms_tested": 68,
+      "max_absolute_coordinate_difference_A": 0.0,
+      "comparison": "raw ESMFold vs initial constructed topology, N/CA/C/O, no fitting"
+    },
+    "constructed_topology_geometry": {
+      "status": "PASS",
+      "prmtop": "/workspace/staplefold_protocol_v1_regression_20261201/runs/9FL8/template/attempt_001/build/pep_vac.prmtop",
+      "prmtop_sha256": "438d6417e8dd69bd83c8e17be61f787ae8ca487f50d4b63c45a5623c984e1130",
+      "coordinates": "/workspace/staplefold_protocol_v1_regression_20261201/runs/9FL8/template/attempt_001/initial_coordinates.npy",
+      "coordinates_sha256": "ba4ad6cf03bfc8cd04a8815b84d7cc0137014de8208dcca6922e3293b25ada5e",
+      "checks": {
+        "heavy_atoms": {
+          "expected": 147,
+          "actual": 147,
+          "missing": [],
+          "extra": [],
+          "duplicate": []
+        },
+        "heavy_graph": {
+          "expected_bonds": 149,
+          "actual_bonds": 149,
+          "missing": [],
+          "extra": [],
+          "unmapped": [],
+          "bond_order_note": "Amber prmtop does not preserve chemical bond order; expected order comes from registered graph and must be reconciled with preparation provenance"
+        },
+        "elements_mismatched": [],
+        "charge": {
+          "expected": -2,
+          "actual": -2.000006005169487,
+          "residual": -6.0051694870111305e-06
+        },
+        "physical_parameters": {
+          "bonds": 303,
+          "angles": 555,
+          "dihedrals": 1267,
+          "bad_bonds": [],
+          "bad_angles": [],
+          "bad_dihedrals": [],
+          "bad_atoms": [],
+          "zero_torsion_note": "Zero Fourier terms may be legitimate ff14SB terms; missing and nonfinite terms are rejected"
+        },
+        "hydrogen_protonation_mismatches": [],
+        "chirality_mismatches": [],
+        "staple": {
+          "endpoints": [
+            [
+              4,
+              "CE"
+            ],
+            [
+              8,
+              "CE"
+            ]
+          ],
+          "expected_order": 2,
+          "distance_A": 6.5718853988895845,
+          "force_constant": 549.0,
+          "equilibrium_A": 1.35,
+          "central_proper_torsions": 5,
+          "nonzero_central_terms": 5,
+          "torsion_deg": 34.10927518472927,
+          "expected_EZ": "Z",
+          "actual_EZ": "Z"
+        },
+        "geometry": {
+          "heavy_bond_max_deviation_A": 5.221885398889585,
+          "coordinates_finite": true
+        },
+        "ff14SB_standard_residue_preservation": {
+          "standard_residues": 15,
+          "tested": {
+            "library_atoms": 223,
+            "atom_LJ": 223,
+            "bonds": 221,
+            "angles": 393,
+            "proper_dihedral_groups": 557,
+            "improper_dihedrals": 39
+          },
+          "changes": []
+        }
+      },
+      "errors": [],
+      "warnings": []
+    },
+    "minimized_topology_geometry": {
+      "status": "PASS",
+      "prmtop": "/workspace/staplefold_protocol_v1_regression_20261201/runs/9FL8/template/attempt_001/build/pep_vac.prmtop",
+      "prmtop_sha256": "438d6417e8dd69bd83c8e17be61f787ae8ca487f50d4b63c45a5623c984e1130",
+      "coordinates": "/workspace/staplefold_protocol_v1_regression_20261201/runs/9FL8/template/attempt_001/minimized_coordinates.npy",
+      "coordinates_sha256": "4e0ed6b27f3fc38e6682997b964d48302980f37db6b74d66271b6740275e5de9",
+      "checks": {
+        "heavy_atoms": {
+          "expected": 147,
+          "actual": 147,
+          "missing": [],
+          "extra": [],
+          "duplicate": []
+        },
+        "heavy_graph": {
+          "expected_bonds": 149,
+          "actual_bonds": 149,
+          "missing": [],
+          "extra": [],
+          "unmapped": [],
+          "bond_order_note": "Amber prmtop does not preserve chemical bond order; expected order comes from registered graph and must be reconciled with preparation provenance"
+        },
+        "elements_mismatched": [],
+        "charge": {
+          "expected": -2,
+          "actual": -2.000006005169487,
+          "residual": -6.0051694870111305e-06
+        },
+        "physical_parameters": {
+          "bonds": 303,
+          "angles": 555,
+          "dihedrals": 1267,
+          "bad_bonds": [],
+          "bad_angles": [],
+          "bad_dihedrals": [],
+          "bad_atoms": [],
+          "zero_torsion_note": "Zero Fourier terms may be legitimate ff14SB terms; missing and nonfinite terms are rejected"
+        },
+        "hydrogen_protonation_mismatches": [],
+        "chirality_mismatches": [],
+        "staple": {
+          "endpoints": [
+            [
+              4,
+              "CE"
+            ],
+            [
+              8,
+              "CE"
+            ]
+          ],
+          "expected_order": 2,
+          "distance_A": 1.3625080019387434,
+          "force_constant": 549.0,
+          "equilibrium_A": 1.35,
+          "central_proper_torsions": 5,
+          "nonzero_central_terms": 5,
+          "torsion_deg": 5.5700519458536055,
+          "expected_EZ": "Z",
+          "actual_EZ": "Z"
+        },
+        "geometry": {
+          "heavy_bond_max_deviation_A": 0.04920433472560748,
+          "coordinates_finite": true
+        },
+        "ff14SB_standard_residue_preservation": {
+          "standard_residues": 15,
+          "tested": {
+            "library_atoms": 223,
+            "atom_LJ": 223,
+            "bonds": 221,
+            "angles": 393,
+            "proper_dihedral_groups": 557,
+            "improper_dihedrals": 39
+          },
+          "changes": []
+        }
+      },
+      "errors": [],
+      "warnings": []
+    },
+    "last_topology_geometry": {
+      "status": "PASS",
+      "prmtop": "/workspace/staplefold_protocol_v1_regression_20261201/runs/9FL8/template/attempt_001/build/pep_vac.prmtop",
+      "prmtop_sha256": "438d6417e8dd69bd83c8e17be61f787ae8ca487f50d4b63c45a5623c984e1130",
+      "coordinates": "/workspace/staplefold_protocol_v1_regression_20261201/runs/9FL8/template/attempt_001/last_coordinates.npy",
+      "coordinates_sha256": "f38f645c4a069d44e8600c79fb2f8637c07e13bfa0b20b6bef44ba64a23a2a23",
+      "checks": {
+        "heavy_atoms": {
+          "expected": 147,
+          "actual": 147,
+          "missing": [],
+          "extra": [],
+          "duplicate": []
+        },
+        "heavy_graph": {
+          "expected_bonds": 149,
+          "actual_bonds": 149,
+          "missing": [],
+          "extra": [],
+          "unmapped": [],
+          "bond_order_note": "Amber prmtop does not preserve chemical bond order; expected order comes from registered graph and must be reconciled with preparation provenance"
+        },
+        "elements_mismatched": [],
+        "charge": {
+          "expected": -2,
+          "actual": -2.000006005169487,
+          "residual": -6.0051694870111305e-06
+        },
+        "physical_parameters": {
+          "bonds": 303,
+          "angles": 555,
+          "dihedrals": 1267,
+          "bad_bonds": [],
+          "bad_angles": [],
+          "bad_dihedrals": [],
+          "bad_atoms": [],
+          "zero_torsion_note": "Zero Fourier terms may be legitimate ff14SB terms; missing and nonfinite terms are rejected"
+        },
+        "hydrogen_protonation_mismatches": [],
+        "chirality_mismatches": [],
+        "staple": {
+          "endpoints": [
+            [
+              4,
+              "CE"
+            ],
+            [
+              8,
+              "CE"
+            ]
+          ],
+          "expected_order": 2,
+          "distance_A": 1.3615612929005665,
+          "force_constant": 549.0,
+          "equilibrium_A": 1.35,
+          "central_proper_torsions": 5,
+          "nonzero_central_terms": 5,
+          "torsion_deg": 18.109411898221175,
+          "expected_EZ": "Z",
+          "actual_EZ": "Z"
+        },
+        "geometry": {
+          "heavy_bond_max_deviation_A": 0.10206846220394028,
+          "coordinates_finite": true
+        },
+        "ff14SB_standard_residue_preservation": {
+          "standard_residues": 15,
+          "tested": {
+            "library_atoms": 223,
+            "atom_LJ": 223,
+            "bonds": 221,
+            "angles": 393,
+            "proper_dihedral_groups": 557,
+            "improper_dihedrals": 39
+          },
+          "changes": []
+        }
+      },
+      "errors": [],
+      "warnings": []
+    },
+    "selected_topology_geometry": {
+      "status": "PASS",
+      "prmtop": "/workspace/staplefold_protocol_v1_regression_20261201/runs/9FL8/template/attempt_001/build/pep_vac.prmtop",
+      "prmtop_sha256": "438d6417e8dd69bd83c8e17be61f787ae8ca487f50d4b63c45a5623c984e1130",
+      "coordinates": "/workspace/staplefold_protocol_v1_regression_20261201/runs/9FL8/template/attempt_001/selected_coordinates.npy",
+      "coordinates_sha256": "651c529db686322ec2cb436681ff600ff6224041e7501d71cd7fd295b1cfcbac",
+      "checks": {
+        "heavy_atoms": {
+          "expected": 147,
+          "actual": 147,
+          "missing": [],
+          "extra": [],
+          "duplicate": []
+        },
+        "heavy_graph": {
+          "expected_bonds": 149,
+          "actual_bonds": 149,
+          "missing": [],
+          "extra": [],
+          "unmapped": [],
+          "bond_order_note": "Amber prmtop does not preserve chemical bond order; expected order comes from registered graph and must be reconciled with preparation provenance"
+        },
+        "elements_mismatched": [],
+        "charge": {
+          "expected": -2,
+          "actual": -2.000006005169487,
+          "residual": -6.0051694870111305e-06
+        },
+        "physical_parameters": {
+          "bonds": 303,
+          "angles": 555,
+          "dihedrals": 1267,
+          "bad_bonds": [],
+          "bad_angles": [],
+          "bad_dihedrals": [],
+          "bad_atoms": [],
+          "zero_torsion_note": "Zero Fourier terms may be legitimate ff14SB terms; missing and nonfinite terms are rejected"
+        },
+        "hydrogen_protonation_mismatches": [],
+        "chirality_mismatches": [],
+        "staple": {
+          "endpoints": [
+            [
+              4,
+              "CE"
+            ],
+            [
+              8,
+              "CE"
+            ]
+          ],
+          "expected_order": 2,
+          "distance_A": 1.3882892655926853,
+          "force_constant": 549.0,
+          "equilibrium_A": 1.35,
+          "central_proper_torsions": 5,
+          "nonzero_central_terms": 5,
+          "torsion_deg": -14.007398137822552,
+          "expected_EZ": "Z",
+          "actual_EZ": "Z"
+        },
+        "geometry": {
+          "heavy_bond_max_deviation_A": 0.08054927411698176,
+          "coordinates_finite": true
+        },
+        "ff14SB_standard_residue_preservation": {
+          "standard_residues": 15,
+          "tested": {
+            "library_atoms": 223,
+            "atom_LJ": 223,
+            "bonds": 221,
+            "angles": 393,
+            "proper_dihedral_groups": 557,
+            "improper_dihedrals": 39
+          },
+          "changes": []
+        }
+      },
+      "errors": [],
+      "warnings": []
+    },
+    "MD_settings_mismatches": {},
+    "trajectory": {
+      "frames": 5000,
+      "atoms": 301,
+      "all_coordinates_finite": true
+    },
+    "DCD_header": {
+      "frames": 5000,
+      "first_step": 100,
+      "interval_steps": 100,
+      "timestep_fs": 2.0000000059628116
+    },
+    "last_state_vs_last_DCD_max_coordinate_delta_A": 4.7493432830947313e-07,
+    "selection": {
+      "independent_index_zero_based": 3241,
+      "recorded": {
+        "implementation": "PhysicochemicalPredictor._save_mean_structure",
+        "selection": "real trajectory frame nearest aligned trajectory mean by C-alpha RMSD",
+        "alignment": "get_trajectory all-atom superpose against initial mean, then helper rmsd(mask=@CA, update_coordinate=True) aligns each frame to its mean before exporting argmin",
+        "start_frame": 0,
+        "frames": 5000,
+        "selected_frame_index_zero_based": 3241,
+        "selected_MD_step": 324200,
+        "selected_time_ps": 648.4000000000001,
+        "selected_CA_RMSD_to_mean_angstrom": 0.7425946399331151,
+        "Cartesian_mean_exported": false,
+        "post_selection_minimization": false,
+        "template_coordinate_operation": "identity/name restoration only; PDB 0.001 A rounding",
+        "helper_export_max_absolute_coordinate_difference_angstrom": 0.0004973186907344385
+      },
+      "CA_RMSD_to_mean_A": 0.7425946399331151
+    },
+    "selected_frame_coordinate_difference_A": 0.0,
+    "helper_PDB_coordinate_difference_A": 0.0004973186907344385,
+    "template_identity_matches_registered_graph": true,
+    "template_PDB_coordinate_difference_A": 0.0004973186907344385,
+    "sha256": {
+      "esmfold_input.txt": "b9c5a943a527cff3759848cd285c68f5301d7fd0b72be9e4c80aeedca2405890",
+      "esmfold_raw.pdb": "8cb70c0e5ad29008dd9288a0f081a4558c64a2b166e05414747e0083c89dd451",
+      "esmfold_model.json": "04d044bcd15172cf376a49bc857ab990a9ca872526b6a478daa5da04ac3027dc",
+      "initialization.json": "c47eefb793fb7a7a276213da891f077e1dbd9db6966f6c67ba2b915a79a59875",
+      "strict_manifest.json": "d07cdc191566317479ce8ebd5df146b99ab4f61b2e7366fd29bb365795823453",
+      "build/model.pdb": "7f69d8ddc22c1c4376d4357031eb46b85767fff7da0a1284d6244158ab7ea93d",
+      "build/tleap.in": "8657efa6c34f7762a87d6192fcba1bfc6c9f8bf46777d750254e7102e623f013",
+      "build/pep_vac.prmtop": "438d6417e8dd69bd83c8e17be61f787ae8ca487f50d4b63c45a5623c984e1130",
+      "build/pep_vac.inpcrd": "3d468808e7b00de30974b84cbf2d18501f7541d58b31b7e697085beeedbf4a61",
+      "build/traj.dcd": "6348d0fda8bb6ca74779d06b4ee6aaf314a14e129a79850f9913335f1b57dac6",
+      "initial_structure.pdb": "325d0641ba0d0c7639416096b92ba9ed5b26f3d8fe8fbfec97051ef7a6191631",
+      "initial_coordinates.npy": "ba4ad6cf03bfc8cd04a8815b84d7cc0137014de8208dcca6922e3293b25ada5e",
+      "minimized.pdb": "258ed5b86b61b5373ebda2ccf246ddc0cd99daa37ef5a6fa3d64d888cde0b966",
+      "minimized_coordinates.npy": "4e0ed6b27f3fc38e6682997b964d48302980f37db6b74d66271b6740275e5de9",
+      "last_frame.pdb": "9d4e4e4e997a4c2f66e731542994d0e8bf0c8622133e33406ee9c07d42474678",
+      "last_coordinates.npy": "f38f645c4a069d44e8600c79fb2f8637c07e13bfa0b20b6bef44ba64a23a2a23",
+      "selected_coordinates.npy": "651c529db686322ec2cb436681ff600ff6224041e7501d71cd7fd295b1cfcbac",
+      "upstream_mean_representative.pdb": "f040ab2b61dadc594ce698f63b133c4264297b7a2af25ed3b7f92abff8b66095",
+      "template.pdb": "cab21e6fdbe4a3327994f13f2281e13f715346572116eb27206ee82d71ff58c3",
+      "topology_identity.json": "d14a1e9b7e17fcadb2c9b9c553690b268a801eff18769e37a7e3e2cd91ceaf62",
+      "MD_EXECUTION.json": "d3b492af7fe7fd1f5ca29125dddc56053d281cc57b8d32b93fd4d6d70c07ddc5",
+      "OUTPUT_SELECTION.json": "dbafd293fc4b36ccc44bc67571fc0cce5ef141989e88bb6b4dd5b92d4aff7ae0",
+      "template_provenance.json": "5ea279f6a98f2cac1e11669e4c7fac0dbbb93b4f479caf686a87fec5e17622ec"
+    },
+    "provenance_hash_mismatches": []
+  },
+  "errors": [],
+  "warnings": []
+}

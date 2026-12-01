@@ -26,7 +26,10 @@ jobs:
         run: |
           python -m unittest discover -s upstream/StapleFold-v0.1.0/deployment/tests -p test_validate_outputs.py -v
           python -m unittest discover -s upstream/StapleFold-v0.1.0/deployment/tests -p test_download_ccd.py -v
-      - name: Inspect sequence input
-        run: staplefold inspect --config examples/h4.json > /dev/null
+      - name: Inspect all five fixed-protocol inputs
+        run: |
+          for case in 2LDA_cis_Z 2MYL_cis_Z 9FL8 9GF9 9GFC; do
+            staplefold inspect --config "cases/strict_protocol/$case/case.json" > /dev/null
+          done
       - name: Assemble historical-template demo without model runtimes
         run: staplefold run --config examples/existing_template_demo.json --output "$RUNNER_TEMP/staplefold-prepare" --until prepare

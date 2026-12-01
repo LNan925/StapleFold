@@ -1,6 +1,8 @@
 # 9GF9 StapleFold 预测任务
 
-GitHub 发布说明：本目录公开 `case.json`、`context.json`、完整化学注册、成功使用的 `parameters_sp_planar/`、ff14SB ARG 参数参照及选取的检查报告。其余下述任务脚本、初始失败参数、集群作业配置和运行目录属于本地/集群实验档案，不在 Git 发布清单中。独立运行请使用 [runtime.example.json](runtime.example.json) 和[服务器安装说明](../../docs/INSTALL.md)，通过统一的 `staplefold run` 入口执行。
+**历史任务记录（0.2.0.dev0）。** 本目录保留 2026-11-23 的输入、整肽 GAFF2 参数及 AF3 结果依据，不属于当前默认模板协议。新模板请使用[严格协议 9GF9 示例](../strict_protocol/9GF9/case.json)及其分残基参数，见[固定模板协议](../../docs/TEMPLATE_PROTOCOL.md)。旧配置会被新生成入口拒绝，不能只改 backend 名称后沿用这些整肽参数。
+
+GitHub 历史发布说明：本目录公开 `case.json`、`context.json`、完整化学注册、当时使用的 `parameters_sp_planar/`、ff14SB ARG 参数参照及选取的检查报告。其余下述任务脚本、初始失败参数、集群作业配置和运行目录属于本地/集群实验档案，不在 Git 发布清单中。历史 `runtime.example.json` 仅供追溯；当前运行方法见[服务器安装说明](../../docs/INSTALL.md)。
 
 请求：种子 1–6，每个种子 5 个采样结构，共 30 个，10 次 recycle。
 

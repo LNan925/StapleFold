@@ -1,0 +1,93 @@
+{
+  "status": "PASS",
+  "prmtop": "/workspace/staplefold_protocol_v1_regression_20261201/runs/9GFC/template/attempt_001/build/pep_vac.prmtop",
+  "prmtop_sha256": "abc275f1f30ecafb01516e5589b7466709d085dfea865b9a5c8d93945c5657dd",
+  "coordinates": "/workspace/staplefold_protocol_v1_regression_20261201/runs/9GFC/template/attempt_001/last_coordinates.npy",
+  "coordinates_sha256": "16f76992ebd2be1be2215db9cce02ad8c69dad97f62d2a16d02586bab974fde4",
+  "checks": {
+    "heavy_atoms": {
+      "expected": 112,
+      "actual": 112,
+      "missing": [],
+      "extra": [],
+      "duplicate": []
+    },
+    "heavy_graph": {
+      "expected_bonds": 117,
+      "actual_bonds": 117,
+      "missing": [],
+      "extra": [],
+      "unmapped": [],
+      "bond_order_note": "Amber prmtop does not preserve chemical bond order; expected order comes from registered graph and must be reconciled with preparation provenance"
+    },
+    "elements_mismatched": [],
+    "charge": {
+      "expected": 0,
+      "actual": -2.004357297691328e-06,
+      "residual": -2.004357297691328e-06
+    },
+    "physical_parameters": {
+      "bonds": 226,
+      "angles": 406,
+      "dihedrals": 974,
+      "bad_bonds": [],
+      "bad_angles": [],
+      "bad_dihedrals": [],
+      "bad_atoms": [],
+      "zero_torsion_note": "Zero Fourier terms may be legitimate ff14SB terms; missing and nonfinite terms are rejected"
+    },
+    "hydrogen_protonation_mismatches": [],
+    "chirality_mismatches": [],
+    "staple": {
+      "endpoints": [
+        [
+          5,
+          "CE"
+        ],
+        [
+          9,
+          "NH1"
+        ]
+      ],
+      "expected_order": 1,
+      "distance_A": 1.4905919485964274,
+      "force_constant": 337.0,
+      "equilibrium_A": 1.463,
+      "central_proper_torsions": 6,
+      "nonzero_central_terms": 0
+    },
+    "geometry": {
+      "heavy_bond_max_deviation_A": 0.09211662767101014,
+      "coordinates_finite": true
+    },
+    "ff14SB_standard_residue_preservation": {
+      "standard_residues": 12,
+      "library_names": {
+        "1": "ACE",
+        "2": "THR",
+        "3": "SER",
+        "4": "PHE",
+        "6": "GLU",
+        "7": "TYR",
+        "8": "TRP",
+        "10": "LEU",
+        "11": "LEU",
+        "12": "SER",
+        "13": "PRO",
+        "14": "NHE"
+      },
+      "tested": {
+        "library_atoms": 177,
+        "atom_LJ": 177,
+        "bonds": 179,
+        "angles": 314,
+        "proper_dihedral_groups": 459,
+        "improper_dihedrals": 40
+      },
+      "changes": []
+    }
+  },
+  "errors": [],
+  "warnings": [],
+  "validator_sha256": "a1c34316868a1badb60e393420cbc416c290d6f07716aa6ddd66b259c9ca08b6"
+}

@@ -1,5 +1,23 @@
 # 验证记录
 
+## 0.3.0.dev0：固定模板协议及发布同步
+
+本版本同步已经部署的 `stapep_ff14sb_esmfold_1ns_v1` 方法，并保留 GitHub 已发布的命名及运行兼容改进。它不是将整个旧本地工作树覆盖到 GitHub，也没有在本次同步中重新执行 GPU/MD 或 AF3 预测。
+
+既往候选快照的 [FINAL_VERIFICATION.json](validation/strict_protocol_20261201/FINAL_VERIFICATION.json) 和 [LOCAL_VALIDATION.json](validation/strict_protocol_20261201/LOCAL_VALIDATION.json) 记录 37 项本地测试通过、独立 wheel 检查通过。[REGRESSION_PASS.json](validation/strict_protocol_20261201/REGRESSION_PASS.json) 记录 `2LDA_cis_Z`、`2MYL_cis_Z`、`9FL8`、`9GF9`、`9GFC` 五例模板流程和五份独立审查通过，明确 `AF3_run=false`。37 项是当时的测试记录，不是本次发布测试数量。
+
+五份 `MD_EXECUTION.json` 均记录实际完成 500000 步、2 fs、1 ns、每 100 步保存、CUDA、seed=0、无额外约束及无 MD 后最小化。ESMFold 采用协议规定的 CPU 初始化。2MYL 的一次侧链构型修正及其原始失败诊断一并保留，不能将五例结论扩大为所有新序列、化学类型或 AF3 准确性均已验证。
+
+原始 [CANDIDATE_SOURCE_MANIFEST.json](validation/strict_protocol_20261201/CANDIDATE_SOURCE_MANIFEST.json) 的 126 项与冻结本地候选逐项匹配，五份独立审查报告的哈希与回归摘要一致。[FILES_SHA256.json](validation/strict_protocol_20261201/FILES_SHA256.json) 的 137 项校验通过；该旧清单不包含自身以及四个后补说明/验证文件，全部公开文件另由本次发布清单覆盖。原始 142 个证据文件保留不变，包含当时的集群路径和 Windows 检查路径；这些路径说明来源，不是新安装必须存在的位置。
+
+本次现场同步核对的 40 个文件与冻结本地版本一致；发布集成中的 8 个严格协议核心文件与现场部署逐字节相同。GitHub 集成同时保留先前的命名、原子映射及其他兼容改进，因此不能把整个发布树称为五例计算时完全相同的源码快照。对应范围、文件清单和哈希见 [repository_cluster_sync_030.json](validation/repository_cluster_sync_030.json)。
+
+本次集成后的 CPU 测试、安装与打包检查另记录在 [publication_checks_030.json](validation/publication_checks_030.json)，实际通过数量与环境以该记录和对应 GitHub Actions 为准。完整后端在全新服务器上的安装及新版本 AF3 端到端运行仍未由此次发布检查证明。
+
+本次独立 Python 3.11/NumPy 2.4.6 环境中，68 项主测试及 11 项部署工具测试通过；3 项编译 AF3 解析器检查因未安装该后端而跳过，未计入通过数。重新构建的 wheel 安装、五例配置检查、参数包搬移后的哈希校验、已有模板组装与续跑通过。wheel 中 40 个源码/资源文件和 6 个许可证文件与发布源逐字节一致。
+
+发布审查发现的两个异常输入检查缺口尚未修复，详情见 [STRICT_INPUT_AUDIT.md](docs/STRICT_INPUT_AUDIT.md)。五例已审计的正确清单不受这两个缺口影响。本次保持已验证部署方法的核心实现，新化学图及自建参数清单须独立审计。
+
 ## 0.2.0.dev2：2026-12-01 命名迁移
 
 独立 Python 3.11 环境中，54 项主测试及 11 项部署工具测试通过；另有 3 项编译 AF3 解析器测试因未安装该后端而跳过，未计入通过数。命名专项测试实际执行 Bash 启动器并以桩解释器验证变量选择与参数传递，没有调用模型。新 wheel 的安装、H4/9GF9 输入检查、已有模板组装及续跑通过，36 个包文件与 6 个许可证文件逐字节匹配源文件。

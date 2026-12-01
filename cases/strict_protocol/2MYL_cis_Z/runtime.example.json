@@ -1,0 +1,17 @@
+{
+  "stapep_python": "/absolute/path/stapep-env/bin/python",
+  "amberhome": "/absolute/path/stapep-env",
+  "esmfold_model": "/absolute/path/models/esmfold_v1",
+  "graph_parameters_dir": "parameters",
+  "stapep_module_paths": [
+    "../../../upstream/stapep-notebook-20261201"
+  ],
+  "environment": {
+    "OMP_NUM_THREADS": "4",
+    "MKL_NUM_THREADS": "4",
+    "OPENBLAS_NUM_THREADS": "4"
+  },
+  "af3_python": "/absolute/path/af3-env/bin/python",
+  "af3_runner": "../../../upstream/StapleFold-v0.1.0/src/alphafold3/run_alphafold.py",
+  "model_dir": "/absolute/path/authorized-af3-weights"
+}

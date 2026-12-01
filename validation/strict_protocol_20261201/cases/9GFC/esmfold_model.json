@@ -1,0 +1,42 @@
+{
+  "path": "/workspace/LN_projects/stapep/models/esmfold_v1",
+  "local_files_only": true,
+  "device": "cpu",
+  "trunk_chunk_size": 64,
+  "esm_dtype": "torch.float32",
+  "model_training": false,
+  "calls": 1,
+  "source_sha256": "979c755a5fb05505738980d34f856a2dc5653350650b139bc3109ff3ff9a16ec",
+  "model_files": {
+    "tokenizer_config.json": {
+      "bytes": 40
+    },
+    "vocab.txt": {
+      "bytes": 72
+    },
+    "download-manifest.json": {
+      "bytes": 926
+    },
+    "config.json": {
+      "bytes": 2103
+    },
+    "special_tokens_map.json": {
+      "bytes": 121
+    },
+    "README.md": {
+      "bytes": 696
+    },
+    "pytorch_model.bin": {
+      "bytes": 8442062570
+    }
+  },
+  "small_file_sha256": {
+    "tokenizer_config.json": "bfd8a81f4215e59174634eec71eea99aa1841d8692bdf5c60e9ecaa12904fde8",
+    "vocab.txt": "4c20cc7640bf894d2cdefaa6964ec702fd9b2e7a416abf2a50172d8763f3fc14",
+    "download-manifest.json": "800a1b51780c0b32f856e335b55ff03ba6136ee60dad121c611f0e05e3db37a3",
+    "config.json": "6b98125e2685fef2875499f6bd7c83968a077993ab53f99bf5581113665f7cc6",
+    "special_tokens_map.json": "9000546299e3cd9007b851ba512167b6f62d274e22fa74485c4ab52aabae0f35",
+    "README.md": "12c535c3711211dcd3947ff8164d2e1428ca3461ef8a631ea7b6419673322fe2"
+  },
+  "tokenizer_note": "infer_pdb tokenizes internally; unused upstream AutoTokenizer call omitted only for local loading."
+}

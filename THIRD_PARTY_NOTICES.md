@@ -15,7 +15,7 @@ by Google DeepMind and Isomorphic Labs. This workflow changes input assembly,
 atom mapping, template generation and inference-time guidance; it is not a new
 jointly trained AF3 checkpoint.
 
-StaPep source: <https://github.com/dahuilangda/stapep_package>, commit
+Historical StaPep package snapshot source: <https://github.com/dahuilangda/stapep_package>, commit
 `dcbb648a017ab59028aa4b5a0af8e3093b166c71`. The upstream `setup.py` at that commit
 declares `License :: OSI Approved :: Apache Software License`; the inspected
 upstream tree does not contain a separate LICENSE file. The exact upstream
@@ -75,3 +75,38 @@ licenses. Full CCD, search databases, ESMFold weights, AF3 weights and local
 environment directories are not bundled. AF3-generated example outputs in
 release attachments retain the AF3 output and parameter terms, which are also
 preserved in the raw CIFs and the source tree.
+
+## Strict template protocol source and parameters
+
+`upstream/stapep-notebook-20261201/` is a separate source collection used by
+`stapep_ff14sb_esmfold_1ns_v1`, introduced in StapleFold `0.3.0.dev0`. Its original
+`SOURCE_MANIFEST.json` records collected file hashes and the available source
+URLs. Those URLs use the upstream `master` branch; no new immutable Git commit
+is established by that manifest. The historical `dcbb648...` commit above must
+not be attributed to this newer collection.
+
+The distributed collection consists of 27 original files: ten Python sources,
+sixteen residue PREPIN/FRCMOD assets and the source manifest. The additional
+[README](upstream/stapep-notebook-20261201/README.md) documents this distribution.
+The original manifest's `all_files` field is a collection inventory, not a claim
+that every recorded file is bundled. The permeability-model binaries recorded
+there are unnecessary for the strict template workflow and are not distributed.
+The published source/parameter bytes retain their recorded hashes; this is not
+a complete standalone StaPep installation or a model environment.
+
+This newer collection contains no separate LICENSE or setup.py establishing a
+new license version. Its origin and the existing upstream attribution are
+preserved; this release does not infer a specific Apache version from the older
+package classifier or relicense the new StaPep collection under the root
+AF3-derived license.
+
+`cases/strict_protocol/` contains the native StaPep residue assets and split-residue
+AM1-BCC assets used in the five-case template pilot. Each `strict_manifest.json`
+binds a complete chemical graph, the parameter bytes and the pinned StaPep
+source files. These are graph-specific parameter bundles, not whole-peptide
+GAFF2 parameters or universally validated parameters for arbitrary chemistry.
+The original five-case source/evidence manifests remain unchanged under
+`validation/strict_protocol_20261201/`; the release/deployment comparison and
+new package checks are recorded separately. This software sync does not report
+new AF3 predictions or a universal validation of malformed inputs; see the
+[input audit](docs/STRICT_INPUT_AUDIT.md).

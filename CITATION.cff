@@ -4,7 +4,7 @@ title: "StapleFold: unified StaPep and modified AlphaFold 3 inference workflow"
 type: software
 authors:
   - name: LNan925
-version: 0.2.0.dev2
+version: 0.3.0.dev0
 date-released: 2026-12-01
 url: "https://github.com/LNan925/StapleFold"
 repository-code: "https://github.com/LNan925/StapleFold"

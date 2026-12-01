@@ -1,0 +1,15 @@
+{
+  "implementation": "PhysicochemicalPredictor._save_mean_structure",
+  "selection": "real trajectory frame nearest aligned trajectory mean by C-alpha RMSD",
+  "alignment": "get_trajectory all-atom superpose against initial mean, then helper rmsd(mask=@CA, update_coordinate=True) aligns each frame to its mean before exporting argmin",
+  "start_frame": 0,
+  "frames": 5000,
+  "selected_frame_index_zero_based": 795,
+  "selected_MD_step": 79600,
+  "selected_time_ps": 159.20000000000002,
+  "selected_CA_RMSD_to_mean_angstrom": 0.47741230038031013,
+  "Cartesian_mean_exported": false,
+  "post_selection_minimization": false,
+  "template_coordinate_operation": "identity/name restoration only; PDB 0.001 A rounding",
+  "helper_export_max_absolute_coordinate_difference_angstrom": 0.000499575640660721
+}

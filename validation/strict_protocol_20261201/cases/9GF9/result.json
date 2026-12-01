@@ -1,0 +1,22 @@
+{
+  "status": "STAPLEFOLD_TEMPLATE_PASS",
+  "pdb": "/workspace/staplefold_protocol_v1_regression_20261201/runs/9GF9/template/attempt_001/template.pdb",
+  "sha256": "d5e66f477919dbb80c1312998c5e0fbb3d8b1e8771c0460c6c376beed0b9d160",
+  "settings": {
+    "source": "stapep",
+    "backend": "stapep_notebook",
+    "protocol": "stapep_ff14sb_esmfold_1ns_v1",
+    "initialization": "esmfold",
+    "esm_device": "cpu",
+    "platform": "CUDA",
+    "steps": 500000,
+    "timestep_fs": 2.0,
+    "report_interval": 100,
+    "random_seed": 0,
+    "esmfold_parent_map": {},
+    "use_af3_template": true,
+    "amberhome": "/workspace/LN_projects/stapep/envs/stapep",
+    "esmfold_model": "/workspace/LN_projects/stapep/models/esmfold_v1",
+    "graph_parameters_dir": "/workspace/StapleFold/releases/0.3.0-dev0-20261201/cases/strict_protocol/9GF9/parameters"
+  }
+}
